@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="A jagged stock ticker line swinging through a glowing Nvidia-style chip, with Wall Street towers in silhouette"
+     xmlns:xlink="http://www.w3.org/1999/xlink">
+  <defs>
+    <linearGradient id="bgJitter" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0c1016"/><stop offset="1" stop-color="#171f2b"/>
+    </linearGradient>
+    <linearGradient id="chipJitter" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8fe39a"/><stop offset="1" stop-color="#2f8f4e"/>
+    </linearGradient>
+    <radialGradient id="glowJitter" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#76d98a" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#76d98a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="riseJitter" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd27a"/><stop offset="1" stop-color="#d98a3b"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bgJitter)"/>
+  <circle cx="420" cy="220" r="180" fill="url(#glowJitter)"/>
+  <g opacity="0.55" fill="#131b24">
+    <rect x="70" y="260" width="40" height="160"/>
+    <rect x="120" y="230" width="34" height="190"/>
+    <rect x="165" y="280" width="30" height="140"/>
+    <rect x="610" y="250" width="36" height="170"/>
+    <rect x="655" y="210" width="30" height="210"/>
+    <rect x="695" y="270" width="32" height="150"/>
+  </g>
+  <g transform="translate(400,210)">
+    <rect x="-55" y="-55" width="110" height="110" rx="10" fill="url(#chipJitter)"/>
+    <rect x="-30" y="-30" width="60" height="60" rx="4" fill="#0c1016"/>
+    <g stroke="#8fe39a" stroke-width="4">
+      <line x1="-55" y1="-20" x2="-72" y2="-20"/><line x1="-55" y1="0" x2="-72" y2="0"/><line x1="-55" y1="20" x2="-72" y2="20"/>
+      <line x1="55" y1="-20" x2="72" y2="-20"/><line x1="55" y1="0" x2="72" y2="0"/><line x1="55" y1="20" x2="72" y2="20"/>
+      <line x1="-20" y1="-55" x2="-20" y2="-72"/><line x1="0" y1="-55" x2="0" y2="-72"/><line x1="20" y1="-55" x2="20" y2="-72"/>
+      <line x1="-20" y1="55" x2="-20" y2="72"/><line x1="0" y1="55" x2="0" y2="72"/><line x1="20" y1="55" x2="20" y2="72"/>
+    </g>
+  </g>
+  <path d="M90 360 L170 300 L240 340 L320 230 L400 300 L480 190 L560 260 L640 170 L720 230"
+        fill="none" stroke="url(#riseJitter)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
+  <g fill="url(#riseJitter)">
+    <circle cx="320" cy="230" r="5"/><circle cx="480" cy="190" r="5"/><circle cx="640" cy="170" r="5"/>
+  </g>
+  <text x="400" y="445" text-anchor="middle" font-family="Georgia, serif" font-size="22" letter-spacing="5" fill="#eef0e6">MARKET WHIPSAW</text>
+  <text x="400" y="470" text-anchor="middle" font-family="Georgia, serif" font-size="12" letter-spacing="3" fill="#8d97a6">HUANG'S RETURN, HOT INFLATION, VOLATILE WEEK</text>
+</svg>

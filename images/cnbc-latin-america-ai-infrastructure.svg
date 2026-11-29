@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="A glowing copper-colored outline of South America beside server racks and a rising energy bar chart"
+     xmlns:xlink="http://www.w3.org/1999/xlink">
+  <defs>
+    <linearGradient id="bgLatam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#160f0a"/><stop offset="1" stop-color="#2a1a0f"/>
+    </linearGradient>
+    <linearGradient id="copperLatam" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffb37a"/><stop offset="1" stop-color="#c9682c"/>
+    </linearGradient>
+    <radialGradient id="glowLatam" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ff9d52" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#ff9d52" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="energyLatam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8fe39a"/><stop offset="1" stop-color="#2f8f4e"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bgLatam)"/>
+  <circle cx="300" cy="230" r="190" fill="url(#glowLatam)"/>
+  <path d="M300 70 C340 80 365 110 370 150 C380 190 365 210 385 240 C400 265 395 300 370 330
+           C360 365 345 390 320 410 C305 390 300 360 290 335 C270 320 255 295 250 265
+           C230 250 220 220 230 190 C220 160 235 120 260 95 C275 80 285 72 300 70 Z"
+        fill="none" stroke="url(#copperLatam)" stroke-width="5" opacity="0.9"/>
+  <g fill="#ffb37a" opacity="0.85">
+    <circle cx="300" cy="160" r="4"/>
+    <circle cx="330" cy="235" r="4"/>
+    <circle cx="300" cy="330" r="4"/>
+  </g>
+  <g transform="translate(560,300)" opacity="0.9">
+    <rect x="-70" y="-90" width="140" height="180" rx="6" fill="#241711" stroke="#5a3a26" stroke-width="2"/>
+    <g stroke="#8d6a4a" stroke-width="2">
+      <line x1="-55" y1="-65" x2="55" y2="-65"/>
+      <line x1="-55" y1="-35" x2="55" y2="-35"/>
+      <line x1="-55" y1="-5" x2="55" y2="-5"/>
+      <line x1="-55" y1="25" x2="55" y2="25"/>
+      <line x1="-55" y1="55" x2="55" y2="55"/>
+    </g>
+    <g fill="#8fe39a">
+      <circle cx="-40" cy="-65" r="3"/><circle cx="-40" cy="-35" r="3"/><circle cx="-40" cy="-5" r="3"/>
+      <circle cx="-40" cy="25" r="3"/><circle cx="-40" cy="55" r="3"/>
+    </g>
+  </g>
+  <g transform="translate(470,420)">
+    <rect x="0" y="-40" width="18" height="40" fill="url(#energyLatam)"/>
+    <rect x="26" y="-65" width="18" height="65" fill="url(#energyLatam)"/>
+    <rect x="52" y="-95" width="18" height="95" fill="url(#energyLatam)"/>
+  </g>
+  <text x="400" y="460" text-anchor="middle" font-family="Georgia, serif" font-size="22" letter-spacing="5" fill="#f5e6d8">RESOURCE FRONTIER</text>
+  <text x="400" y="483" text-anchor="middle" font-family="Georgia, serif" font-size="12" letter-spacing="3" fill="#b89476">COPPER, POWER AND MINERALS MEET THE AI BUILDOUT</text>
+</svg>

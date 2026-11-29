@@ -26610,6 +26610,102 @@
           "Според анализ на Man Group, Microsoft, Amazon, Meta и Alphabet вече са на път да изразходват за капиталови проекти повече, отколкото бизнесът им генерира като паричен поток — както през 2026, така и през 2027 година, което изтощава паричния резерв, позволявал им по-рано да изкупуват обратно акции при спадове на пазара. Компании с тежки разходи и големи емисии на дълг, сред които Oracle и Alphabet, са паднали между 25% и 45% от юнския си връх до затварянето на пазара в миналия петък, докато Apple — която до голяма степен остана извън надпреварата за AI инфраструктура — е нараснала с почти 20% за същия период, отбелязва Тейлър. За разлика от тях Anthropic вече генерира паричен поток и е близо до нулева точка по свободния паричен поток, добавя той."
         ]
       }
+    },
+    {
+      "slug": "cnbc-huang-return-ai-jitters-buy-weakness",
+      "source": "cnbc.com",
+      "sourceUrl": "https://www.cnbc.com/investingclub/2026/11/27/jensen-huangs-return-did-little-to-ease-ai-jitters-we-bought-on-weakness.html",
+      "published": "2026-11-27",
+      "added": "2026-11-29",
+      "image": "images/cnbc-huang-return-ai-jitters-buy-weakness.svg",
+      "en": {
+        "title": "Huang's Return to Nvidia Fails to Calm Wall Street's AI Jitters",
+        "lead": "Jensen Huang's reinstatement as Nvidia's CEO triggered a sharp rally, but hot inflation data, new tariffs and a $44 billion cybersecurity merger kept markets volatile through a holiday-shortened week.",
+        "keywords": [
+          "Jensen Huang",
+          "Nvidia",
+          "AI stocks",
+          "inflation",
+          "CrowdStrike",
+          "Zscaler"
+        ],
+        "body": [
+          "Wall Street closed out a holiday-shortened week with sharp swings, as investors weighed Jensen Huang's return to Nvidia against renewed worries about inflation and the broader AI trade. The Nasdaq Composite gained 6.6% for the week, the S&P 500 rose 5.6% and the Dow Jones Industrial Average added 5.5%. Monday was the best session for the Nasdaq and S&P 500 since April 2025, but the rally faded quickly: by Wednesday the Nasdaq had tumbled as much as 4.6% intraday before paring losses.",
+          "The rebound followed Nvidia's decision to reinstate Huang as chief executive on Monday, days after he had resigned on November 12 amid a scandal involving an alleged Chinese spy. President Donald Trump told CNBC he had personally pressed Nvidia's board to bring Huang back, citing the chipmaker's importance to U.S. national interests. Nvidia shares jumped more than 31% on Monday, erasing nearly all of their post-resignation losses, before slipping roughly 5.9% on Tuesday and 4% on Wednesday.",
+          "The relief proved short-lived once a fresh batch of economic data landed. Wednesday's PCE price index showed annual inflation accelerating to 3.8% in October, nearly double the Federal Reserve's 2% target, with core inflation at 3.3%. The Trump administration also unveiled new tariffs on more than a dozen trading partners the same week. Traders responded by pricing in a 98% probability of a quarter-point Fed rate hike in December, up from 93.5% a week earlier, according to the CME FedWatch tool.",
+          "Cybersecurity also drove headlines: CrowdStrike announced Monday it would acquire rival Zscaler for roughly $44 billion in its largest deal to date, expanding its addressable market by an estimated $185 billion. Investors reacted unevenly — CrowdStrike shares fell about 9% on dilution concerns despite strong quarterly results, while Zscaler jumped more than 17%. CEO George Kurtz called the combination \"a winning combination\" that fills a gap in CrowdStrike's network-security coverage.",
+          "With the market's momentum gauge, the S&P Oscillator, pushing deeper into oversold territory at -8.75%, portfolio managers used the volatility to add to positions. Alphabet and Goldman Sachs shares were both bought on recent weakness, with Alphabet trading near 19 times estimated 2027 earnings and Goldman down roughly 30% from its July highs.",
+          "Despite Huang's reinstatement, analysts say the AI trade still faces headwinds: political resistance to new data centers, uncertainty over chip exports to China and a more hawkish Fed. Anthropic's shares, meanwhile, slipped below their $83 IPO price during the week, a reminder that enthusiasm for AI stocks remains fragile."
+        ]
+      },
+      "bg": {
+        "title": "Завръщането на Хуанг в Nvidia не успокои нервността на инвеститорите около AI",
+        "lead": "Възстановяването на Дженсън Хуанг като изпълнителен директор на Nvidia предизвика рязко рали, но горещи данни за инфлацията, нови тарифи и сделка за 44 млрд. долара в киберсигурността запазиха пазарите нестабилни през празничната седмица.",
+        "keywords": [
+          "Дженсън Хуанг",
+          "Nvidia",
+          "AI акции",
+          "инфлация",
+          "CrowdStrike",
+          "Zscaler"
+        ],
+        "body": [
+          "Уолстрийт приключи поредна седмица с рязки колебания, тъй като инвеститорите претегляха завръщането на Дженсън Хуанг в Nvidia на фона на подновени притеснения за инфлацията и по-широкия AI сектор. Индексът Nasdaq Composite поскъпна с 6,6% за седмицата, S&P 500 добави 5,6%, а Dow Jones — 5,5%. Понеделникът бе най-добрата сесия за Nasdaq и S&P 500 от април 2025 г. насам, но ралито бързо се изпари: до сряда Nasdaq пропадаше с до 4,6% в рамките на деня, преди да свие част от загубите.",
+          "Възстановяването дойде след решението на Nvidia да върне Хуанг на поста изпълнителен директор в понеделник, само дни след като той подаде оставка на 12 ноември заради скандал с предполагаем китайски шпионин. Президентът Доналд Тръмп заяви пред CNBC, че лично е оказал натиск върху борда на Nvidia да го върне, позовавайки се на значението на компанията за националните интереси на САЩ. Акциите на Nvidia скочиха с над 31% в понеделник, изтривайки почти всички загуби от оставката му, преди да паднат с около 5,9% във вторник и с 4% в сряда.",
+          "Облекчението обаче се оказа краткотрайно, щом постъпиха нови икономически данни. Индексът на цените PCE за сряда показа ускорение на годишната инфлация до 3,8% през октомври — почти двойно над целта на Федералния резерв от 2%, а базовата инфлация достигна 3,3%. Същата седмица администрацията на Тръмп обяви нови тарифи срещу над дузина търговски партньори. В резултат пазарните участници заложиха на 98% вероятност за повишение на лихвите с четвърт пункт през декември, спрямо 93,5% седмица по-рано, според данните на CME FedWatch.",
+          "Киберсигурността също бе в центъра на новините: в понеделник CrowdStrike обяви придобиването на конкурента си Zscaler за около 44 млрд. долара — най-голямата сделка в историята на компанията, която разширява адресируемия й пазар с приблизително 185 млрд. долара. Реакцията на инвеститорите беше смесена — акциите на CrowdStrike паднаха с около 9% заради притеснения от разводняване на капитала, въпреки силните тримесечни резултати, докато Zscaler поскъпна с над 17%. Изпълнителният директор Джордж Кърц определи сделката като „печеливша комбинация“, която запълва празнина в покритието на CrowdStrike в мрежовата сигурност.",
+          "С индикатора за пазарна инерция S&P Oscillator, навлизащ все по-дълбоко в зона на превишена продаденост (-8,75%), портфолио мениджърите се възползваха от волатилността, за да увеличат позициите си. Акциите на Alphabet и Goldman Sachs бяха купени при слабостта, като Alphabet се търгуваше на около 19 пъти очакваната печалба за 2027 г., а Goldman бе поевтинял с около 30% спрямо юлските си върхове.",
+          "Въпреки възстановяването на Хуанг, анализаторите смятат, че секторът на изкуствения интелект продължава да се изправя пред пречки: политическа съпротива срещу нови центрове за данни, неяснота около износа на чипове за Китай и по-ястребски настроен Федерален резерв. Междувременно акциите на Anthropic паднаха под цената си от IPO — 83 долара — за седмицата, напомняне, че ентусиазмът около AI акциите остава крехък."
+        ]
+      }
+    },
+    {
+      "slug": "cnbc-latin-america-ai-infrastructure",
+      "source": "cnbc.com",
+      "sourceUrl": "https://www.cnbc.com/2026/11/26/latin-america-copper-energy-ai-investment.html",
+      "published": "2026-11-26",
+      "added": "2026-11-29",
+      "image": "images/cnbc-latin-america-ai-infrastructure.svg",
+      "en": {
+        "title": "Latin America's Copper and Energy Face a Test as AI Demand Grows",
+        "lead": "Chile, Argentina and Brazil hold the copper, oil and renewable power that the global AI buildout needs, but analysts say weak infrastructure and financing gaps will decide how much of that boom reaches the region.",
+        "keywords": [
+          "Latin America",
+          "copper",
+          "AI data centers",
+          "Chile",
+          "Brazil",
+          "Argentina"
+        ],
+        "body": [
+          "Rising demand from data centers and global electrification is raising the value of Latin America's copper, energy and mineral resources, as investors look beyond the United States and Asia for materials to support the artificial intelligence buildout. Chile, Argentina and Brazil each illustrate a different piece of the opportunity — copper supply, export infrastructure, renewable power and rare earths — but analysts say the real test is whether governments can turn those resources into viable projects. Michele Della Vigna, head of natural resources research at Goldman Sachs, said energy demand growth is accelerating and the world needs every available energy source. Ben Kumar of wealth manager 7IM rated the region's near-term outlook \"neutral\" but said it could turn positive within months if the mining and materials cycle continues.",
+          "Chile, the world's top copper producer, saw output fall 8.5% in the first nine months of 2026 due to lower ore grades and operational disruptions, according to state copper commission Cochilco. Refined copper demand is projected to grow 1.6% in 2026 and 2% in 2027, per the International Copper Study Group, outpacing supply. Cochilco raised its 2027 price forecast to $5.95 a pound from $5.10, and analysts say state producer Codelco has room to expand output, including through proposed public-private partnerships.",
+          "Goldman Sachs forecasts global power demand for data centers will grow 170% by 2030, while the International Energy Agency projects data center electricity consumption will rise from 485 terawatt-hours in 2025 to 950 terawatt-hours by 2030. Yet Latin America refined only 26% of the copper it mined in 2025, the IEA found, leaving most of the value-added processing elsewhere. Marimaca Copper Corp selected a lender for a $400 million debt facility in October to build a Chilean open-pit mine expected to produce 50,000 metric tons of refined copper annually starting in 2029.",
+          "Argentina has abundant oil and gas but has historically lacked the infrastructure to move it to global markets. International capital has recently returned to fund pipelines and port capacity tied to the Vaca Muerta shale basin, and producers including Chevron and veteran oil executive Harold Hamm have expanded their investments there, according to Signum Global Advisors analyst Rafael Ch.",
+          "Brazil, where renewables supplied about 89% of electricity in 2025 according to its Ministry of Mines and Energy, is positioned to benefit as power-hungry data centers expand, said Hightower Advisors strategist Stephanie Link. The country also holds the world's second-largest rare-earth reserves at an estimated 11 million metric tons, behind only China's 44 million tons — though its 2025 output of 2,000 metric tons remains far below China's 270,000 tons, per U.S. Geological Survey data.",
+          "Analysts caution that incentives and policy stability will determine whether investment materializes. Citi's Luis Costa said government support must persist since infrastructure projects take years to build, while the World Bank projects regional growth of just 2.2% amid high borrowing costs. Argentina's October 2027 election adds uncertainty: Ch warned that a return to currency controls could delay even attractive oil projects, though Ninety One's Nicolas Jaquier said markets could tolerate a more pragmatic opposition government."
+        ]
+      },
+      "bg": {
+        "title": "Латинска Америка залага на мед и енергия на фона на растящото търсене на AI",
+        "lead": "Чили, Аржентина и Бразилия притежават медта, петрола и възобновяемата енергия, от които се нуждае глобалният бум на изкуствения интелект, но анализатори предупреждават, че слабата инфраструктура и недостигът на финансиране ще определят колко от този бум ще достигне до региона.",
+        "keywords": [
+          "Латинска Америка",
+          "мед",
+          "AI центрове за данни",
+          "Чили",
+          "Бразилия",
+          "Аржентина"
+        ],
+        "body": [
+          "Нарастващото търсене от центрове за данни и глобалната електрификация повишава стойността на медта, енергията и минералните ресурси на Латинска Америка, тъй като инвеститорите търсят извън САЩ и Азия материали в подкрепа на бума на изкуствения интелект. Чили, Аржентина и Бразилия илюстрират различни части от възможността — доставки на мед, инфраструктура за износ, възобновяема енергия и редкоземни елементи — но анализаторите смятат, че истинският тест е дали правителствата могат да превърнат тези ресурси в жизнеспособни проекти. Мишел дела Виня, ръководител на изследванията в сферата на природните ресурси в Goldman Sachs, заяви, че растежът на търсенето на енергия се ускорява и светът се нуждае от всеки наличен енергиен източник. Бен Кумар от управляващата активи компания 7IM определи краткосрочните перспективи на региона като „неутрални“, но посочи, че те могат да се подобрят в рамките на месеци, ако цикълът в добива на суровини продължи.",
+          "В Чили, най-големия производител на мед в света, добивът спадна с 8,5% през първите девет месеца на 2026 г. заради по-ниско съдържание на руда и оперативни прекъсвания, сочат данни на държавната комисия по мед Cochilco. Търсенето на рафинирана мед се очаква да нарасне с 1,6% през 2026 г. и с 2% през 2027 г., според International Copper Study Group, изпреварвайки предлагането. Cochilco повиши прогнозата си за цената през 2027 г. до 5,95 долара за фунт от 5,10 долара, а анализатори смятат, че държавният производител Codelco има възможност да увеличи добива, включително чрез предлагани публично-частни партньорства.",
+          "Goldman Sachs прогнозира, че глобалното търсене на енергия за центрове за данни ще нарасне със 170% до 2030 г., докато Международната агенция по енергетика очаква потреблението на електроенергия от центрове за данни да нарасне от 485 терават-часа през 2025 г. до 950 терават-часа до 2030 г. Въпреки това Латинска Америка е рафинирала само 26% от добитата през 2025 г. мед, установява агенцията, оставяйки по-голямата част от преработката с добавена стойност извън региона. Marimaca Copper Corp избра кредитор за кредитна линия от 400 млн. долара през октомври за изграждане на открита мина в Чили, която се очаква да произвежда 50 000 метрични тона рафинирана мед годишно, считано от 2029 г.",
+          "Аржентина разполага с богати запаси от нефт и газ, но традиционно й липсва инфраструктура, за да ги изнася към световните пазари. Международен капитал наскоро се върна, за да финансира тръбопроводи и пристанищен капацитет, свързани с шистовия басейн Вака Муерта, а производители като Chevron и ветеранът в петролния бизнес Харолд Хам разшириха инвестициите си там, според анализатора на Signum Global Advisors Рафаел Ч.",
+          "Бразилия, където възобновяемите източници осигуряват около 89% от електроенергията през 2025 г. според тамошното Министерство на мините и енергетиката, е в добра позиция да се възползва от разрастването на енергоемките центрове за данни, посочи стратегът на Hightower Advisors Стефани Линк. Страната разполага и с вторите по големина запаси от редкоземни елементи в света — около 11 милиона метрични тона, след Китай с 44 милиона тона — макар добивът й през 2025 г. от 2000 метрични тона да остава далеч под китайските 270 000 тона, по данни на Геологическата служба на САЩ.",
+          "Анализаторите предупреждават, че стимулите и политическата стабилност ще определят дали инвестициите ще се материализират. Луис Коста от Citi заяви, че държавната подкрепа трябва да продължи, тъй като инфраструктурните проекти отнемат години за изграждане, докато Световната банка прогнозира ръст на региона от едва 2,2% на фона на високи разходи по заемите. Изборите в Аржентина през октомври 2027 г. добавят неяснота: Ч предупреди, че връщане към валутен контрол може да отложи дори атрактивни петролни проекти, макар Николас Жакие от Ninety One да посочи, че пазарите биха приели по-прагматично опозиционно правителство."
+        ]
+      }
     }
   ]
 }
