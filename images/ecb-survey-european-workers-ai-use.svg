@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="A level balance scale with EU and US emblems on each pan, flanked by two rising bar charts of equal height">
+  <defs>
+    <linearGradient id="bgEcb" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#101a28"/><stop offset="1" stop-color="#17263a"/>
+    </linearGradient>
+    <linearGradient id="barEu" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f0d890"/><stop offset="1" stop-color="#8a6a3a"/>
+    </linearGradient>
+    <linearGradient id="barUs" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8aa8e0"/><stop offset="1" stop-color="#3a4a78"/>
+    </linearGradient>
+    <radialGradient id="glowEcb" cx="0.5" cy="0.5" r="0.55">
+      <stop offset="0" stop-color="#d8c080" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#d8c080" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bgEcb)"/>
+  <circle cx="400" cy="230" r="200" fill="url(#glowEcb)"/>
+
+  <g transform="translate(120,330)">
+    <rect x="0" y="-30" width="22" height="30" fill="url(#barEu)" rx="3"/>
+    <rect x="30" y="-55" width="22" height="55" fill="url(#barEu)" rx="3"/>
+    <rect x="60" y="-95" width="22" height="95" fill="url(#barEu)" rx="3"/>
+    <rect x="90" y="-150" width="22" height="150" fill="url(#barEu)" rx="3"/>
+  </g>
+
+  <g transform="translate(548,330)">
+    <rect x="0" y="-150" width="22" height="150" fill="url(#barUs)" rx="3"/>
+    <rect x="30" y="-120" width="22" height="120" fill="url(#barUs)" rx="3"/>
+    <rect x="60" y="-85" width="22" height="85" fill="url(#barUs)" rx="3"/>
+    <rect x="90" y="-60" width="22" height="60" fill="url(#barUs)" rx="3"/>
+  </g>
+
+  <g stroke="#d8c080" stroke-width="3" fill="none">
+    <line x1="400" y1="120" x2="400" y2="300"/>
+    <line x1="280" y1="150" x2="520" y2="150"/>
+  </g>
+  <circle cx="400" cy="112" r="10" fill="#f0d890"/>
+
+  <g stroke="#d8c080" stroke-width="2.5" fill="none">
+    <line x1="280" y1="150" x2="248" y2="222"/>
+    <line x1="280" y1="150" x2="312" y2="222"/>
+    <path d="M240 222 A40 26 0 0 0 320 222 Z" fill="#17263a" stroke="#d8c080"/>
+  </g>
+  <circle cx="280" cy="198" r="16" fill="none" stroke="#f0d890" stroke-width="2.5"/>
+  <text x="280" y="203" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#f0d890">EU</text>
+
+  <g stroke="#9ab4e8" stroke-width="2.5" fill="none">
+    <line x1="520" y1="150" x2="488" y2="222"/>
+    <line x1="520" y1="150" x2="552" y2="222"/>
+    <path d="M480 222 A40 26 0 0 0 560 222 Z" fill="#17263a" stroke="#9ab4e8"/>
+  </g>
+  <circle cx="520" cy="198" r="16" fill="none" stroke="#9ab4e8" stroke-width="2.5"/>
+  <text x="520" y="203" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#9ab4e8">US</text>
+
+  <rect x="372" y="300" width="56" height="18" fill="#101a28" stroke="#d8c080" stroke-width="2"/>
+
+  <text x="400" y="440" text-anchor="middle" font-family="Georgia, serif" font-size="22" letter-spacing="5" fill="#eaf0f8">AI USE AT WORK</text>
+  <text x="400" y="466" text-anchor="middle" font-family="Georgia, serif" font-size="12" letter-spacing="3" fill="#8aa0b8">EUROPE CATCHES UP WITH THE US, ECB SURVEY FINDS</text>
+</svg>

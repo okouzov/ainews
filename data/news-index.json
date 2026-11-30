@@ -26706,6 +26706,54 @@
           "Анализаторите предупреждават, че стимулите и политическата стабилност ще определят дали инвестициите ще се материализират. Луис Коста от Citi заяви, че държавната подкрепа трябва да продължи, тъй като инфраструктурните проекти отнемат години за изграждане, докато Световната банка прогнозира ръст на региона от едва 2,2% на фона на високи разходи по заемите. Изборите в Аржентина през октомври 2027 г. добавят неяснота: Ч предупреди, че връщане към валутен контрол може да отложи дори атрактивни петролни проекти, макар Николас Жакие от Ninety One да посочи, че пазарите биха приели по-прагматично опозиционно правителство."
         ]
       }
+    },
+    {
+      "slug": "ecb-survey-european-workers-ai-use",
+      "source": "bloomberg.com",
+      "sourceUrl": "https://www.bloomberg.com/news/articles/2026-11-27/european-workers-ai-use-on-par-with-that-of-us-peers-ecb-says",
+      "published": "2026-11-27",
+      "added": "2026-11-30",
+      "image": "images/ecb-survey-european-workers-ai-use.svg",
+      "en": {
+        "title": "European Workers' AI Use at Work Matches US Levels, ECB Finds",
+        "lead": "A survey cited by Bloomberg finds that weekly AI use among employees in the euro area has caught up with their American counterparts, a sharp shift after years in which US workers led adoption by a wide margin.",
+        "keywords": [
+          "AI adoption",
+          "ECB",
+          "European Central Bank",
+          "AI at work",
+          "Europe",
+          "United States"
+        ],
+        "body": [
+          "Bloomberg reported on November 27 that a new survey found weekly AI use among European workers is now on par with usage in the United States, based on data compiled with input from the European Central Bank. The finding marks a notable narrowing of a gap that, as recently as a year ago, had US adoption running well ahead of Europe's.",
+          "The result builds on a broader pattern the ECB itself has tracked. The bank's Consumer Expectations Survey, which polls roughly 20,000 people a month across 11 euro-area countries, has shown AI use at work more than doubling in two years: from 26% of workers in 2024 to 41% in 2025 and 52% in 2026. Among those who already use AI, the average is now about three days a week, the ECB said in an August blog post.",
+          "The adoption curve has not been even across tasks. Workers who use AI to generate or debug code report the largest time savings, nearly eight hours a week, but that remains a niche use case, taken up by only around 8% of workers so far. Broader clerical and writing tasks see smaller but still meaningful gains.",
+          "Even with usage climbing, roughly half of euro-area workers still do not touch AI tools at all, and the ECB found 41% of workers, and 34% of managers, say they are simply not interested in using it. Enthusiasm has also cooled slightly: the share of workers with a positive view of AI at work slipped from 43% to 41% over the past year, even as usage rose.",
+          "The reported convergence with the US is notable because earlier comparisons pointed the other way. A study by economists including Alexander Bick found that 43% of US workers used AI on the job in 2026 versus 32% in Europe, with US firms also adopting AI at nearly double the rate of their EU counterparts. Economists have cautioned that figures from different surveys, with different wording and samples, are not strictly comparable, a caveat the ECB itself has raised when discussing US-Europe gaps.",
+          "Still, the direction of travel is clear: Europe's adoption curve is steepening even as enthusiasm stops climbing, a combination that will likely keep AI's economic and productivity effects high on the ECB's list of things to watch as it assesses the bloc's growth outlook into 2027."
+        ]
+      },
+      "bg": {
+        "title": "Употребата на AI сред европейските работници достигна нивата в САЩ, показва проучване на ЕЦБ",
+        "lead": "Проучване, цитирано от Bloomberg, установява, че седмичната употреба на AI сред служителите в еврозоната вече се изравнява с тази на американските им колеги — рязка промяна след години, в които САЩ водеха с голяма преднина.",
+        "keywords": [
+          "AI в Европа",
+          "ЕЦБ",
+          "Европейска централна банка",
+          "AI на работното място",
+          "Европа",
+          "САЩ"
+        ],
+        "body": [
+          "Bloomberg съобщи на 27 ноември, че ново проучване показва: седмичната употреба на AI сред европейските работници вече е на нивото на тази в Съединените щати, въз основа на данни, събрани с принос от Европейската централна банка. Констатацията бележи забележимо стопяване на разликата, която само преди година поставяше САЩ далеч напред в усвояването на технологията.",
+          "Резултатът се вписва в по-широка тенденция, която ЕЦБ следи от известно време. Проучването на потребителските очаквания на банката, което обхваща около 20 000 души месечно в 11 държави от еврозоната, показва, че употребата на AI на работното място се е увеличила повече от двойно за две години — от 26% от работниците през 2024 г. на 41% през 2025 г. и 52% през 2026 г. Сред тези, които вече го използват, средната честота сега е около три дни седмично, посочи ЕЦБ в публикация от август.",
+          "Темпото на усвояване не е еднакво за всички задачи. Работниците, които използват AI за писане или отстраняване на грешки в код, отчитат най-голямата икономия на време — близо осем часа седмично — но това остава нишова практика, прилагана засега от само около 8% от работниците. По-масовите административни и текстови задачи носят по-скромна, но все пак осезаема полза.",
+          "Въпреки растящата употреба, около половината от работниците в еврозоната все още не докосват AI инструменти, а ЕЦБ установи, че 41% от работниците, и 34% от мениджърите, просто нямат интерес да ги използват. Нагласите също леко са се охладили: делът на работниците с положително отношение към AI на работното място е спаднал от 43% на 41% през последната година, въпреки нарастващата употреба.",
+          "Отчетеното изравняване със САЩ е забележимо, защото по-ранни сравнения сочеха в обратна посока. Изследване на икономисти, сред които Александър Бик, установи, че през 2026 г. 43% от американските работници използват AI на работното си място, срещу 32% в Европа, а американските компании внедряват технологията с почти двойно по-висок темп от европейските. Икономисти предупреждават, че данни от различни проучвания, с различна формулировка на въпросите и различни извадки, не са строго съпоставими — уговорка, която самата ЕЦБ прави, когато обсъжда разликите между САЩ и Европа.",
+          "Независимо от това посоката е ясна: кривата на усвояване в Европа се изостря, докато ентусиазмът спира да расте — комбинация, която вероятно ще държи икономическите ефекти и ефектите върху производителността от AI сред темите, които ЕЦБ ще следи внимателно при оценката на перспективите за растеж на еврозоната до 2027 г."
+        ]
+      }
     }
   ]
 }
