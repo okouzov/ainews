@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="A hospital staff calendar grid with a clock">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b1a2e"/><stop offset="1" stop-color="#15304f"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5fa8e0"/><stop offset="1" stop-color="#2e6fae"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect x="190" y="110" width="420" height="260" rx="18" fill="url(#card)" opacity="0.94"/>
+  <rect x="190" y="110" width="420" height="55" rx="18" fill="#1d4d82"/>
+  <circle cx="240" cy="100" r="9" fill="#dff1ff"/>
+  <circle cx="560" cy="100" r="9" fill="#dff1ff"/>
+  <g stroke="#0e3a66" stroke-width="3">
+    <line x1="230" y1="195" x2="570" y2="195"/>
+    <line x1="230" y1="240" x2="570" y2="240"/>
+    <line x1="230" y1="285" x2="570" y2="285"/>
+    <line x1="230" y1="330" x2="570" y2="330"/>
+    <line x1="300" y1="165" x2="300" y2="355"/>
+    <line x1="400" y1="165" x2="400" y2="355"/>
+    <line x1="500" y1="165" x2="500" y2="355"/>
+  </g>
+  <rect x="235" y="200" width="55" height="30" rx="5" fill="#eafaff" opacity="0.85"/>
+  <rect x="405" y="245" width="55" height="30" rx="5" fill="#eafaff" opacity="0.6"/>
+  <rect x="340" y="290" width="55" height="30" rx="5" fill="#eafaff" opacity="0.85"/>
+  <rect x="505" y="200" width="55" height="30" rx="5" fill="#eafaff" opacity="0.6"/>
+  <g transform="translate(600,380)">
+    <circle r="46" fill="#eafaff"/>
+    <circle r="46" fill="none" stroke="#1d4d82" stroke-width="6"/>
+    <line x1="0" y1="0" x2="0" y2="-26" stroke="#1d4d82" stroke-width="6" stroke-linecap="round"/>
+    <line x1="0" y1="0" x2="18" y2="10" stroke="#1d4d82" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <text x="400" y="448" text-anchor="middle" font-family="Georgia, serif" font-size="25" letter-spacing="6" fill="#dff1ff">HOSPITAL ROTAS</text>
+  <text x="400" y="477" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="5" fill="#7fb2e0">AI SCHEDULING &#183; NHS</text>
+</svg>

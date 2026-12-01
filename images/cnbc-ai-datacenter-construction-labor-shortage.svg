@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="A construction crane beside a data center server rack building">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a1708"/><stop offset="1" stop-color="#4a2a0d"/>
+    </linearGradient>
+    <linearGradient id="bldg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f2a65a"/><stop offset="1" stop-color="#d1792b"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg2)"/>
+  <rect x="150" y="160" width="46" height="240" fill="#6b4420"/>
+  <rect x="100" y="150" width="340" height="18" fill="#6b4420"/>
+  <line x1="420" y1="168" x2="420" y2="250" stroke="#6b4420" stroke-width="6"/>
+  <rect x="405" y="245" width="34" height="12" fill="#3a2410"/>
+  <g>
+    <rect x="330" y="150" width="340" height="230" rx="10" fill="url(#bldg)"/>
+    <rect x="330" y="150" width="340" height="230" rx="10" fill="none" stroke="#7a4210" stroke-width="4"/>
+    <g stroke="#7a4210" stroke-width="5">
+      <line x1="360" y1="190" x2="640" y2="190"/>
+      <line x1="360" y1="230" x2="640" y2="230"/>
+      <line x1="360" y1="270" x2="640" y2="270"/>
+      <line x1="360" y1="310" x2="640" y2="310"/>
+      <line x1="360" y1="350" x2="640" y2="350"/>
+    </g>
+    <circle cx="615" cy="170" r="6" fill="#2a1708"/>
+    <circle cx="615" cy="210" r="6" fill="#2a1708"/>
+    <circle cx="615" cy="250" r="6" fill="#2a1708"/>
+  </g>
+  <g fill="#3a2410">
+    <rect x="195" y="396" width="500" height="10"/>
+    <circle cx="230" cy="406" r="9"/>
+    <circle cx="470" cy="406" r="9"/>
+    <circle cx="650" cy="406" r="9"/>
+  </g>
+  <text x="400" y="448" text-anchor="middle" font-family="Georgia, serif" font-size="25" letter-spacing="6" fill="#ffe9d1">LABOR SHORTAGE</text>
+  <text x="400" y="477" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="5" fill="#d99a5e">AI DATA CENTERS &#183; TEXAS</text>
+</svg>

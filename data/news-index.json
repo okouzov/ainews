@@ -1,6 +1,152 @@
 {
   "items": [
     {
+      "slug": "techcrunch-ai-secretly-record-dates-privacy",
+      "source": "techcrunch.com",
+      "sourceUrl": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "published": "2026-11-29",
+      "added": "2026-12-01",
+      "image": "images/techcrunch-ai-secretly-record-dates-privacy.svg",
+      "en": {
+        "title": "Don’t Use AI to Secretly Record Your Dates, Daters Warned",
+        "lead": "A New York Times profile of a man who secretly recorded his dates to get AI-generated feedback from Claude has become a cautionary tale about the line between legal and creepy uses of AI in dating.",
+        "keywords": [
+          "AI and dating",
+          "Claude",
+          "privacy",
+          "Hinge",
+          "call recording",
+          "consent"
+        ],
+        "body": [
+          "A hedge fund manager in his late twenties, identified only by his middle name, Kyle, first turned to AI to improve his photos on the dating app Hinge. The new photos brought plenty of matches, according to the New York Times, but he kept getting ghosted after a date or two.",
+          "So before dates he was especially excited about, Kyle began placing his phone face-down on the table and recording the conversation with Granola, an AI transcription app. He then uploaded the transcripts to Anthropic’s chatbot, Claude, and asked it for a “post-date intelligence report.”",
+          "In one case, after Kyle talked at length about peptides on a date, Claude reportedly advised him never to mention “gray-market” products to a woman who worked in FDA compliance.",
+          "The recordings took place in New York, a one-party consent state, meaning Kyle did not legally need his dates’ permission to record them — though laws vary widely by state.",
+          "When a Times reporter told some of Kyle’s dates about the recordings, one said it wasn’t okay to be recorded without consent, while another called it “bizarre” and said she couldn’t date someone who trusted AI that much. Kyle told the paper he regretted making the recordings.",
+          "In October, Hinge banned Kyle, a restriction that also covers other Match-owned apps including Tinder and The League. A Match spokesperson declined to explain the reason, and TechCrunch notes it’s unlikely AI use was the sole cause.",
+          "The episode underscores that something can be perfectly legal and still feel unsettling — a reminder for anyone tempted to bring AI that deep into their dating life."
+        ]
+      },
+      "bg": {
+        "title": "Не записвайте тайно срещите си с AI, предупреждават след вирусен случай",
+        "lead": "Профил на New York Times за мъж, който тайно записвал срещите си, за да получи AI анализ от Claude, се превърна в предупредителна история за границата между законно и смущаващо използване на AI в срещите.",
+        "keywords": [
+          "AI и запознанства",
+          "Claude",
+          "поверителност",
+          "Hinge",
+          "записване на разговори",
+          "съгласие"
+        ],
+        "body": [
+          "Мениджър на хедж фонд в края на двайсетте си години, познат само с второто си име Кайл, първо прибягнал до AI, за да подобри снимките си в приложението за запознанства Hinge. Новите снимки му донесли много съвпадения, според New York Times, но той продължавал да бъде отрязван след една-две срещи.",
+          "Затова, преди срещи, за които бил особено ентусиазиран, Кайл започнал да оставя телефона с екрана надолу на масата и да записва разговора с приложението за транскрипция Granola. После качвал записите в чатбота на Anthropic — Claude — и искал от него „разузнавателен доклад след срещата“.",
+          "В един случай, след като Кайл говорил надълго за пептиди по време на среща, Claude му бил посъветвал никога да не споменава „сиви“ продукти пред жена, работеща в съответствие с изискванията на Американската агенция по храните и лекарствата (FDA).",
+          "Записите станали в Ню Йорк — щат, в който е достатъчно съгласието само на една от страните, затова на Кайл не му било нужно правно съгласие от спътничките му. Законите обаче се различават значително между отделните щати.",
+          "Когато репортер на New York Times разказал на някои от бившите дати на Кайл за записите, една от тях казала, че не е нормално да бъдеш записван без съгласие, а друга нарекла случката „странна“ и казала, че не би могла да се среща с човек, който „толкова вярва на AI“. Самият Кайл казал, че се разкайва за записите.",
+          "През октомври Hinge го блокирало — забраната обхваща и други приложения на Match, включително Tinder и The League. Представител на Match отказал да обясни причината, а TechCrunch отбелязва, че е малко вероятно единствената причина да е използването на AI.",
+          "Случаят показва, че нещо напълно законово все пак може да изглежда смущаващо — предупреждение за всеки, който обмисля да вплете AI толкова дълбоко в личния си живот."
+        ]
+      }
+    },
+    {
+      "slug": "cnbc-ai-datacenter-construction-labor-shortage",
+      "source": "cnbc.com",
+      "sourceUrl": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
+      "published": "2026-11-28",
+      "added": "2026-12-01",
+      "image": "images/cnbc-ai-datacenter-construction-labor-shortage.svg",
+      "en": {
+        "title": "AI Data Center Boom Strains US Construction Labor Market",
+        "lead": "The race to build AI data centers is pulling electricians and construction workers away from traditional housing projects, straining local labor markets from Texas to Louisiana — even as a nationwide backlash against the facilities grows.",
+        "keywords": [
+          "AI data centers",
+          "construction labor shortage",
+          "Stargate",
+          "Texas",
+          "electricians",
+          "data center backlash"
+        ],
+        "body": [
+          "In Abilene, Texas, homebuilder Gene Lantrip calls the AI data center boom “a two-edged sword.” Construction there has been fueled in part by the $500 billion Stargate Project, a joint venture of OpenAI, Oracle and Japan’s SoftBank, which has drawn thousands of workers to the area and filled it with RV parks and temporary housing.",
+          "The strain is national. The Associated Builders and Contractors trade group estimates the US construction industry needs 349,000 net new workers in 2026 just to keep pace with demand, and tech companies are outbidding traditional builders for scarce labor. Abilene electrician Scotty Wristen says data center employers pay “at least triple” what local firms can offer — one commercial electrical company, he says, lost 42 workers in a single day.",
+          "Higher pay is also drawing workers to remote, rural sites, such as Meta’s Hyperion data center under construction in Richland Parish, Louisiana, a project expected to cost more than $50 billion.",
+          "Meta, Google and Amazon are spending millions of dollars on training programs that place aspiring tradespeople at data center sites for paid, hands-on experience. The Associated Builders and Contractors is partnering with Meta on its $115 million American Workforce Academy, which the company calls a “fast-track” into skilled trades.",
+          "The buildout is colliding with politics. President Trump has threatened a “tremendous tax” on companies that build data centers outside the US, while voters in the November midterms broadly backed restrictions on new facilities. Texas Governor-elect Gina Hinojosa has called for a statewide moratorium on data centers until new rules give residents more say.",
+          "Developer Anita Verma-Lallian of Arizona Land Consulting says restrictions could paradoxically increase demand by constraining supply, pushing builders to race to finish projects before rules tighten. She calls Texas a market facing “some uncertainty” and points to Arizona, with its more moderate stance on data centers, as a likely beneficiary if labor and projects shift states."
+        ]
+      },
+      "bg": {
+        "title": "Строителният бум около AI центрове за данни изтощава пазара на труда в САЩ",
+        "lead": "Надпреварата за изграждане на AI центрове за данни изтегля електротехници и строителни работници от обичайните жилищни проекти, което натоварва местните пазари на труда от Тексас до Луизиана, докато в страната расте и съпротивата срещу самите центрове.",
+        "keywords": [
+          "AI центрове за данни",
+          "недостиг на строителни работници",
+          "Stargate",
+          "Тексас",
+          "електротехници",
+          "съпротива срещу центрове за данни"
+        ],
+        "body": [
+          "В Абилийн, Тексас, строителят на жилища Джийн Лантрип определя бума около AI центровете за данни като „нож с две остриета“. Строителството там се подхранва отчасти от проекта Stargate на стойност 500 милиарда долара — съвместно начинание на OpenAI, Oracle и японската SoftBank, което привлякло хиляди работници в района и го напълнило с каравани и временни жилища.",
+          "Напрежението е национално. Търговското сдружение Associated Builders and Contractors изчислява, че строителният бранш в САЩ се нуждае от 349 000 нови работници през 2026 г. само за да задържи темпото на търсенето, а технологичните компании наддават над традиционните строители за оскъдната работна ръка. Електротехникът от Абилийн Скоти Ристън казва, че работодателите в центровете за данни плащат „най-малко трикратно“ повече от местните фирми — само за един ден, по думите му, една електротехническа компания загубила 42 работника.",
+          "По-високото заплащане тегли работници и към отдалечени, селски обекти — такъв е случаят с центъра за данни „Хиперион“ на Meta, строящ се в Ричланд Периш, Луизиана, проект на стойност над 50 милиарда долара.",
+          "Meta, Google и Amazon инвестират милиони долари в програми за обучение, които изпращат бъдещи майстори на обекти на центрове за данни за платен практически опит. Associated Builders and Contractors е партньор на Meta в нейната Американска работна академия на стойност 115 милиона долара, която компанията описва като „бърз път“ към занаят с квалификация.",
+          "Строителният бум се сблъсква и с политиката. Президентът Тръмп заплаши с „огромен данък“ компании, които строят центрове за данни извън САЩ, докато избирателите на ноемврийските междинни избори масово подкрепиха ограничения върху нови обекти. Новоизбраната губернаторка на Тексас Джина Инохоса призова за мораториум в щата, докато не бъдат въведени нови правила, които да дадат на жителите по-голямо право на глас.",
+          "Предприемачката Анита Верма-Лалиан от Arizona Land Consulting смята, че ограниченията биха могли парадоксално да увеличат търсенето, стеснявайки предлагането и карайки строителите да бързат да завършат проектите си, преди правилата да се затегнат. Тя определя Тексас като пазар с „известна неяснота“ и посочва Аризона — с по-умерената ѝ позиция към центровете за данни — като вероятен победител, ако работна ръка и проекти се пренасочат към други щати."
+        ]
+      }
+    },
+    {
+      "slug": "cnbc-ai-hospital-scheduling-paperwork",
+      "source": "cnbc.com",
+      "sourceUrl": "https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html",
+      "published": "2026-11-29",
+      "added": "2026-12-01",
+      "image": "images/cnbc-ai-hospital-scheduling-paperwork.svg",
+      "en": {
+        "title": "AI Takes On Hospitals’ Least Glamorous Problem: Staff Schedules",
+        "lead": "Health-tech startups are using AI to untangle hospital staff rotas and cut clinician paperwork time, as burnout and part-time work reshape medical staffing. Founders say giving doctors more control over their schedules could ease burnout and keep them in public healthcare.",
+        "keywords": [
+          "AI in healthcare",
+          "hospital scheduling",
+          "NHS",
+          "clinician burnout",
+          "Patchwork Health",
+          "medical AI"
+        ],
+        "body": [
+          "Dr. Anas Nader, an emergency medicine doctor in the UK, compares shift planning to “a game of Tetris.” He is co-founder of the London-based health-tech company Patchwork Health, and he argues that AI’s biggest opportunity in healthcare may not be in diagnostics or research, but in fixing administrative problems like staff scheduling.",
+          "The core issue is structural: most scheduling systems assume clinicians work full-time, but fewer than 8% of NHS GPs aged 30 to 34 work full-time, and a quarter of junior doctors work part-time, according to a Guardian analysis. That mismatch between staff availability and patient demand leaves hospitals overstaffed on some days and understaffed on others, driving up costly reliance on temporary workers.",
+          "Poor scheduling also takes a toll on morale. A 2025 survey of more than 1,200 resident doctors by the Royal College of Physicians found that 72% cited poor staffing levels and rota gaps as the biggest negative factor in their working environment.",
+          "Patchwork Health began as a marketplace connecting clinicians directly with hospitals that needed shifts filled, and has since evolved into AI-assisted scheduling that weighs clinicians’ preferences against hospital staffing needs. The company says almost 60% of NHS organizations use its products, and Nader estimates the technology can save around £250,000 ($335,000) per specialty per year in temporary-staffing costs. Earlier this year, the Hartree Centre and Alder Hey Children’s NHS Foundation Trust in Liverpool built a similar system to automate on-call rotas.",
+          "AI is also chipping away at paperwork. UK startup Beam helps clinical teams complete assessments and documentation; in one eight-week pilot, six clinicians finished assessments 55% faster, saving an average of 112 minutes each, while the share of clinicians who said admin work hurt their wellbeing fell from 65% to 19%. At Tandem Health, AI drafts clinical notes during consultations for clinicians to review — a shift that former NHS GP Katie Baker says gives doctors back “the part of the job they trained for.”",
+          "Nader argues that burnout isn’t really driven by night shifts or long hours, which he calls “part and parcel of the job,” but by clinicians’ inability to plan their own lives. More flexible, AI-assisted scheduling, he says, could help the NHS retain staff who might otherwise quit."
+        ]
+      },
+      "bg": {
+        "title": "AI се захваща с най-неприятния проблем на болниците — графика на персонала",
+        "lead": "Здравни стартъпи използват AI, за да разплитат болничните графици и да съкратят времето на клиницистите за документация, а непълната заетост и прегарянето преобразяват медицинския персонал. Основателите смятат, че по-голям контрол върху смените може да намали прегарянето и да задържи лекарите в публичното здравеопазване.",
+        "keywords": [
+          "AI в здравеопазването",
+          "болнични графици",
+          "NHS",
+          "прегаряне на лекари",
+          "Patchwork Health",
+          "медицински AI"
+        ],
+        "body": [
+          "Д-р Анас Надер, лекар по спешна медицина във Великобритания, сравнява планирането на смени с „игра на тетрис“. Той е съосновател на лондонската здравно-технологична компания Patchwork Health и смята, че най-голямата възможност на AI в здравеопазването може да не е в диагностиката или изследванията, а в решаването на административни проблеми като графика на персонала.",
+          "Проблемът е структурен — повечето системи за графици приемат, че клиницистите работят на пълен работен ден, но по-малко от 8% от общопрактикуващите лекари на NHS на възраст 30–34 години работят на пълен работен ден, а една четвърт от младшите лекари работят на непълен, показва анализ на The Guardian. Несъответствието между наличността на персонала и реалното търсене оставя болниците с излишък от персонал в някои дни и с недостиг в други, което оскъпява разчитането на временни работници.",
+          "Лошото планиране се отразява и на духа на екипите. Проучване на Кралския колеж на лекарите от 2025 г. сред над 1200 лекари-специализанти показва, че 72% посочват лошите нива на персонал и празнините в графика като най-негативния фактор в работната си среда.",
+          "Patchwork Health започнала като своеобразен пазар, свързващ лекари директно с болници, нуждаещи се от попълване на смени, а след това прераснала в AI-базирано планиране, което съчетава предпочитанията на клиницистите с нуждите на болницата. По думите на компанията почти 60% от организациите в NHS използват неин продукт, а Надер оценява потенциалните спестявания на около 250 000 британски лири (335 000 долара) годишно на специалност от разходи за временен персонал. По-рано тази година центърът Hartree и детската болница Alder Hey в Ливърпул разработиха сходна система за автоматично генериране на дежурства.",
+          "AI навлиза и в документацията. Британската компания Beam помага на здравни екипи с оценки и документи — в осемседмичен пилотен проект шестима клиницисти завършили оценките 55% по-бързо, спестявайки средно 112 минути на оценка, а делът на клиницистите, смятащи, че административната работа вреди на благосъстоянието им, паднал от 65% на 19%. В Tandem Health AI изготвя клинична документация по време на прегледа, а бившата лекарка от NHS Кейти Бейкър казва, че така на лекарите се връща „частта от работата, за която са учили“.",
+          "Надер смята, че истинската причина за прегарянето не са нощните, уикендовите или 12-часовите смени — които нарича „неизменна част от професията“ — а невъзможността да планираш живота си. По-голямата гъвкавост при графика, казва той, може да помогне на NHS да задържи клиницисти, които иначе биха напуснали."
+        ]
+      }
+    },
+    {
       "slug": "bloomberg-elevenlabs-funding-talks-33-billion",
       "source": "bloomberg.com",
       "sourceUrl": "https://www.bloomberg.com/news/articles/2026-11-25/elevenlabs-in-early-talks-for-2027-funding-at-33-billion-value",
