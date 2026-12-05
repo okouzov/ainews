@@ -1,0 +1,26 @@
+<svg viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="bg6" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#101216"/>
+<stop offset="1" stop-color="#181c24"/>
+</linearGradient>
+</defs>
+<rect width="800" height="500" fill="url(#bg6)"/>
+<text x="400" y="55" text-anchor="middle" font-family="Arial" font-size="27" fill="#f2f2f2">Agents at Scale</text>
+<g stroke="#3a4250" stroke-width="2">
+<line x1="400" y1="250" x2="240" y2="170"/>
+<line x1="400" y1="250" x2="560" y2="170"/>
+<line x1="400" y1="250" x2="240" y2="340"/>
+<line x1="400" y1="250" x2="560" y2="340"/>
+<line x1="400" y1="250" x2="400" y2="400"/>
+<line x1="240" y1="170" x2="560" y2="170"/>
+<line x1="240" y1="340" x2="560" y2="340"/>
+</g>
+<circle cx="400" cy="250" r="26" fill="#4285f4"/>
+<circle cx="240" cy="170" r="16" fill="#ea4335"/>
+<circle cx="560" cy="170" r="16" fill="#fbbc05"/>
+<circle cx="240" cy="340" r="16" fill="#34a853"/>
+<circle cx="560" cy="340" r="16" fill="#ea4335"/>
+<circle cx="400" cy="400" r="16" fill="#34a853"/>
+<text x="400" y="440" text-anchor="middle" font-family="Arial" font-size="15" fill="#9aa4b2">Orchestrator + /swarm, coordinating agents</text>
+</svg>

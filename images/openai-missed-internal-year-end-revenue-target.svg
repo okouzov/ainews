@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+<defs>
+<linearGradient id="bgOA" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#0c0a06"/>
+<stop offset="100%" stop-color="#241a0a"/>
+</linearGradient>
+<radialGradient id="glowOA" cx="50%" cy="30%" r="55%">
+<stop offset="0%" stop-color="#d9a441" stop-opacity="0.22"/>
+<stop offset="100%" stop-color="#d9a441" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<rect width="800" height="500" fill="url(#bgOA)"/>
+<rect width="800" height="500" fill="url(#glowOA)"/>
+<g stroke="#3a2d16" stroke-width="1">
+<line x1="140" y1="140" x2="140" y2="380"/>
+<line x1="140" y1="380" x2="660" y2="380"/>
+</g>
+<path d="M160 220 L260 250 L360 200 L460 260 L560 340 L640 310" fill="none" stroke="#d9a441" stroke-width="3"/>
+<g fill="#d9a441">
+<circle cx="160" cy="220" r="5"/>
+<circle cx="260" cy="250" r="5"/>
+<circle cx="360" cy="200" r="5"/>
+<circle cx="460" cy="260" r="5"/>
+<circle cx="560" cy="340" r="5"/>
+</g>
+<g stroke="#8a6a2f" stroke-width="2" stroke-dasharray="6 6" fill="none">
+<path d="M160 220 L260 190 L360 160 L460 150 L560 150 L640 150"/>
+</g>
+<g transform="translate(640,310)">
+<circle r="7" fill="#e85d3c"/>
+</g>
+<text x="660" y="150" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#8a6a2f">target</text>
+<text x="660" y="315" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#e8a988">actual</text>
+<text x="150" y="130" text-anchor="start" font-family="Arial, sans-serif" font-size="22" fill="#e9c988">$</text>
+<text x="400" y="470" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" fill="#e9c988" letter-spacing="1">A revenue target missed, a run rate questioned</text>
+</svg>

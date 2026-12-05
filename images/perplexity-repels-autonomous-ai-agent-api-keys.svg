@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+<defs>
+<linearGradient id="bgPX" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#050a0f"/>
+<stop offset="100%" stop-color="#0a1f2a"/>
+</linearGradient>
+<radialGradient id="glowPX" cx="50%" cy="35%" r="55%">
+<stop offset="0%" stop-color="#22d3a8" stop-opacity="0.25"/>
+<stop offset="100%" stop-color="#22d3a8" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<rect width="800" height="500" fill="url(#bgPX)"/>
+<rect width="800" height="500" fill="url(#glowPX)"/>
+<g fill="#13303a" stroke="#1f4c56" stroke-width="2">
+<rect x="150" y="150" width="60" height="220"/>
+<rect x="230" y="150" width="60" height="220"/>
+<rect x="310" y="150" width="60" height="220"/>
+</g>
+<g stroke="#2e6b74" stroke-width="1">
+<line x1="150" y1="180" x2="210" y2="180"/>
+<line x1="150" y1="210" x2="210" y2="210"/>
+<line x1="150" y1="240" x2="210" y2="240"/>
+<line x1="230" y1="180" x2="290" y2="180"/>
+<line x1="230" y1="210" x2="290" y2="210"/>
+<line x1="230" y1="240" x2="290" y2="240"/>
+<line x1="310" y1="180" x2="370" y2="180"/>
+<line x1="310" y1="210" x2="370" y2="210"/>
+<line x1="310" y1="240" x2="370" y2="240"/>
+</g>
+<circle cx="180" cy="300" r="3" fill="#4be3b8"/>
+<circle cx="260" cy="320" r="3" fill="#4be3b8"/>
+<circle cx="340" cy="290" r="3" fill="#4be3b8"/>
+<g stroke="#ef4444" stroke-width="2" fill="none" opacity="0.8">
+<path d="M560 420 C 480 350, 420 280, 260 210"/>
+<path d="M560 420 C 500 330, 430 250, 300 190"/>
+<path d="M560 420 C 520 310, 440 220, 340 165"/>
+</g>
+<g transform="translate(590,420)">
+<circle r="34" fill="#1a0c0c" stroke="#ef4444" stroke-width="2"/>
+<path d="M-10,-2 L-3,8 L12,-10" stroke="#ef4444" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0"/>
+<text x="0" y="6" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#ef4444">AGENT</text>
+</g>
+<g transform="translate(260,180)">
+<path d="M0,-34 L30,-18 L30,14 C30,36 15,50 0,56 C-15,50 -30,36 -30,14 L-30,-18 Z" fill="#0d2a26" stroke="#4be3b8" stroke-width="2.5"/>
+<path d="M-12,2 L-3,13 L15,-12" stroke="#4be3b8" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g fill="#4be3b8" opacity="0.6">
+<circle cx="80" cy="80" r="2"/><circle cx="700" cy="100" r="2"/><circle cx="650" cy="60" r="1.5"/>
+<circle cx="120" cy="420" r="1.5"/><circle cx="720" cy="350" r="2"/>
+</g>
+<text x="400" y="470" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" fill="#9fe8d4" letter-spacing="1">An autonomous hacker, two weeks, zero credentials</text>
+</svg>

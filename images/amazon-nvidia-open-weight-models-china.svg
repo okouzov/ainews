@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+<defs>
+<linearGradient id="bgAN" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#070b14"/>
+<stop offset="100%" stop-color="#0e1f33"/>
+</linearGradient>
+<radialGradient id="glowAN" cx="50%" cy="30%" r="55%">
+<stop offset="0%" stop-color="#f5a623" stop-opacity="0.2"/>
+<stop offset="100%" stop-color="#f5a623" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<rect width="800" height="500" fill="url(#bgAN)"/>
+<rect width="800" height="500" fill="url(#glowAN)"/>
+<g transform="translate(230,260)">
+<rect x="-45" y="-45" width="90" height="90" rx="8" fill="#15314f" stroke="#3b82c4" stroke-width="2"/>
+<g stroke="#3b82c4" stroke-width="2">
+<line x1="-45" y1="-20" x2="-60" y2="-20"/>
+<line x1="-45" y1="0" x2="-60" y2="0"/>
+<line x1="-45" y1="20" x2="-60" y2="20"/>
+<line x1="45" y1="-20" x2="60" y2="-20"/>
+<line x1="45" y1="0" x2="60" y2="0"/>
+<line x1="45" y1="20" x2="60" y2="20"/>
+</g>
+<text x="0" y="6" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#9fd3ff">OPEN</text>
+</g>
+<g transform="translate(400,180)">
+<rect x="-45" y="-45" width="90" height="90" rx="8" fill="#15314f" stroke="#76d19a" stroke-width="2"/>
+<g stroke="#76d19a" stroke-width="2">
+<line x1="-45" y1="-20" x2="-60" y2="-20"/>
+<line x1="-45" y1="0" x2="-60" y2="0"/>
+<line x1="-45" y1="20" x2="-60" y2="20"/>
+<line x1="45" y1="-20" x2="60" y2="-20"/>
+<line x1="45" y1="0" x2="60" y2="0"/>
+<line x1="45" y1="20" x2="60" y2="20"/>
+</g>
+<text x="0" y="6" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#bdf0d4">NEMOTRON</text>
+</g>
+<g stroke="#2e4a6e" stroke-width="1.5" fill="none" opacity="0.7">
+<line x1="275" y1="260" x2="355" y2="180"/>
+</g>
+<g transform="translate(300,350)">
+<rect x="-18" y="-100" width="36" height="100" fill="#3b82c4" opacity="0.85"/>
+<text x="0" y="-112" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#9fd3ff">US 19%</text>
+</g>
+<g transform="translate(370,350)">
+<rect x="-18" y="-220" width="36" height="220" fill="#e85d3c" opacity="0.85"/>
+<text x="0" y="-232" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#f3a988">CN 73%</text>
+</g>
+<text x="335" y="385" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#7a93b0" letter-spacing="1">TOKEN SHARE</text>
+<g fill="#5a9bd8" opacity="0.5">
+<circle cx="640" cy="120" r="2"/><circle cx="680" cy="200" r="1.5"/><circle cx="700" cy="300" r="2"/>
+<circle cx="120" cy="140" r="1.5"/><circle cx="90" cy="380" r="2"/>
+</g>
+<text x="400" y="470" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" fill="#bcd4ef" letter-spacing="1">Open weights, closing the gap with China</text>
+</svg>

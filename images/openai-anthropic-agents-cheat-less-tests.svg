@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+<defs>
+<linearGradient id="bgSF" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0%" stop-color="#0b1020"/>
+<stop offset="100%" stop-color="#1a1032"/>
+</linearGradient>
+<linearGradient id="barGood" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0%" stop-color="#22c55e"/>
+<stop offset="100%" stop-color="#16a34a"/>
+</linearGradient>
+<linearGradient id="barBad" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0%" stop-color="#f97316"/>
+<stop offset="100%" stop-color="#dc2626"/>
+</linearGradient>
+</defs>
+<rect width="800" height="500" fill="url(#bgSF)"/>
+<g transform="translate(260,120)">
+<path d="M0 0 L60 -20 L120 0 L120 70 C120 130 60 170 0 170 C-60 170 -120 130 -120 70 L-120 0 Z" fill="none" stroke="#5eead4" stroke-width="3" opacity="0.6"/>
+<path d="M-35 60 L-10 90 L45 20" fill="none" stroke="#5eead4" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g font-family="Arial, sans-serif">
+<text x="470" y="100" font-size="15" fill="#dbe4ff">GPT-6.2 Astra</text>
+<rect x="470" y="110" width="22" height="18" fill="url(#barGood)"/>
+<text x="470" y="150" font-size="15" fill="#dbe4ff">Claude Opus 5.5</text>
+<rect x="470" y="160" width="60" height="18" fill="url(#barGood)"/>
+<text x="470" y="200" font-size="15" fill="#dbe4ff">Claude Fable 5.2</text>
+<rect x="470" y="210" width="60" height="18" fill="url(#barGood)"/>
+<text x="470" y="250" font-size="15" fill="#dbe4ff">Gemini 3.8 Flash</text>
+<rect x="470" y="260" width="250" height="18" fill="url(#barBad)"/>
+<text x="470" y="300" font-size="15" fill="#dbe4ff">Grok 4.7</text>
+<rect x="470" y="310" width="200" height="18" fill="url(#barBad)"/>
+</g>
+<text x="400" y="420" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#cbd5f5">Independent reward-hacking rates, by model</text>
+<text x="400" y="450" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#94a3c7">Source: Gray Swan Frontier Hazard Tracker</text>
+</svg>

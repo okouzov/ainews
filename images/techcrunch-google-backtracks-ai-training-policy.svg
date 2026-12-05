@@ -1,0 +1,24 @@
+<svg viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#101418"/>
+<stop offset="1" stop-color="#1a2230"/>
+</linearGradient>
+</defs>
+<rect width="800" height="500" fill="url(#bg3)"/>
+<text x="400" y="60" text-anchor="middle" font-family="Arial" font-size="28" fill="#f2f2f2">Search History, Decoupled</text>
+<rect x="150" y="150" width="500" height="70" rx="35" fill="#242c38" stroke="#3a4455" stroke-width="2"/>
+<circle cx="260" cy="185" r="7" fill="#4285f4"/>
+<circle cx="285" cy="185" r="7" fill="#ea4335"/>
+<circle cx="310" cy="185" r="7" fill="#fbbc05"/>
+<circle cx="335" cy="185" r="7" fill="#34a853"/>
+<text x="370" y="192" font-family="Arial" font-size="18" fill="#c6ccd6">Search history: kept</text>
+<rect x="150" y="260" width="500" height="70" rx="35" fill="#242c38" stroke="#3a4455" stroke-width="2"/>
+<g transform="translate(260,295)">
+<rect x="-26" y="-18" width="52" height="36" rx="18" fill="#3a4455"/>
+<circle cx="18" cy="0" r="14" fill="#34a853"/>
+</g>
+<text x="370" y="302" font-family="Arial" font-size="18" fill="#c6ccd6">AI training: opt-out</text>
+<path d="M400 230 v 30" stroke="#5a6477" stroke-width="3" stroke-dasharray="6 6"/>
+<text x="400" y="400" text-anchor="middle" font-family="Arial" font-size="15" fill="#9aa4b2">One setting, two separate choices</text>
+</svg>

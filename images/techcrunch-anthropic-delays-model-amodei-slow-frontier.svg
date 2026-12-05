@@ -1,0 +1,24 @@
+<svg viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="bg4" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#1a1410"/>
+<stop offset="1" stop-color="#2a1d14"/>
+</linearGradient>
+</defs>
+<rect width="800" height="500" fill="url(#bg4)"/>
+<text x="400" y="58" text-anchor="middle" font-family="Georgia, serif" font-size="28" fill="#f2e6c8">Delaying the Frontier</text>
+<g transform="translate(400,270)">
+<path d="M-90 -140 h180 l-20 90 a90 60 0 0 1 -140 0 z" fill="none" stroke="#e0a458" stroke-width="6"/>
+<path d="M-90 140 h180 l-20 -90 a90 60 0 0 0 -140 0 z" fill="none" stroke="#e0a458" stroke-width="6"/>
+<path d="M-60 -120 L 0 -10 L 60 -120" fill="#e0a458" opacity="0.5"/>
+<path d="M-60 120 L 0 10 L 60 120" fill="#e0a458" opacity="0.85"/>
+</g>
+<g font-family="Arial" font-size="15" fill="#c9a06b">
+<text x="200" y="440">Nov</text>
+<text x="400" y="440" text-anchor="middle">6+ weeks</text>
+<text x="600" y="440" text-anchor="end">Jan</text>
+</g>
+<line x1="180" y1="420" x2="620" y2="420" stroke="#4a3a2a" stroke-width="3"/>
+<circle cx="180" cy="420" r="6" fill="#e0a458"/>
+<circle cx="600" cy="420" r="6" fill="#e0a458"/>
+</svg>

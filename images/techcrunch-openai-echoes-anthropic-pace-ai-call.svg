@@ -1,0 +1,35 @@
+<svg viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#0f1115"/>
+<stop offset="1" stop-color="#1b1f2a"/>
+</linearGradient>
+<linearGradient id="gaugeA" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#10a37f"/>
+<stop offset="1" stop-color="#1fd8a4"/>
+</linearGradient>
+<linearGradient id="gaugeB" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#c76b3c"/>
+<stop offset="1" stop-color="#f0a561"/>
+</linearGradient>
+</defs>
+<rect width="800" height="500" fill="url(#bg1)"/>
+<text x="400" y="60" text-anchor="middle" font-family="Georgia, serif" font-size="30" fill="#f2f2f2">Pacing the Frontier</text>
+<text x="400" y="92" text-anchor="middle" font-family="Arial" font-size="15" fill="#9aa4b2">Two companies, two appeals for caution</text>
+<g>
+<circle cx="250" cy="280" r="130" fill="none" stroke="#2a2f3a" stroke-width="22"/>
+<path d="M 250 280 L 250 150 A 130 130 0 0 1 345 203 Z" fill="url(#gaugeA)" opacity="0.85"/>
+<circle cx="250" cy="280" r="10" fill="#f2f2f2"/>
+<line x1="250" y1="280" x2="300" y2="195" stroke="#f2f2f2" stroke-width="5" stroke-linecap="round"/>
+<text x="250" y="440" text-anchor="middle" font-family="Arial" font-size="19" fill="#e8e8e8">OpenAI</text>
+<text x="250" y="465" text-anchor="middle" font-family="Arial" font-size="13" fill="#9aa4b2">appeal, no mechanism</text>
+</g>
+<g>
+<circle cx="550" cy="280" r="130" fill="none" stroke="#2a2f3a" stroke-width="22"/>
+<path d="M 550 280 L 550 150 A 130 130 0 0 1 665 320 Z" fill="url(#gaugeB)" opacity="0.85"/>
+<circle cx="550" cy="280" r="10" fill="#f2f2f2"/>
+<line x1="550" y1="280" x2="640" y2="305" stroke="#f2f2f2" stroke-width="5" stroke-linecap="round"/>
+<text x="550" y="440" text-anchor="middle" font-family="Arial" font-size="19" fill="#e8e8e8">Anthropic</text>
+<text x="550" y="465" text-anchor="middle" font-family="Arial" font-size="13" fill="#9aa4b2">essay, legislative detail</text>
+</g>
+</svg>

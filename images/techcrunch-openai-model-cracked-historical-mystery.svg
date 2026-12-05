@@ -1,0 +1,30 @@
+<svg viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="bg2" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#2b2420"/>
+<stop offset="1" stop-color="#171310"/>
+</linearGradient>
+<linearGradient id="page" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#eee2c6"/>
+<stop offset="1" stop-color="#d9c89e"/>
+</linearGradient>
+</defs>
+<rect width="800" height="500" fill="url(#bg2)"/>
+<rect x="180" y="70" width="320" height="400" rx="4" fill="url(#page)" transform="rotate(-4 340 270)"/>
+<g transform="rotate(-4 340 270)" stroke="#6b5a3c" stroke-width="2" fill="none" opacity="0.6">
+<path d="M220 140 Q 300 110 400 150 Q 430 200 380 240 Q 320 280 260 250"/>
+<path d="M240 300 Q 320 320 420 300"/>
+<path d="M260 340 L 440 340"/>
+<path d="M260 370 L 400 370"/>
+<path d="M260 400 L 420 400"/>
+</g>
+<circle cx="560" cy="330" r="70" fill="none" stroke="#f0c75e" stroke-width="10"/>
+<line x1="610" y1="380" x2="670" y2="440" stroke="#f0c75e" stroke-width="14" stroke-linecap="round"/>
+<g stroke="#8fd3ff" stroke-width="2" opacity="0.8">
+<line x1="470" y1="120" x2="500" y2="150"/>
+<line x1="500" y1="110" x2="500" y2="150"/>
+<line x1="530" y1="120" x2="500" y2="150"/>
+</g>
+<text x="400" y="55" text-anchor="middle" font-family="Georgia, serif" font-size="28" fill="#f2e6c8">A 200-Year-Old Mystery</text>
+<text x="400" y="470" text-anchor="middle" font-family="Arial" font-size="15" fill="#d9c89e">Solved by AI in 20 minutes</text>
+</svg>
