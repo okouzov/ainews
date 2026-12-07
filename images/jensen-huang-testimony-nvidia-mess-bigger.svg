@@ -1,0 +1,42 @@
+<svg viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="bg2" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#0b1020"/>
+<stop offset="60%" stop-color="#17213a"/>
+<stop offset="100%" stop-color="#2a1420"/>
+</linearGradient>
+<linearGradient id="glow2" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#8f2e3a" stop-opacity="0.5"/>
+<stop offset="100%" stop-color="#8f2e3a" stop-opacity="0"/>
+</linearGradient>
+</defs>
+<rect width="800" height="500" fill="url(#bg2)"/>
+<rect x="0" y="300" width="800" height="200" fill="url(#glow2)"/>
+<g fill="#cfd6e8" opacity="0.9">
+<rect x="150" y="260" width="500" height="18"/>
+<rect x="170" y="278" width="14" height="120"/>
+<rect x="220" y="278" width="14" height="120"/>
+<rect x="270" y="278" width="14" height="120"/>
+<rect x="320" y="278" width="14" height="120"/>
+<rect x="370" y="278" width="14" height="120"/>
+<rect x="420" y="278" width="14" height="120"/>
+<rect x="470" y="278" width="14" height="120"/>
+<rect x="520" y="278" width="14" height="120"/>
+<rect x="570" y="278" width="14" height="120"/>
+<rect x="620" y="278" width="14" height="120"/>
+<rect x="140" y="398" width="520" height="16"/>
+</g>
+<g transform="translate(400,210)">
+<circle r="34" fill="none" stroke="#e8c468" stroke-width="3"/>
+<path d="M-34 0 H34" stroke="#e8c468" stroke-width="3"/>
+<path d="M-34 0 L-60 24 M-34 0 L-8 24" stroke="#e8c468" stroke-width="2" fill="none"/>
+<path d="M34 0 L8 24 M34 0 L60 24" stroke="#e8c468" stroke-width="2" fill="none"/>
+<rect x="-70" y="24" width="24" height="5" fill="#e8c468"/>
+<rect x="-4" y="24" width="24" height="5" fill="#e8c468"/>
+<circle r="5" fill="#e8c468"/>
+</g>
+<g opacity="0.5" stroke="#9fb4e0" stroke-width="2" fill="none">
+<path d="M100 460 Q400 420 700 460"/>
+</g>
+<text x="400" y="470" font-family="Georgia, serif" font-size="25" letter-spacing="5" fill="#e8c468" text-anchor="middle" style="font-variant: small-caps;">NVIDIA CONGRESSIONAL TESTIMONY</text>
+</svg>

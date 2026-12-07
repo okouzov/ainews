@@ -27532,6 +27532,198 @@
           "Независимо от това посоката е ясна: кривата на усвояване в Европа се изостря, докато ентусиазмът спира да расте — комбинация, която вероятно ще държи икономическите ефекти и ефектите върху производителността от AI сред темите, които ЕЦБ ще следи внимателно при оценката на перспективите за растеж на еврозоната до 2027 г."
         ]
       }
+    },
+    {
+      "slug": "tsmc-arizona-factory-100-billion-expansion",
+      "source": "techcrunch.com",
+      "sourceUrl": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "published": "2026-12-04",
+      "added": "2026-12-06",
+      "image": "images/tsmc-arizona-factory-100-billion-expansion.svg",
+      "en": {
+        "title": "TSMC Pours Another $100 Billion Into Its Arizona Chip Campus",
+        "lead": "TSMC broke ground on a fifth wafer fab in Phoenix on Friday, pledging another $100 billion as AI-driven chip demand keeps climbing. Apple, AMD, Broadcom and Qualcomm's CEOs showed up to cheer; Nvidia's Jensen Huang did not.",
+        "keywords": [
+          "TSMC",
+          "Arizona",
+          "chips",
+          "semiconductors",
+          "AI demand",
+          "Jensen Huang"
+        ],
+        "body": [
+          "TSMC CEO C.C. Wei said Friday during a livestream that the company would invest another $100 billion in its chipmaking campus in Phoenix, Arizona, pushing the site's total committed investment far beyond what anyone expected when construction began. The announcement came at a groundbreaking ceremony for the campus's fifth wafer fabrication plant.",
+          "“Every time if you meet with supporters, you need to add $100 billion. That's quite a deal,” Wei told the crowd, responding to cheers after the figure was announced. He closed his remarks by saying he was “committed to build a most advanced ecosystem” in the United States.",
+          "The ceremony drew a lineup of chip-industry royalty. Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan and Qualcomm CEO Cristiano Amon all spoke in support of the expansion — companies that depend on TSMC's advanced manufacturing for their own chips. One notable absence stood out: Nvidia CEO Jensen Huang did not attend, and neither TSMC nor Nvidia offered a public explanation.",
+          "TSMC picked Phoenix for its first advanced manufacturing site outside Taiwan back in 2020, starting with a comparatively modest $12 billion commitment. That figure has since grown more than twentyfold, to $265 billion by the company's own count, as the campus expanded from a single planned fab to five and counting.",
+          "The driving force behind the expansion is unambiguous: demand for the advanced chips that power AI systems has outpaced even aggressive expansion plans across the industry. TSMC manufactures the most advanced processors for nearly every major chip designer, from Apple's iPhone silicon to Nvidia's AI accelerators, putting it at the center of a buildout that shows no sign of slowing.",
+          "The timing adds another layer of intrigue. Huang's absence comes during a turbulent stretch for Nvidia, with its CEO facing fresh scrutiny in Washington over chip exports to China — a controversy that has deepened just as TSMC, Nvidia's own chip supplier, doubled down publicly on American manufacturing."
+        ]
+      },
+      "bg": {
+        "title": "TSMC инвестира още 100 милиарда долара в чиповия си комплекс в Аризона",
+        "lead": "TSMC направи първа копка за пети завод за плочки във Финикс в петък, обещавайки още 100 милиарда долара заради непрекъснато растящото търсене на чипове за AI. Шефовете на Apple, AMD, Broadcom и Qualcomm присъстваха да ръкопляскат — Дженсън Хуанг от Nvidia не.",
+        "keywords": [
+          "TSMC",
+          "Аризона",
+          "чипове",
+          "полупроводници",
+          "търсене на AI",
+          "Дженсън Хуанг"
+        ],
+        "body": [
+          "Изпълнителният директор на TSMC К. С. Уей обяви в петък по време на пряко излъчване, че компанията ще инвестира още 100 милиарда долара в чиповия си комплекс във Финикс, Аризона, с което общата обявена инвестиция в обекта далеч надхвърля очакванията от началото на строителството. Новината дойде на церемонията по първата копка на петия завод за плочки в комплекса.",
+          "„Всеки път, когато се срещнеш с поддръжници, трябва да добавиш по 100 милиарда долара. Това си е доста добра сделка“, каза Уей пред публиката в отговор на овациите след обявяването на сумата. Той завърши изказването си с думите, че е „отдаден на изграждането на най-напредналата екосистема“ в САЩ.",
+          "Церемонията привлече имена от първия ешелон на чиповата индустрия. Изпълнителните директори на Apple — Тим Кук, на AMD — Лиза Су, на Broadcom — Хок Тан, и на Qualcomm — Кристиано Амон — всички изразиха подкрепа за разширяването, защото техните компании разчитат на напредналото производство на TSMC за собствените си чипове. Едно отсъствие обаче се откроява: изпълнителният директор на Nvidia Дженсън Хуанг не присъства, а нито TSMC, нито Nvidia дадоха публично обяснение защо.",
+          "TSMC избра Финикс за първия си обект за напреднало производство извън Тайван още през 2020 г., като започна със сравнително скромен ангажимент от 12 милиарда долара. Оттогава тази сума е нараснала повече от двадесет пъти — до 265 милиарда долара по данни на самата компания — докато комплексът е прераснал от един планиран завод в пет и продължава да расте.",
+          "Движещата сила зад разширяването е еднозначна: търсенето на напреднали чипове, захранващи системите с AI, е изпреварило дори най-амбициозните планове за разширение в цялата индустрия. TSMC произвежда най-напредналите процесори за почти всеки голям разработчик на чипове — от силиконовите компоненти за iPhone на Apple до AI ускорителите на Nvidia — което я поставя в центъра на строителен бум без видими признаци на забавяне.",
+          "Времето на събитието добавя допълнителна интрига. Отсъствието на Хуанг идва в неспокоен период за Nvidia, чийто изпълнителен директор е изложен на засилен контрол във Вашингтон заради износ на чипове за Китай — скандал, който се задълбочи точно когато TSMC, самият доставчик на чипове на Nvidia, публично потвърди ангажимента си към производството в САЩ."
+        ]
+      }
+    },
+    {
+      "slug": "jensen-huang-testimony-nvidia-mess-bigger",
+      "source": "techcrunch.com",
+      "sourceUrl": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "published": "2026-12-04",
+      "added": "2026-12-06",
+      "image": "images/jensen-huang-testimony-nvidia-mess-bigger.svg",
+      "en": {
+        "title": "Jensen Huang's Capitol Hill Testimony Raises More Questions Than It Answers",
+        "lead": "Nvidia's CEO went to Congress this week to put a chip-smuggling controversy to rest. Instead, senators left with new questions about export compliance, his security clearance and how he got his job back.",
+        "keywords": [
+          "Nvidia",
+          "Jensen Huang",
+          "Congress",
+          "chip exports",
+          "China",
+          "security clearance"
+        ],
+        "body": [
+          "Nvidia CEO Jensen Huang testified before Congress this week in an apparent attempt to close out a controversy over how the company's advanced Blackwell chips have ended up in China despite a long-standing U.S. export ban. By most accounts, the hearing achieved the opposite: it opened new lines of inquiry that lawmakers say will keep Nvidia in the spotlight well into next year.",
+          "Much of the questioning focused on Nvidia's supply chain. Pressed by Sen. Mike Crapo on how the company's chips reach restricted markets, Huang said Nvidia fully complies with export rules but that the chain of custody after a sale is “fairly large and complex” — Nvidia sells to computer makers, which sell to data centers and cloud providers, each of which must also comply. Lawmakers read that answer as an admission that Huang cannot say with certainty where Nvidia's chips ultimately end up, which is likely to push Congress toward investigating the data centers and cloud operators further down that chain.",
+          "Senators also zeroed in on Nvidia's reporting of sales routed through Singapore, a figure the company stopped breaking out in its financial filings after August 2025. Sen. Tim Scott asked for a full accounting of revenue and chip shipments tied to Singapore, Malaysia and other Southeast Asian markets; Huang said his team would be “delighted” to provide it, without committing to a timeline.",
+          "A separate thread concerned Huang's own national security clearance, which CEOs in sensitive industries typically hold along with reporting obligations. Questioned by Sen. Catherine Cortez Masto, Huang appeared unsure whether he had been briefed on those obligations or whether his clearance had ever been revoked, saying his attorneys had advised him he did not need to report certain interactions.",
+          "That uncertainty matters because of how Huang returned to his job. He was reinstated as CEO after direct intervention from President Trump, who said at the time there were no lingering national-security concerns. Sen. Elizabeth Warren, expected to chair the relevant committee next year, asked whether the FBI or Department of Homeland Security had ever questioned Huang or requested records from Nvidia about the smuggling allegations; the answer to both was no.",
+          "Lawmakers signaled the matter is far from closed. Commerce Secretary Howard Lutnick is scheduled to testify on December 17, and with Democrats poised to take committee gavels in the new Congress, Sen. Tim Scott said the questions around Nvidia “will not fade from public view” as investigators try to determine, in his words, who knew what and when."
+        ]
+      },
+      "bg": {
+        "title": "Изслушването на Дженсън Хуанг в Конгреса повдигна повече въпроси, отколкото отговори",
+        "lead": "Изпълнителният директор на Nvidia отиде в Конгреса тази седмица, за да приключи скандал около контрабандата на чипове. Вместо това сенаторите останаха с нови въпроси за спазването на износния контрол, достъпа му до класифицирана информация и начина, по който си върна поста.",
+        "keywords": [
+          "Nvidia",
+          "Дженсън Хуанг",
+          "Конгрес",
+          "износ на чипове",
+          "Китай",
+          "достъп до класифицирана информация"
+        ],
+        "body": [
+          "Изпълнителният директор на Nvidia Дженсън Хуанг свидетелства пред Конгреса тази седмица в опит да затвори скандала около това как напредналите чипове на компанията от серията Blackwell са стигнали до Китай въпреки отдавна наложената от САЩ забрана за износ. Според повечето оценки изслушването постигна точно обратното — отвори нови линии за разследване, които според законодателите ще държат Nvidia в центъра на вниманието и през следващата година.",
+          "Голяма част от въпросите се съсредоточиха върху доставната верига на Nvidia. Притиснат от сенатора Майк Крапо как чиповете на компанията стигат до пазари с ограничения, Хуанг отговори, че Nvidia изцяло спазва правилата за износ, но че след продажбата веригата на собствеността е „доста голяма и сложна“ — Nvidia продава на производители на компютри, които продават на центрове за данни и облачни доставчици, всеки от които също трябва да спазва правилата. Законодателите приеха този отговор като признание, че Хуанг не може да каже със сигурност къде в крайна сметка се озовават чиповете на Nvidia, което вероятно ще насочи Конгреса към по-нататъшно разследване на центровете за данни и облачните оператори надолу по тази верига.",
+          "Сенаторите се съсредоточиха и върху отчитането на продажбите на Nvidia през Сингапур — показател, който компанията спря да публикува отделно във финансовите си отчети след август 2025 г. Сенаторът Тим Скот поиска пълна отчетност за приходите и доставките на чипове, свързани със Сингапур, Малайзия и други пазари в Югоизточна Азия; Хуанг каза, че екипът му ще бъде „щастлив“ да я предостави, без да се ангажира със срок.",
+          "Друга линия на въпросите се отнасяше до собствения достъп на Хуанг до класифицирана информация — какъвто изпълнителните директори в чувствителни индустрии обикновено притежават заедно със съответните отчетни задължения. Разпитван от сенаторката Катрин Кортес Масто, Хуанг изглеждаше несигурен дали е бил запознат с тези задължения и дали достъпът му изобщо е бил отнеман, като каза, че адвокатите му го съветвали, че не е нужно да докладва определени контакти.",
+          "Тази несигурност има значение заради начина, по който Хуанг се върна на поста си. Той беше възстановен като изпълнителен директор след пряка намеса на президента Тръмп, който тогава заяви, че не съществуват трайни опасения за националната сигурност. Сенаторката Елизабет Уорън, която се очаква да оглави съответната комисия през следващата година, попита дали ФБР или Министерството на вътрешната сигурност изобщо са разпитвали Хуанг или са поискали документи от Nvidia във връзка с обвиненията за контрабанда; отговорът на двете запитвания беше отрицателен.",
+          "Законодателите дадоха знак, че въпросът далеч не е приключен. Министърът на търговията Хауърд Лутник трябва да свидетелства на 17 декември, а с демократите, готови да поемат председателските места в новия Конгрес, сенаторът Тим Скот заяви, че въпросите около Nvidia „няма да изчезнат от общественото внимание“, докато разследващите се опитват да установят, по неговите думи, кой какво е знаел и кога го е знаел."
+        ]
+      }
+    },
+    {
+      "slug": "openai-dots-rollout-more-chatgpt-users",
+      "source": "openai.com",
+      "sourceUrl": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+      "published": "2026-12-02",
+      "added": "2026-12-06",
+      "image": "images/openai-dots-rollout-more-chatgpt-users.svg",
+      "en": {
+        "title": "OpenAI Expands Its 'Dots' AI Assistant to All ChatGPT Plans Worldwide",
+        "lead": "OpenAI is rolling out dots — its proactive, ongoing AI assistant — to ChatGPT Plus users across Europe, the UK and Switzerland, with a new Wallet feature that lets it make purchases on your behalf.",
+        "keywords": [
+          "OpenAI",
+          "ChatGPT",
+          "dots",
+          "AI assistant",
+          "ChatGPT Wallet",
+          "AI agents"
+        ],
+        "body": [
+          "OpenAI said this week it is bringing “dots,” the proactive AI assistant it introduced in September, to ChatGPT Plus subscribers worldwide, including for the first time users in the European Economic Area, the UK and Switzerland. The feature is now available across every paid tier — Plus, Pro, Business Standard and Business Premium — and is switched on by default for ChatGPT Enterprise customers.",
+          "Unlike a chatbot that only responds when asked, a dot is designed to take on standing responsibilities: it runs on a cloud computer, can act inside websites and connected apps, and checks in across channels including ChatGPT, Slack, Apple CarPlay and, for eligible Pro users, text message. OpenAI says its dots are now faster and more reliable than at launch, and better at judging when to act on standing permission versus when to stop and ask first.",
+          "OpenAI's own examples lean heavily on everyday errands: a dot that notices a bill went up and hunts for a cheaper plan, one that catches a price drop on a recent purchase and starts a refund request once approved, or one that tracks apartment listings against a stated budget. On the work side, the company describes dots drafting follow-ups after sales calls, flagging bugs before a launch, and chasing down stalled deals.",
+          "The most notable new capability is ChatGPT Wallet, built with American Express, Chase, Mastercard and Visa, which lets a dot complete a purchase after the user reviews and approves it. OpenAI says Wallet keeps actual card details hidden from both the assistant and the merchant; the feature is currently limited to Plus and Pro subscribers in the United States.",
+          "OpenAI is also pitching dots harder at businesses: engineering teams can have a dot triage bug reports and update tickets, finance teams can use one to flag budget discrepancies, and executives can lean on one to track decisions stuck across email and Slack. Enterprise customers can try the feature at no extra cost through January 13, 2027, before billing begins the following day.",
+          "The company says it has built privacy and safety controls into dots “from the ground up,” including a new privacy center where users can see and manage what a dot can access, and it published a separate system card detailing its safety testing. Whether that reassures users handing an AI system standing access to their inbox, calendar and now their payment methods will likely shape how far the rollout spreads beyond OpenAI's existing base."
+        ]
+      },
+      "bg": {
+        "title": "OpenAI разширява AI асистента „dots“ към всички планове на ChatGPT по целия свят",
+        "lead": "OpenAI пуска dots — своя постоянно активен, проактивен AI асистент — за потребителите на ChatGPT Plus в Европа, Обединеното кралство и Швейцария, заедно с нова функция Wallet, която му позволява да прави покупки вместо тях.",
+        "keywords": [
+          "OpenAI",
+          "ChatGPT",
+          "dots",
+          "AI асистент",
+          "ChatGPT Wallet",
+          "AI агенти"
+        ],
+        "body": [
+          "OpenAI обяви тази седмица, че разширява „dots“ — проактивния AI асистент, представен през септември — към абонатите на ChatGPT Plus по целия свят, включително за първи път към потребители в Европейското икономическо пространство, Обединеното кралство и Швейцария. Функцията вече е достъпна във всички платени нива — Plus, Pro, Business Standard и Business Premium — и е включена по подразбиране за клиентите на ChatGPT Enterprise.",
+          "За разлика от чатбот, който отговаря само когато го питат, dot е проектиран да поема постоянни задължения: работи на облачен компютър, може да действа в уебсайтове и свързани приложения и се обажда през различни канали — ChatGPT, Slack, Apple CarPlay, а за част от потребителите на Pro — и чрез текстово съобщение. OpenAI твърди, че dots вече са по-бързи и по-надеждни в сравнение с пускането им и по-добре преценяват кога да действат с вече дадено разрешение и кога да спрат и да попитат първо.",
+          "Собствените примери на OpenAI залагат основно на ежедневни задачи: dot, който забелязва вдигната сметка и търси по-евтин план; dot, който хваща спад в цената на наскоро купена вещ и стартира заявка за връщане на пари след одобрение; или dot, който следи обяви за апартаменти спрямо зададен бюджет. От работната страна компанията описва dots, които изготвят последващи съобщения след търговски разговори, засичат грешки преди пускане на продукт и подсещат за забавени сделки.",
+          "Най-забележимата нова възможност е ChatGPT Wallet, изграден заедно с American Express, Chase, Mastercard и Visa, който позволява на dot да завърши покупка, след като потребителят я прегледа и одобри. OpenAI твърди, че Wallet пази действителните данни на картата скрити както от асистента, така и от търговеца; към момента функцията е ограничена до абонатите на Plus и Pro в САЩ.",
+          "OpenAI предлага dots и по-настоятелно на бизнеса: инженерните екипи могат да възложат на dot сортирането на сигнали за грешки и обновяването на задачи, финансовите отдели — засичането на несъответствия в бюджета, а ръководителите — следенето на решения, заседнали между имейли и Slack. Корпоративните клиенти могат да изпробват функцията без допълнителна такса до 13 януари 2027 г., преди таксуването да започне на следващия ден.",
+          "Компанията твърди, че е вградила контрол за поверителност и сигурност в dots „от самото начало“, включително нов център за поверителност, където потребителите могат да виждат и управляват до какво има достъп техният dot, и публикува отделна карта на системата с подробности за тестовете за сигурност. Доколко това успокоява потребителите, които поверяват на AI система постоянен достъп до пощата и календара си, а вече и до начините на плащане, вероятно ще определи докъде ще стигне внедряването отвъд съществуващата база на OpenAI."
+        ]
+      }
+    },
+    {
+      "slug": "nvidia-every-watt-counts-energy-efficiency",
+      "source": "blogs.nvidia.com",
+      "sourceUrl": "https://blogs.nvidia.com/blog/energy-efficiency-reduce-emissions-intensity/",
+      "published": "2026-12-03",
+      "added": "2026-12-06",
+      "image": "images/nvidia-every-watt-counts-energy-efficiency.svg",
+      "en": {
+        "title": "Nvidia Says It Hit Its 2030 Emissions Targets Four Years Early",
+        "lead": "Nvidia says efficiency gains across its chips and data centers let it clear both of its science-based climate targets ahead of schedule, and it's now dropping out of the voluntary program that set them.",
+        "keywords": [
+          "Nvidia",
+          "energy efficiency",
+          "emissions",
+          "AI data centers",
+          "sustainability",
+          "Vera Rubin"
+        ],
+        "body": [
+          "Nvidia said this week it has already met the two emissions-reduction targets it set for fiscal year 2030, using a 2023 baseline, and is withdrawing from the Science-Based Targets Initiative (SBTi) — the voluntary program that validated those goals — because it considers them achieved.",
+          "The first target called for a 50% absolute cut in direct and purchased-energy emissions (Scope 1 and 2) by FY2030. Nvidia says its FY26 emissions came in at 10,390 metric tons of CO2 equivalent, a reduction of nearly 85% from its FY2023 baseline — far beyond the original goal, achieved in part by matching 100% of its operational electricity use with clean power since 2025.",
+          "The second target, covering the emissions intensity of Nvidia's sold GPU products — measured per unit of computing performance rather than in absolute terms — aimed for a 75% cut by FY2030. The company says that figure fell from 0.749 to 0.185 metric tons of CO2 equivalent per petaflop between FY2023 and FY2026, a drop of just over 75%.",
+          "Nvidia attributes the gains to a mix of efficiency engineering and its customers' own uptake of renewable energy, arguing that getting more computing done per watt matters more as both AI compute demand and data-center electricity use keep climbing. The company cites a roughly millionfold improvement in inference throughput per megawatt across six generations of its chip architecture, and says its upcoming Vera Rubin NVL72 systems deliver up to 30 times the AI-factory throughput per megawatt of the current GB300 NVL72 generation, in preview testing on a DeepSeek-based workload.",
+          "The announcement leans on several specific hardware and software techniques: silicon photonics for interconnects, 45-degree-Celsius closed-loop liquid cooling, 800-volt DC power delivery, and software — called DSX MaxLPS and DSX Flex — that manages power use inside a data center and coordinates it with the broader electrical grid.",
+          "The claims arrive as data centers' power consumption has become a political flashpoint in the US, with utility bills and grid strain drawing scrutiny from lawmakers and local communities. Because the figures are self-reported by Nvidia rather than independently audited in this announcement, they're best read as the company's framing of its own progress — but they also show a chipmaker eager to get ahead of the energy-use criticism aimed at the AI industry as a whole."
+        ]
+      },
+      "bg": {
+        "title": "Nvidia твърди, че е постигнала климатичните си цели за 2030 г. четири години по-рано",
+        "lead": "Nvidia казва, че подобренията в енергийната ефективност на чиповете и центровете за данни ѝ позволили да покрие и двете си научно обосновани климатични цели преди срока — и сега компанията излиза от доброволната програма, която ги определи.",
+        "keywords": [
+          "Nvidia",
+          "енергийна ефективност",
+          "емисии",
+          "AI центрове за данни",
+          "устойчивост",
+          "Vera Rubin"
+        ],
+        "body": [
+          "Nvidia обяви тази седмица, че вече е постигнала двете си цели за намаляване на емисиите, заложени за финансовата 2030 година спрямо базова 2023 година, и излиза от Science-Based Targets Initiative (SBTi) — доброволната програма, която е валидирала тези цели — защото ги смята за изпълнени.",
+          "Първата цел предвиждаше абсолютно намаление с 50% на емисиите от директна и закупена енергия (Обхват 1 и 2) до финансовата 2030 г. Nvidia казва, че емисиите ѝ за финансовата 2026 г. са 10 390 метрични тона CO2 еквивалент — намаление с близо 85% спрямо базовата 2023 г., далеч над първоначалната цел, постигнато отчасти чрез покриване на 100% от собственото ѝ потребление на електроенергия с чиста енергия от 2025 г. насам.",
+          "Втората цел, обхващаща интензивността на емисиите от продадените GPU продукти на Nvidia — измервана спрямо единица изчислителна мощност, а не в абсолютни стойности — целеше намаление с 75% до финансовата 2030 г. Компанията твърди, че този показател е паднал от 0,749 на 0,185 метрични тона CO2 еквивалент на петафлоп между финансовите 2023 и 2026 г. — спад от малко над 75%.",
+          "Nvidia обяснява постиженията с комбинация от инженерни подобрения в ефективността и собственото навлизане на възобновяема енергия сред клиентите ѝ, като твърди, че извличането на повече изчислителна работа от всеки ват има все по-голямо значение, докато търсенето на AI изчисления и потреблението на електроенергия от центровете за данни продължават да растат. Компанията посочва подобрение от около милион пъти в производителността на извод на мегават през шест поколения на чиповата ѝ архитектура и казва, че предстоящите ѝ системи Vera Rubin NVL72 постигат до 30 пъти по-висока производителност на „AI фабрика“ на мегават спрямо настоящото поколение GB300 NVL72, според предварителни тестове с натоварване, базирано на DeepSeek.",
+          "Обявлението се позовава на няколко конкретни хардуерни и софтуерни решения: силициева фотоника за връзките между компонентите, затворена система за течно охлаждане при 45 градуса по Целзий, захранване с постоянен ток от 800 волта, и софтуер — наречен DSX MaxLPS и DSX Flex — който управлява потреблението на енергия в центъра за данни и го съгласува с по-широката електрическа мрежа.",
+          "Заявленията идват в момент, в който потреблението на енергия от центровете за данни се е превърнало в политически болезнена тема в САЩ, а сметките за ток и натоварването на мрежата привличат засилено внимание от законодатели и местни общности. Тъй като цифрите са самостоятелно отчетени от Nvidia, а не независимо одитирани в рамките на това обявление, те трябва да се четат по-скоро като начина, по който компанията представя собствения си напредък — но същевременно показват и производител на чипове, който бърза да изпревари критиките към енергийното потребление, насочени към цялата AI индустрия."
+        ]
+      }
     }
   ],
   "generatedAt": "2026-12-02"
