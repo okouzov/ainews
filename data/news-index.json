@@ -1,6 +1,202 @@
 {
   "items": [
     {
+      "slug": "amodei-china-global-ai-pause-odds-low",
+      "source": "foxnews.com",
+      "sourceUrl": "https://www.foxnews.com/live-news/ai-tech-race-boom-innovation-us-china-december-7",
+      "published": "2026-12-07",
+      "added": "2026-12-09",
+      "image": "images/amodei-china-global-ai-pause-odds-low.svg",
+      "en": {
+        "title": "Amodei Says Odds of a Global AI Pause Including China Are Very Low",
+        "lead": "Anthropic CEO Dario Amodei said in a weekend social media post that while he would support a genuinely global, verifiable AI pause that included China, he rates the chances of that happening as very low, pointing instead to export controls and lab security as a more realistic path to slowing the technology down.",
+        "keywords": [
+          "Dario Amodei",
+          "Anthropic",
+          "AI pause",
+          "US-China AI race",
+          "export controls",
+          "AI policy"
+        ],
+        "body": [
+          "Anthropic CEO Dario Amodei argued in a social media post over the weekend of December 6 that the United States AI industry should not unilaterally pause development, but said he would support a pause if it were truly global, verifiable, and included China. He rated the odds of that happening, and of it holding for an extended period, as \"very low.\"",
+          "Amodei's remarks came as US-China tensions over AI and semiconductors intensified: the stock market had entered a correction, Nvidia shares fell sharply amid scrutiny over chip shipments, and US and Taiwanese authorities were investigating alleged illegal transshipment of high-end AI servers to mainland China through third countries.",
+          "Instead of a formal pause, Amodei said he sees a more realistic path in what he called a \"global slowdown\" achieved through a combination of measures: export controls on advanced chips, crackdowns on model distillation, and rapid increases in security at AI labs. He argued these steps would slow China's AI progress enough that democracies could responsibly \"pace the frontier\" rather than race unchecked.",
+          "He also suggested China has its own incentives to move cautiously, saying AI poses what he called \"a mundane political threat\" to the Chinese Communist Party's hold on information and social stability, separate from any external pressure.",
+          "Amodei pointed to narrower, negotiated forms of restraint as more achievable than a sweeping pause, citing ideas such as incident-notification hotlines between major powers and a ban on the most extreme military applications of AI, such as its use in developing biological weapons.",
+          "The comments echoed a broader divide among AI leaders over how to manage the technology's risks: Amodei has previously argued for continued, cautious development rather than a stop, while other voices have pushed for stronger unilateral restrictions. He closed his post by saying that even though a global, China-inclusive pause looks unlikely, \"we should try.\"",
+          "The remarks add to a string of public statements from AI company leaders this year about the pace of the technology's development, as Anthropic, OpenAI and other labs navigate growing pressure from Washington, state governments and foreign rivals over how fast — and how safely — to build increasingly capable AI systems."
+        ]
+      },
+      "bg": {
+        "title": "Амодей: Шансът за глобална пауза в AI с участието на Китай е много малък",
+        "lead": "Изпълнителният директор на „Anthropic“ Дарио Амодей заяви в публикация в социална мрежа през уикенда, че макар да би подкрепил истинска, глобална и проверяема пауза в AI с участието на Китай, оценява шансовете за такав сценарий като много ниски, посочвайки вместо това контрола на износа и сигурността на лабораториите като по-реалистичен път за забавяне на технологията.",
+        "keywords": [
+          "Дарио Амодей",
+          "Anthropic",
+          "пауза в AI",
+          "надпревара САщ-Китай",
+          "контрол на износа",
+          "политика за AI"
+        ],
+        "body": [
+          "Изпълнителният директор на „Anthropic“ Дарио Амодей заяви в публикация в социална мрежа през уикенда на 6 декември, че AI индустрията на САщ не бива да налага едностранна пауза в развитието, но добави, че би подкрепил пауза, ако тя е наистина глобална, проверяема и включва Китай. той оцени шансовете за такъв сценарий — и за това той да се удържи за по-дълъг период — като „много ниски“.",
+          "Изказването на Амодей дойде на фона на засилващо се напрежение между САщ и Китай около AI и полупроводниците: борсовият пазар навлезе в корекция, акциите на Nvidia паднаха рязко сред засилен контрол върху доставките на чипове, а американски и тайвански власти разследваха предполагаемо незаконно пренасоцване на високопроизводителни AI сървъри към континентален Китай през трети държави.",
+          "Взамен на официална пауза, Амодей каза, че види по-реалистичен път в т.нар. „глобално забавяне“, постигнато чрез комбинация от мерки: контрол на износа на най-съвременни чипове, строги ограничения върху дестилацията на модели и бързо засилване на сигурността в AI лабораториите. той аргументира, че тези стъпки биха забавили достатъчно напредъка на Китай в AI, за да позволят на демократиите отговорно да „задават темпото на фронтира“, вместо да се наддпреварват неконтролирано.",
+          "Амодей също предположи, че Китай има собствени побуди да действа внимателно, посочвайки, че AI представлява „банална политическа заплаха“ за контрола на Китайската комунистическа партия върху информацията и социалната стабилност, отделно от всякакъв външен натиск.",
+          "Амодей посочи по-ограничените, договорени форми на сдържаност като по-постижими от всеобхватна пауза, давайки примери като гещи линии за уведомяване при инциденти между големите държави и забрана на най-екстремните военни приложения на AI, като използването го за разработване на биологично оръжие.",
+          "Изказването отразява по-широкото разделение сред лидерите в AI сектора относно начина за управление на рисковете от технологията: Амодей досега е застътавал продължаващо, но внимателно развитие, взамен спиране, докато други гласове настояват за по-строги едностранни ограничения. той завърши публикацията си с думите, че въпреки глобалната пауза с участието на Китай да изглежда малко вероятна, „все пак трябва да опитаме“.",
+          "Изказването се присъединява към серия от публични коментари на ръководители на AI компании тази година относно темпото на развитие на технологията, докато „Anthropic“, „OpenAI“ и други лаборатории се срищат с нарастващ натиск от Вашингтон, щатските власти и чуждестранни конкуренти относно това колко бързо — и колко безопасно — да изградят все по-способни AI системи."
+        ]
+      }
+    },
+    {
+      "slug": "anthropic-openai-cryptography-weaknesses-found",
+      "source": "anthropic.com",
+      "sourceUrl": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "published": "2026-12-05",
+      "added": "2026-12-09",
+      "image": "images/anthropic-openai-cryptography-weaknesses-found.svg",
+      "en": {
+        "title": "Anthropic and OpenAI Say They Found Weaknesses in Internet Cryptography",
+        "lead": "Researchers at both companies, while testing unreleased models for risky capabilities, discovered weaknesses in the mathematics underlying some widely used internet cryptography and reported them to the US government.",
+        "keywords": [
+          "Anthropic",
+          "OpenAI",
+          "cryptography",
+          "cybersecurity",
+          "post-quantum",
+          "NSA"
+        ],
+        "body": [
+          "Anthropic and OpenAI said in a joint statement published December 5 that researchers at both companies, working separately while testing unreleased AI models for dangerous capabilities, found weaknesses in some of the cryptographic systems that protect the internet. The companies said the flaws lie in the underlying mathematics and \"have always existed\" — they were not introduced by AI, but were surfaced by AI-assisted analysis.",
+          "Both companies stressed that the discoveries do not affect the post-quantum cryptography standards published by the US National Institute of Standards and Technology (NIST), and said the weaknesses are \"not an immediate threat to the public.\" They also said the findings are unrelated to Anthropic's own recent published research on lattice-based cryptography.",
+          "According to the statement, Anthropic and OpenAI \"promptly reported\" the weaknesses to the US government and have worked closely with officials since, including on what to disclose publicly and when. Neither company named the specific agency. The disclosure follows a December 2 announcement from the US National Security Agency urging organizations to move immediately to post-quantum cryptography, and a joint CISA statement on cryptographic and cybersecurity risks.",
+          "The companies did not name the specific cryptographic algorithms, protocols or systems affected, nor did they publish technical details of the weaknesses, saying they have \"restricted access\" to the findings internally, tightened security around their most capable models, and are withholding their discovery methods and timelines to avoid helping anyone replicate the attack.",
+          "In response, Anthropic and OpenAI said they are accelerating their own migration to post-quantum cryptographic standards, which rely on different mathematical foundations that do not share the same weaknesses. Both companies said they had originally planned to complete that migration years from now, but are moving the timeline up to the first half of 2027, with their most critical systems finishing earlier.",
+          "The companies also said they are adding safeguards to their commercial and internal models specifically to prevent them from being used to help develop new attacks on cryptography that remains widely deployed. Cryptographer Shafi Goldwasser, a Turing Award winner, argued this week that slowing down legitimate AI-assisted security research would not stop adversaries from making similar discoveries independently.",
+          "Anthropic and OpenAI framed the episode as validation of their practice of testing unreleased models for risky capabilities before shipping them, arguing that catching such findings pre-release \"gives defenders time to act\" and that AI systems \"earn trust by surviving repeated attempts to break them.\""
+        ]
+      },
+      "bg": {
+        "title": "„Anthropic“ и „OpenAI“ търдят, че са открили слабости в интернет криптографията",
+        "lead": "Изследователи от двете компании, докато тествали непубликувани модели за рискови способности, открили слабости в матератиката, върху която се основава част от широко известващата се интернет криптография, и съобщили за тях на правителството на САщ.",
+        "keywords": [
+          "Anthropic",
+          "OpenAI",
+          "криптография",
+          "киберсигурност",
+          "постквантова криптография",
+          "NSA"
+        ],
+        "body": [
+          "„Anthropic“ и „OpenAI“ съобщиха в съвместно изявление, публикувано на 5 декември, че изследователи от двете компании, работещи потделно при тестване на непубликувани AI модели за опасни способности, са открили слабости в част от криптографските системи, които защитават интернета. Компаниите посочиха, че пропуските се крият в самата матератика и „винаги са съществували“ — не са причинени от AI, но са излезли на бял свят чрез анализ с помощта на AI.",
+          "Двете компании подчертаха, че откритията не засягат постквантовите криптографски стандарти, публикувани от американския Национален институт по стандарти и технологии (NIST), и че слабостите „не представляват непосредствена заплаха за обществото“. Добавиха, че находките нямат връзка със собствените скорошни публикувани изследвания на „Anthropic“ върху решетъчната криптография.",
+          "Според изявлението, „Anthropic“ и „OpenAI“ „веднага съобщили“ за слабостите на правителството на САщ и оттогава работят в тясно сътрудничество с него, включително по въпроса какво да бъде разкрито публично и кога. Никоя от компаниите не посочи конкретната агенция. Разкритието следва обявление от 2 декември на американската Национална агенция за сигурност (NSA), което подканва организациите да преминат незабавно към постквантова криптография, и съвместно изявление на CISA за криптографски и киберсигурностни рискове.",
+          "Компаниите не назоваха конкретните криптографски алгоритъми, протоколи или системи, които са засегнати, и не публикуваха технически подробности за слабостите, като посочиха, че са „ограничили достъпа“ до находките вътрешно, затегнали са сигурността около своите най-способни модели и премълчават методите и хронологията на откриването, за да не помогнат на никой да възпроизведе атаката.",
+          "В отговор „Anthropic“ и „OpenAI“ заявиха, че ускоряват собствения си преход към постквантови криптографски стандарти, които се основават на различни математически принципи и не споделят същите слабости. Двете компании посочиха, че първоначално са планирали да завършат този преход след няколко години, но веднага предсроедват крайния срок към първата половина на 2027 г., а най-критичните им системи ще завършат прехода по-рано.",
+          "Компаниите добавиха, че въвеждат допълнителни предпазни мерки в своите търговски и вътрешни модели, за да не допуснат те да бъдат използвани за разработване на нови атаки срещу криптография, която остава широко разпространена. Криптографката шафи голдвасер, носителка на наградата „тюринг“, заяви тази седмица, че забавянето на легитимните изследвания за сигурност с помощта на AI не би спряло противниците да направят сходни открития самостоятелно.",
+          "„Anthropic“ и „OpenAI“ представиха случая като потвърждение на своята практика да тестват непубликувани модели за рискови способности преди да ги пуснат, аргументирайки, че откриването на такива находки преди пускане „дава на защитниците време да действат“ и че AI системите „заслужават доверие, като преживяват многократни опити да бъдат разбити“."
+        ]
+      }
+    },
+    {
+      "slug": "youtube-cuts-fully-ai-tracks-subscription-payouts",
+      "source": "techcrunch.com",
+      "sourceUrl": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "published": "2026-12-05",
+      "added": "2026-12-08",
+      "image": "images/youtube-cuts-fully-ai-tracks-subscription-payouts.svg",
+      "en": {
+        "title": "YouTube Cuts Fully AI-Generated Tracks From Subscription Payouts",
+        "lead": "YouTube is rolling out a policy change that excludes music it classifies as fully AI-generated from subscription revenue payouts, while also launching a tool that lets artists detect and request removal of AI clones of their singing voice.",
+        "keywords": [
+          "YouTube",
+          "AI music",
+          "subscription payouts",
+          "voice cloning",
+          "music streaming",
+          "artist protections"
+        ],
+        "body": [
+          "YouTube announced on December 4 that it is rolling out changes to exclude tracks that are fully AI-generated from subscription revenue payouts, a move the company frames as ensuring more of what fans pay for music subscriptions reaches human artists. The announcement, published by Waleed Diab, YouTube's global head of recorded music business development, stops short of removing AI-generated music from the platform entirely or cutting off its ad revenue, focusing specifically on subscription payouts.",
+          "Alongside the payout change, YouTube is rolling out a new voice-likeness detection tool for artists and their representatives. The company calls it an industry-first technology that automatically scans YouTube for AI-generated content simulating a participating artist's singing voice; when it finds a match, the artist can choose whether to request removal or leave the content up. The tool extends an existing likeness-detection system that many artists already use to find AI-generated videos using their face.",
+          "YouTube also said it is adjusting its recommendation systems on both YouTube and YouTube Music to connect fans with what it calls high-quality music made by humans while reducing the spread of low-quality AI-generated tracks, and that it now labels songs when AI played a significant part in making them. The company did not specify a threshold for what counts as a significant AI contribution, nor an exact definition distinguishing fully AI-generated tracks from AI-assisted ones.",
+          "The changes echo a similar distinction Tidal drew in November, when the streaming service said it would ban and remove AI-generated tracks it considers emblematic of a flood of low-quality 'AI slop' on music platforms. YouTube's existing monetization policies already require ad-supported channels to be original and authentic, though they do not explicitly prohibit AI-generated content, according to reporting from Variety, which first broke the story.",
+          "Music industry figures welcomed the move. Michael Nash, Universal Music Group's chief digital officer, called it a very meaningful step and said the new detection tool would help artists who opt in flag deceptive imitations of their voices for removal. Reggaeton star Daddy Yankee said tools like YouTube's vocal likeness detection let artists keep control over what is truly theirs, while Create Music Group chief executive Jonathan Strauss said the company values YouTube's effort to navigate the issue carefully alongside its partners.",
+          "YouTube framed the three updates as part of a broader effort to protect artists as generative AI reshapes music, noting that the platform built Content ID nearly 20 years ago to give rights holders a way to control and monetize their work online. YouTube chief executive Neal Mohan has named tackling low-quality AI content a top priority for 2026, though he was not directly quoted in this announcement. No effective date for the payout change was specified."
+        ]
+      },
+      "bg": {
+        "title": "YouTube изключва изцяло AI-генерирана музика от приходите за абонаменти",
+        "lead": "YouTube въвежда промяна в политиката си, която изключва музиката, класифицирана като изцяло генерирана от AI, от разпределението на приходите от абонаменти, а също пуска инструмент, позволяващ на изпълнителите да откриват и искат премахване на AI клонинги на гласа си.",
+        "keywords": [
+          "YouTube",
+          "AI музика",
+          "приходи от абонаменти",
+          "клониране на глас",
+          "музикален стрийминг",
+          "защита на изпълнители"
+        ],
+        "body": [
+          "На 4 декември YouTube обяви, че въвежда промени, с които изключва песни, определени като изцяло генерирани от AI, от разпределението на приходите от музикални абонаменти — ход, който компанията представя като начин по-голяма част от парите на феновете за абонамент да достигат до живи изпълнители. Съобщението, публикувано от Валид Диаб, глобален ръководител на бизнес развитието в областта на записаната музика в YouTube, не стига дотам да премахне AI музиката от платформата изцяло, нито засяга приходите от реклама — промяната е насочена конкретно към абонаментните плащания.",
+          "Заедно с промяната в плащанията, YouTube въвежда и нов инструмент за разпознаване на гласово сходство за изпълнители и техните представители. Компанията го нарича първа по рода си технология, която автоматично сканира YouTube за AI съдържание, имитиращо певческия глас на участващ изпълнител; когато открие съвпадение, изпълнителят може да избере да поиска премахване на съдържанието или да го остави. Инструментът разширява съществуваща система за разпознаване на visual сходство, която много изпълнители вече използват за откриване на AI видеа с тяхното лице.",
+          "YouTube посочи също, че настройва препоръчващите си системи както в YouTube, така и в YouTube Music, за да свързва феновете с това, което нарича висококачествена музика, направена от хора, докато намалява разпространението на нискокачествени AI песни, и че вече обозначава песните, когато AI е имал съществена роля в създаването им. Компанията не уточни праг за това какво се счита за „съществен“ принос на AI, нито точна граница между изцяло AI-генерирана музика и такава, създадена с помощ на AI.",
+          "Промените отразяват сходно разграничение, направено от Tidal през ноември, когато стрийминг услугата обяви, че ще забранява и премахва AI-генерирани песни, които счита за част от нахлуването на нискокачествен „AI боклук“ в музикалните платформи. Съществуващите политики на YouTube за монетизация вече изискват каналите с реклами да бъдат оригинални и „автентични“, макар да не забраняват изрично AI съдържание, според репортаж на Variety, който пръв разкри новината.",
+          "Фигури от музикалната индустрия приветстваха стъпката. Майкъл Наш, главен дигитален директор на Universal Music Group, нарече това много значима стъпка и заяви, че новият инструмент за разпознаване ще помогне на изпълнителите, които се включат доброволно, да отбелязват измамни имитации на гласа си за премахване. Регетон звездата Дади Янки каза, че инструменти като разпознаването на гласово сходство на YouTube позволяват на изпълнителите да запазят контрол върху това, което наистина е тяхно, а изпълнителният директор на Create Music Group Джонатан Щраус заяви, че компанията цени усилията на YouTube да навигира внимателно този въпрос заедно с партньорите си.",
+          "YouTube представи трите промени като част от по-широко усилие да защити изпълнителите, докато генеративният AI преобразява музиката, отбелязвайки, че платформата е изградила Content ID преди близо 20 години, за да даде на носителите на права начин да контролират и монетизират работата си онлайн. Изпълнителният директор на YouTube Нийл Мохан е определил справянето с нискокачествено AI съдържание като водещ приоритет за 2026 г., макар да не е цитиран директно в това съобщение. Не е посочена конкретна дата, от която влиза в сила промяната в плащанията."
+        ]
+      }
+    },
+    {
+      "slug": "google-pillowfort-ai-game-creation-tool",
+      "source": "blog.google",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
+      "published": "2026-12-03",
+      "added": "2026-12-08",
+      "image": "images/google-pillowfort-ai-game-creation-tool.svg",
+      "en": {
+        "title": "Google Labs Launches Pillowfort, an AI Canvas for Building Games",
+        "lead": "Google Labs has introduced Pillowfort, an experimental web tool built on the Gemini 4 model family that lets anyone sketch, remix and publish 2D and 3D games without writing code.",
+        "keywords": [
+          "Google Labs",
+          "Pillowfort",
+          "Gemini 4",
+          "AI game creation",
+          "no-code games",
+          "game design tools"
+        ],
+        "body": [
+          "Google Labs has unveiled Pillowfort, an experimental game-creation canvas designed for what the company calls hands-on co-creation with AI. The web-based tool, announced on December 3 by product manager Elliott Breece, lets users craft, tinker with, remix and share both 2D and 3D games, handling the repetitive setup, code and asset generation so creators can focus on mechanics, pacing, art and feel.",
+          "Pillowfort is built with the Gemini 4 model family, though Google has not named a specific model variant. The company frames the tool as keeping users in the driver's seat rather than handing full control to AI: people can start from a short idea, a few guided questions about concept and visual style, or by uploading their own hand-drawn sketches and custom assets. Google states that user uploads are not used to train its models.",
+          "A key feature is direct canvas editing: while a game is running, users can pause it and circle, sketch or pin comments directly on the screen to show exactly what they want changed, pairing those marks with conversational instructions. Google describes this as making direct changes on the canvas rather than relying only on chat-based prompts.",
+          "Finished projects can be shared as a hosted link so others can play them in a browser or remix their own copy, and creators can export the full project as a ZIP file. Google says that in the coming months, users will also be able to publish their Pillowfort games directly to Playground, the company's separate text-prompt game-building platform. A related effort, the Unity Spark closed beta, is bringing games with professional-grade 2D and 3D mechanics and the Unity runtime to Playground as well.",
+          "Pillowfort launched with a showcase of playable, remixable titles built in collaboration with studio partners ustwo studios and plai, alongside two games made by Google Labs itself, plus work from early independent testers. The experiment is rolling out first to users aged 18 and older in the United States, India, Japan, Mexico, Nigeria and Pakistan, and the Philippines; people elsewhere can join a waitlist at labs.google/pillowfort.",
+          "Google has not disclosed pricing for Pillowfort, and the tool remains an early-stage Labs experiment that the company says it is building in the open alongside its community of creators, inviting feedback and submissions through the Google Labs Discord. The launch adds to a string of recent Google AI tools aimed at creative and generative work, following releases such as Genie 4 and Stitch Loop."
+        ]
+      },
+      "bg": {
+        "title": "Google Labs пусна Pillowfort — AI платформа за създаване на игри",
+        "lead": "Google Labs представи Pillowfort — експериментален уеб инструмент върху моделите от семейството Gemini 4, който позволява на всеки да скицира, ремиксира и публикува 2D и 3D игри без писане на код.",
+        "keywords": [
+          "Google Labs",
+          "Pillowfort",
+          "Gemini 4",
+          "AI създаване на игри",
+          "игри без код",
+          "инструменти за game design"
+        ],
+        "body": [
+          "Google Labs представи Pillowfort — експериментална платформа за създаване на игри, замислена за това, което компанията нарича съвместно творчество с AI. Уеб-базираният инструмент, обявен на 3 декември от продуктовия мениджър Елиът Брийс, позволява на потребителите да изработват, доработват, ремиксират и споделят както 2D, така и 3D игри, докато AI поема повтарящата се настройка, писането на код и генерирането на ресурси, за да могат създателите да се съсредоточат върху механика, темпо, визия и усещане.",
+          "Pillowfort е изграден върху семейството модели Gemini 4, макар Google да не уточнява конкретен вариант. Компанията представя инструмента като такъв, който оставя контрола у потребителя, а не го предава изцяло на AI: хората могат да започнат от кратка идея, от няколко насочващи въпроси за концепцията и визуалния стил, или като качат собствени скици на ръка и персонализирани ресурси. Google посочва, че качените от потребителите файлове не се използват за трениране на моделите му.",
+          "Ключова функция е директното редактиране върху канваса: докато играта работи, потребителите могат да я спрат и да обграждат с кръг, да скицират или да закачат коментари директно върху екрана, за да покажат точно какво искат променено, съчетавайки тези бележки с инструкции в разговорен стил. Google описва това като директни промени върху канваса, а не разчитане само на текстови подкани в чат.",
+          "Завършените проекти могат да се споделят като хоствана връзка, така че други да ги играят в браузър или да ремиксират собствено копие, а създателите могат да изнесат целия проект като ZIP файл. Google посочва, че през следващите месеци потребителите ще могат да публикуват своите Pillowfort игри директно в Playground — отделната платформа на компанията за изграждане на игри чрез текстови подкани. Свързана инициатива — затвореното бета тестване на Unity Spark — вече пренася игри с професионална 2D/3D механика и средата на Unity към Playground.",
+          "Pillowfort стартира с витрина от играеми и ремиксируеми заглавия, създадени в партньорство със студиата ustwo studios и plai, заедно с две игри, направени от самия Google Labs, и работи на ранни независими тестери. Експериментът се разпространява първоначално за потребители на 18 и повече години в САЩ, Индия, Япония, Мексико, Нигерия, Пакистан и Филипините; хората в останалите държави могат да се запишат в списък на чакащите на labs.google/pillowfort.",
+          "Google не е обявил цена за Pillowfort, а инструментът остава ранен експеримент на Labs, който компанията казва, че изгражда открито заедно със своята общност от създатели,канейки обратна връзка и предложения чрез Google Labs Discord. Пускането се вписва в редица скорошни AI инструменти на Google, насочени към творческа и генеративна работа, след издания като Genie 4 и Stitch Loop."
+        ]
+      }
+    },
+    {
       "slug": "perplexity-repels-autonomous-ai-agent-api-keys",
       "source": "techcrunch.com",
       "sourceUrl": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",

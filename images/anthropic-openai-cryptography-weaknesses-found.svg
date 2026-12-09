@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<defs>
+<linearGradient id="bgc" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop offset="0%" stop-color="#02060f"/>
+<stop offset="55%" stop-color="#0a1f3d"/>
+<stop offset="100%" stop-color="#0f3a5f"/>
+</linearGradient>
+<linearGradient id="lockc" x1="0%" y1="0%" x2="0%" y2="100%">
+<stop offset="0%" stop-color="#8fe3ff"/>
+<stop offset="100%" stop-color="#2a8fc9"/>
+</linearGradient>
+<radialGradient id="glowc" cx="50%" cy="50%" r="50%">
+<stop offset="0%" stop-color="#8fe3ff" stop-opacity="0.35"/>
+<stop offset="100%" stop-color="#8fe3ff" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<rect width="800" height="500" fill="url(#bgc)"/>
+<circle cx="400" cy="200" r="220" fill="url(#glowc)"/>
+<g stroke="#2a8fc9" stroke-opacity="0.35" stroke-width="1.5">
+<line x1="0" y1="80" x2="800" y2="80"/>
+<line x1="0" y1="140" x2="800" y2="140"/>
+<line x1="90" y1="0" x2="90" y2="500"/>
+<line x1="710" y1="0" x2="710" y2="500"/>
+</g>
+<g transform="translate(400,210)">
+<rect x="-70" y="-10" width="140" height="120" rx="14" fill="#07182b" stroke="url(#lockc)" stroke-width="3"/>
+<path d="M -42 -10 L -42 -55 A 42 42 0 0 1 42 -55 L 42 -10" fill="none" stroke="url(#lockc)" stroke-width="10" stroke-linecap="round"/>
+<circle cx="0" cy="40" r="14" fill="#8fe3ff"/>
+<rect x="-5" y="42" width="10" height="28" fill="#8fe3ff"/>
+<path d="M 20 55 L 60 15" stroke="#ff6a6a" stroke-width="6" stroke-linecap="round"/>
+<path d="M 60 55 L 20 15" stroke="#ff6a6a" stroke-width="6" stroke-linecap="round" opacity="0.0"/>
+</g>
+<g fill="#5fb8e8" opacity="0.8" font-family="Consolas, monospace" font-size="13">
+<text x="60" y="340">01001 10110 00101</text>
+<text x="520" y="110">11010 01001 10100</text>
+<text x="540" y="400">00110 11001 01011</text>
+<text x="70" y="420">10101 00110 11010</text>
+</g>
+<circle cx="180" cy="130" r="4" fill="#8fe3ff"/>
+<circle cx="640" cy="180" r="4" fill="#8fe3ff"/>
+<circle cx="700" cy="320" r="4" fill="#8fe3ff"/>
+<circle cx="130" cy="380" r="4" fill="#8fe3ff"/>
+<text x="400" y="455" font-family="Georgia, 'Times New Roman', serif" font-variant="small-caps" font-size="23" fill="#ffffff" text-anchor="middle" letter-spacing="2">Weaknesses Found in Internet Cryptography</text>
+</svg>
