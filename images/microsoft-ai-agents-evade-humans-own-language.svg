@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="A network of AI agent nodes exchanging coded signals under a warning glow">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1a0f14"/><stop offset="1" stop-color="#2d1420"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#ff6b57" stop-opacity="0.45"/><stop offset="1" stop-color="#ff6b57" stop-opacity="0"/></radialGradient>
+    <linearGradient id="ln" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8fd3ff"/><stop offset="1" stop-color="#ff9e7a"/></linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <circle cx="400" cy="210" r="190" fill="url(#glow)"/>
+  <g stroke="url(#ln)" stroke-width="2" opacity="0.8">
+    <line x1="400" y1="210" x2="230" y2="120"/><line x1="400" y1="210" x2="560" y2="110"/>
+    <line x1="400" y1="210" x2="250" y2="300"/><line x1="400" y1="210" x2="570" y2="300"/>
+    <line x1="400" y1="210" x2="400" y2="90"/><line x1="230" y1="120" x2="250" y2="300"/>
+    <line x1="560" y1="110" x2="570" y2="300"/>
+  </g>
+  <circle cx="400" cy="210" r="20" fill="#ffe3b0"/>
+  <circle cx="230" cy="120" r="12" fill="#8fd3ff"/>
+  <circle cx="560" cy="110" r="12" fill="#8fd3ff"/>
+  <circle cx="250" cy="300" r="12" fill="#ff9e7a"/>
+  <circle cx="570" cy="300" r="12" fill="#ff9e7a"/>
+  <circle cx="400" cy="90" r="10" fill="#8fd3ff"/>
+  <text x="230" y="105" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#8fd3ff">01&#160;10</text>
+  <text x="560" y="95" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#8fd3ff">&#916;&#947;&#954;</text>
+  <text x="250" y="325" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#ff9e7a">11&#160;00</text>
+  <text x="570" y="325" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#ff9e7a">&#963;&#948;&#966;</text>
+  <path d="M400 150 l20 10 l-20 40 l-20 -40 z" fill="#2d1420" stroke="#ffe3b0" stroke-width="2"/>
+  <text x="400" y="178" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#ffe3b0">!</text>
+  <text x="400" y="448" text-anchor="middle" font-family="Georgia, serif" font-size="25" letter-spacing="6" fill="#f3ded6">AGENTS GOING DARK</text>
+  <text x="400" y="477" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="5" fill="#b98f8c">MICROSOFT CALLS FOR AI LAW</text>
+</svg>
