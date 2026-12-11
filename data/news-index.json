@@ -1,6 +1,206 @@
 {
   "items": [
     {
+      "slug": "techcrunch-nvidia-huang-salary-one-dollar",
+      "source": "techcrunch.com",
+      "sourceUrl": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+      "published": "2026-12-09",
+      "added": "2026-12-11",
+      "image": "images/techcrunch-nvidia-huang-salary-one-dollar.svg",
+      "en": {
+        "title": "Nvidia Cuts CEO Jensen Huang's Salary to $1",
+        "lead": "Nvidia's board slashed Jensen Huang's base salary to a symbolic $1 through fiscal 2028, tying his pay almost entirely to the company's stock performance after his brief removal and reinstatement as CEO.",
+        "keywords": [
+          "Nvidia",
+          "Jensen Huang",
+          "executive compensation",
+          "CEO pay",
+          "board of directors",
+          "stock-based compensation"
+        ],
+        "body": [
+          "Nvidia disclosed in a securities filing made public Wednesday that it has cut CEO Jensen Huang's annual base salary to $1, after deductions for employee benefit contributions, through the end of fiscal year 2028.",
+          "Per the filing, Huang will also not take part in any cash incentive plan during that period and will receive no new equity awards in the fiscal 2028 annual compensation process, expected in March 2027. Nvidia said the Compensation Committee determined, and Huang agreed to, the change.",
+          "The filing ties the pay cut to Huang's reinstatement as president and CEO, following a brief leadership shake-up at the chipmaker last month in which Huang was temporarily sidelined before the board reversed course and restored him to the role.",
+          "During Huang's absence, CFO Colette Kress served as interim CEO. For that stint, the filing shows, she received a $250,000 cash stipend plus an additional $20 million in stock grants.",
+          "Separately, Nvidia issued about $15 million in stock awards to four senior executives, including General Counsel Tim Teter and Kress, though the filing does not break down how the award was split among them.",
+          "By tying Huang's compensation almost entirely to Nvidia's share price rather than a fixed salary or bonus, the board is betting that his incentives will stay aligned with shareholders through a period the company has described as turbulent, coming weeks after the leadership turmoil rattled investor confidence in the world's most valuable chipmaker.",
+          "Nvidia has not disclosed Huang's previous base salary or publicly explained the Compensation Committee's full reasoning beyond the filing's own wording."
+        ]
+      },
+      "bg": {
+        "title": "Nvidia свежда заплатата на главния изпълнителен директор Дженсен Хуанг до 1 долар",
+        "lead": "Съветът на директорите на Nvidia намали основната заплата на Дженсен Хуанг до символичен 1 долар до края на финансовата 2028 година, обвързвайки възнаграждението му почти изцяло с представянето на акциите на компанията след кратковременното му отстраняване и последвалото възстановяване на поста главен изпълнителен директор.",
+        "keywords": [
+          "Nvidia",
+          "Дженсен Хуанг",
+          "изпълнителско възнаграждение",
+          "заплата на главен изпълнителен директор",
+          "съвет на директорите",
+          "възнаграждение с акции"
+        ],
+        "body": [
+          "Nvidia разкри в документ, подаден до регулаторите в сряда, че намалява годишната основна заплата на главния изпълнителен директор Дженсен Хуанг до 1 долар — след удръжки за вноски по осигуровки на служителите — до края на финансовата 2028 година.",
+          "Според документа Хуанг няма да участва и в никакъв план за парични бонуси през този период, а при годишния процес за определяне на възнагражденията за финансовата 2028 година, очакван през март 2027 г., няма да получи нови акции. Nvidia посочи, че комитетът по възнагражденията е взел решението, а Хуанг се е съгласил с него.",
+          "Намалението на заплатата е свързано с възстановяването на Хуанг на поста президент и главен изпълнителен директор, след кратка управленска размирица в чипмейкъра миналия месец, при която той временно беше изместен от позицията, преди съветът на директорите да преразгледа решението и да го върне на поста.",
+          "През времето, в което Хуанг отсъстваше, финансовият директор Колет Крес изпълняваше функциите на главен изпълнителен директор. Според документа за този период тя е получила парична премия от 250 000 долара плюс допълнителни акции на стойност 20 милиона долара.",
+          "Освен това Nvidia отпусна акции на стойност около 15 милиона долара на четирима висши ръководители, сред които главният юрисконсулт Тим Тетър и Крес, но документът не уточнява как е разпределена сумата между тях.",
+          "Като обвързва почти цялото възнаграждение на Хуанг с цената на акциите на Nvidia, а не с фиксирана заплата или бонус, съветът на директорите залага на това, че неговите интереси ще останат в синхрон с акционерите в период, който компанията определя като турбулентен — седмици след управленската криза, която разклати доверието на инвеститорите в най-скъпия чипмейкър в света.",
+          "Nvidia не е разкрила предишната основна заплата на Хуанг и не е обяснила публично пълните мотиви на комитета по възнагражденията извън формулировките в самия документ."
+        ]
+      }
+    },
+    {
+      "slug": "techcrunch-hawley-data-center-moratorium-bill",
+      "source": "techcrunch.com",
+      "sourceUrl": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+      "published": "2026-12-09",
+      "added": "2026-12-11",
+      "image": "images/techcrunch-hawley-data-center-moratorium-bill.svg",
+      "en": {
+        "title": "Republican Senator Hawley Proposes a Federal AI Data Center Moratorium",
+        "lead": "Senator Josh Hawley introduced legislation for a one-year pause on AI data center construction, becoming the first Republican in the Senate to call for such a moratorium amid growing voter backlash over rising utility bills.",
+        "keywords": [
+          "AI data centers",
+          "Josh Hawley",
+          "data center moratorium",
+          "utility bills",
+          "AI regulation",
+          "Anthropic"
+        ],
+        "body": [
+          "Missouri Senator Josh Hawley introduced the Moratorium on AI Data Centers Act on Wednesday, proposing a one-year halt on new data center construction and on upgrades to existing facilities.",
+          "Under the bill, the moratorium would lift early for any data center that meets a set of conditions: guaranteeing it will cover all of its own utility costs, disclosing financial incentives it receives, allowing community input, and refraining from requiring neighbors to sign non-disclosure agreements. If a data center uses eminent domain to acquire land, affected property owners would be paid 150% of market value.",
+          "\"We have seen a massive buildout of AI data centers in communities across the nation. Yet American families bear the burden of high utility bills,\" Hawley said in a statement, calling for the moratorium to stay in place \"until Congress passes a bill of rights\" guaranteeing taxpayers that their rates will not rise because of the buildout.",
+          "Hawley's office says he is the first Republican senator to call for a federal data center moratorium, a notable break from a party that has largely backed the AI infrastructure boom.",
+          "The move follows signs of widening public unease. A University of Massachusetts Amherst poll from September found that only about one in nine Americans support building such facilities in their own communities, and Republican voters opposed local data centers by nearly three to one, despite being more favorable toward the technology overall. Only one of 47 data-center-related ballot measures in November's elections produced an outcome favorable to developers, according to tracking site datacentersontheballot.com.",
+          "The bill lands as AI industry leaders themselves increasingly welcome regulatory scrutiny. Anthropic CEO Dario Amodei said this week that he expects congressional efforts to slow AI development to intensify in the coming month, adding that Anthropic is \"engaged with these bills and broadly happy to see them,\" referring to a wave of state-level proposals.",
+          "It remains unclear whether Hawley's bill has Republican co-sponsors or a path through a GOP-controlled chamber that has largely resisted restrictions on the AI buildout."
+        ]
+      },
+      "bg": {
+        "title": "Републиканският сенатор Холи предлага федерален мораториум върху изграждането на AI центрове за данни",
+        "lead": "Сенатор Джош Холи внесе законопроект за едногодишно спиране на строителството на центрове за данни за изкуствен интелект, превръщайки се в първия републикански сенатор, който настоява за подобен мораториум, на фона на нарастващото недоволство на избирателите заради растящите сметки за ток.",
+        "keywords": [
+          "AI центрове за данни",
+          "Джош Холи",
+          "мораториум върху центрове за данни",
+          "сметки за ток",
+          "регулиране на изкуствения интелект",
+          "Anthropic"
+        ],
+        "body": [
+          "Сенаторът от Мисури Джош Холи внесе в сряда законопроекта „Мораториум върху AI центровете за данни“, предлагащ едногодишно спиране на строителството на нови центрове за данни и на разширяването на съществуващите.",
+          "Според законопроекта мораториумът би могъл да отпадне по-рано за всеки център за данни, който изпълни определени условия: да гарантира, че сам ще покрива всички разходи за комунални услуги, да разкрие получените финансови облекчения, да позволи участие на местната общност и да не изисква от съседите си да подписват споразумения за поверителност. Ако център за данни се възползва от принудително отчуждаване на земя, засегнатите собственици трябва да получат 150% от пазарната стойност на имота.",
+          "„Видяхме мащабно изграждане на AI центрове за данни в общности из цялата страна. Въпреки това американските семейства носят тежестта на високите сметки за комунални услуги“, заяви Холи в изявление, настоявайки мораториумът да остане в сила „докато Конгресът не приеме харта на правата“, която да гарантира на данъкоплатците, че сметките им няма да растат заради строителния бум.",
+          "Според екипа на Холи той е първият републикански сенатор, който настоява за федерален мораториум върху центровете за данни — забележимо отклонение от позицията на партията, която досега в по-голямата си част подкрепяше бума в AI инфраструктурата.",
+          "Инициативата идва на фона на нарастващо обществено недоволство. Проучване на Университета на Масачузетс в Амхърст от септември показва, че само около един на всеки девет американци подкрепя изграждането на такива обекти в собствената си община, а републиканските избиратели се противопоставят на местни центрове за данни в съотношение почти 3 към 1, въпреки че като цяло гледат по-благосклонно на технологията. Само една от 47 свързани с центрове за данни референдумни инициативи на ноемврийските избори завърши с резултат, благоприятен за разработчиците, според сайта за наблюдение datacentersontheballot.com.",
+          "Законопроектът се появява в момент, когато самите лидери на AI индустрията все по-често приемат регулаторния контрол. Главният изпълнителен директор на Anthropic Дарио Амодей заяви тази седмица, че очаква усилията на Конгреса за забавяне на развитието на изкуствения интелект да се засилят през следващия месец, добавяйки, че Anthropic е „ангажирана с тези законопроекти и като цяло се радва да ги види“, визирайки поредица от предложения на щатско ниво.",
+          "Остава неясно дали законопроектът на Холи има републикански съвносители или шанс да бъде придвижен в камара, контролирана от Републиканската партия, която досега основно се противопоставяше на ограничения върху AI строителния бум."
+        ]
+      }
+    },
+    {
+      "slug": "techcrunch-google-gemini-minis-launch",
+      "source": "techcrunch.com",
+      "sourceUrl": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+      "published": "2026-12-09",
+      "added": "2026-12-11",
+      "image": "images/techcrunch-google-gemini-minis-launch.svg",
+      "en": {
+        "title": "Google Launches Gemini 'Minis,' AI Helper Agents for Workspace",
+        "lead": "Google introduced colorful AI subagents called Minis that work alongside users across Workspace apps, joining a wave of similarly cute assistants from Meta and OpenAI meant to soften the image of autonomous AI agents.",
+        "keywords": [
+          "Google Gemini",
+          "AI agents",
+          "Workspace",
+          "Gemini Minis",
+          "enterprise AI",
+          "multimodel orchestration"
+        ],
+        "body": [
+          "Google on Wednesday detailed Gemini Minis, a new line of blob-like AI subagents designed to help users handle tasks across its Workspace apps, following a similar move by Meta with its Muse avatars and OpenAI with its Dots characters earlier this year.",
+          "The minis come in two forms. Personal minis act as \"dedicated extensions\" of a user's own Gemini agent, running under that user's existing credentials and able to access only the systems and data the user has granted, letting people split a complex project into parallel workstreams or delegate recurring tasks. Team minis instead work as a shared \"collaborative coworker\" that can hand off work across systems and across multiple users on a team.",
+          "Each mini gets its own email address and Google Drive account, letting people assign it tasks and collaborate with it much as they would with a human colleague, Jamie de Guerre, Google Cloud's senior director of product management for AI, told reporters.",
+          "The minis form part of a broader push to embed Google's Gemini agent, first unveiled in October, more deeply into Workspace. The agent can already operate across Google's own apps and third-party tools such as Slack, draw on a company's internal data, learn from past work, and operate within an organization's policies and data limits.",
+          "The update also introduces \"multimodel orchestration,\" letting users pick which underlying AI model handles a given task, or switch on an automatic mode that lets Gemini choose the most efficient model itself. \"By matching the right model to each step of a job, your context, your skills, and your governance controls stay intact as models advance,\" Google said.",
+          "The trend toward cute, approachable AI personas, from Meta's Muse to OpenAI's Dots to Google's Minis, reflects an industry-wide effort to make increasingly autonomous software agents feel less unsettling to everyday users, even as the underlying systems take on more independent work inside corporate tools.",
+          "Google has not disclosed pricing, which Workspace plans will include minis, or a region-by-region rollout schedule."
+        ]
+      },
+      "bg": {
+        "title": "Google пуска Gemini „Минита“ — AI помощници-агенти за Workspace",
+        "lead": "Google представи цветни AI подагенти, наречени „Минита“, които работят заедно с потребителите в приложенията на Workspace, присъединявайки се към вълна от подобни симпатични асистенти на Meta и OpenAI, създадени да омекотят образа на самостоятелно действащите AI агенти.",
+        "keywords": [
+          "Google Gemini",
+          "AI агенти",
+          "Workspace",
+          "Gemini минита",
+          "корпоративен AI",
+          "мултимодел оркестрация"
+        ],
+        "body": [
+          "Google представи в сряда подробности за Gemini „Минита“ — нова категория подобни на капчици AI подагенти, създадени да помагат на потребителите със задачи в приложенията на Workspace, след подобен ход на Meta с аватарите Muse и на OpenAI с героите Dots по-рано тази година.",
+          "„Минитата“ се предлагат в два вида. Личните минита действат като „специализирани разширения“ на собствения Gemini агент на потребителя, работят с неговите данни за достъп и могат да стигат само до системите и данните, до които той им е дал разрешение — това позволява сложен проект да бъде разделен на паралелни работни потоци или повтарящи се задачи да се делегират. Екипните минита вместо това работят като общ „сътрудник в екипа“, който може да предава работа между системи и между няколко членове на екипа.",
+          "Всяко минита получава собствен имейл адрес и акаунт в Google Drive, което позволява на хората да му възлагат задачи и да работят с него почти както с колега, каза Джейми дьо Гер, старши директор по продуктов мениджмънт за AI в Google Cloud, пред журналисти.",
+          "„Минитата“ са част от по-широко усилие Gemini агентът на Google, представен за първи път през октомври, да бъде вграден по-дълбоко в Workspace. Агентът вече може да работи в собствените приложения на Google и в инструменти на трети страни като Slack, да използва вътрешните данни на компанията, да се учи от предишна работа и да спазва политиките и ограниченията за данни на организацията.",
+          "Обновлението въвежда и „мултимодел оркестрация“ — потребителите могат да избират кой основен AI модел ще изпълни дадена задача, или да включат автоматичен режим, при който Gemini сам избира най-ефективния модел. „Чрез съпоставянето на правилния модел към всяка стъпка от работата, вашият контекст, уменията ви и контролите за управление остават запазени, докато моделите се развиват“, заяви Google.",
+          "Тенденцията към симпатични, лесно възприемани AI персонажи — от Muse на Meta през Dots на OpenAI до „Минитата“ на Google — отразява усилие в цялата индустрия софтуерните агенти, които стават все по-самостоятелни, да изглеждат по-малко притеснителни за обикновените потребители, дори докато самите системи поемат все повече независима работа в корпоративните инструменти.",
+          "Google не е оповестила цени, кои планове на Workspace ще включват „минита“, нито график за въвеждането им по региони."
+        ]
+      }
+    },
+    {
+      "slug": "openai-water-electricity-ai-use-explainer",
+      "source": "openai.com",
+      "sourceUrl": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+      "published": "2026-12-09",
+      "added": "2026-12-11",
+      "image": "images/openai-water-electricity-ai-use-explainer.svg",
+      "en": {
+        "title": "OpenAI Details How Much Water and Electricity a ChatGPT Query Uses",
+        "lead": "OpenAI published its most detailed accounting yet of the resources behind a typical ChatGPT query, reporting a median of 0.33 watt-hours of electricity and a fraction of a milliliter of water, as public debate over AI's environmental footprint intensifies.",
+        "keywords": [
+          "OpenAI",
+          "ChatGPT energy use",
+          "AI water consumption",
+          "data centers",
+          "AI environmental impact",
+          "electricity use"
+        ],
+        "body": [
+          "OpenAI published a study on Wednesday breaking down the electricity and water used by a typical ChatGPT and Codex query, drawing on real request data from July covering just over a quarter of its inference capacity.",
+          "The company reports a median electricity use of 0.33 watt-hours per query, with an average of 2.9 Wh and a 90th-percentile figure of 2.7 Wh. For water used directly at its data centers, the median is just 0.002 milliliters, though the average climbs to 0.97 mL. Counting the water used to generate the electricity itself, at U.S. sites, the median rises to 0.91 mL with an average of 11 mL.",
+          "OpenAI says the gap between median and average figures comes from a small number of unusually long or demanding tasks, such as a Codex job sifting through laboratory data to select a drug candidate, while the wide range in water use reflects the mix of cooling technologies across its data centers: closed-loop systems use little ongoing water, while evaporative cooling consumes more water but can draw less electricity.",
+          "To make the numbers tangible, OpenAI offers comparisons: it says a half-liter water bottle equals the direct water use of about 250,000 median queries, and a load in an electric clothes dryer uses roughly as much electricity as 9,700 median queries. It also says one billion hypothetical queries would use under 3% of the electricity American households' televisions consume in an average day.",
+          "The company says this is the first industry study to report both the water used directly at data centers and the water consumed upstream to generate their electricity. It also disclosed efficiency gains: average electricity per query fell 27% and average data-center water use fell 49% between March and July, largely from software improvements, even as total AI use keeps growing.",
+          "OpenAI acknowledges limits to the study: it covers only a single month of inference traffic and excludes training, API usage, and the energy and emissions involved in building data centers or manufacturing chips. For comparison, it says pretraining one of its flagship models has so far used about 2.43 Wh per query equivalent.",
+          "The publication comes as AI companies face growing public and political scrutiny over data centers' strain on local power grids and water supplies, pressure reflected this week in a Republican senator's proposal for a federal moratorium on new AI data center construction."
+        ]
+      },
+      "bg": {
+        "title": "OpenAI разкрива колко вода и електричество изразходва едно запитване към ChatGPT",
+        "lead": "OpenAI публикува най-подробния си до момента отчет за ресурсите зад типично запитване към ChatGPT, посочвайки средна стойност от 0,33 ватчаса електричество и частица от милилитър вода, на фона на засилващия се обществен дебат за екологичния отпечатък на изкуствения интелект.",
+        "keywords": [
+          "OpenAI",
+          "енергопотребление на ChatGPT",
+          "разход на вода от AI",
+          "центрове за данни",
+          "екологичен отпечатък на AI",
+          "електричество"
+        ],
+        "body": [
+          "OpenAI публикува в сряда проучване, разбиващо електричеството и водата, изразходвани от типично запитване към ChatGPT и Codex, въз основа на реални данни за заявки от юли, обхващащи малко над една четвърт от капацитета ѝ за извод.",
+          "Компанията посочва средна (медианна) стойност от 0,33 ватчаса електричество за запитване, при средноаритметична стойност от 2,9 Wh и стойност в 90-ия процентил от 2,7 Wh. За водата, използвана директно в центровете за данни, медианата е само 0,002 милилитра, макар средноаритметичната да достига 0,97 мл. Ако се брои и водата, изразходвана за производството на самото електричество, в обектите в САЩ медианата се покачва до 0,91 мл, а средноаритметичната — до 11 мл.",
+          "OpenAI посочва, че разликата между медианните и средните стойности се дължи на малък брой изключително дълги или ресурсоемки задачи — например задача в Codex, която претърсва лабораторни данни за избор на лекарствен кандидат — докато широкият диапазон при водата отразява разнообразието от охладителни технологии в центровете за данни: системите със затворен цикъл използват малко вода текущо, докато изпарителното охлаждане консумира повече вода, но може да изисква по-малко електричество.",
+          "За по-разбираема представа OpenAI дава сравнения: половинлитрова бутилка вода се равнява на директния разход на вода за около 250 000 медианни запитвания, а един цикъл на електрическа сушилня за дрехи изразходва електричество, съизмеримо с около 9700 медианни запитвания. Компанията посочва и че един милиард хипотетични запитвания биха използвали под 3% от електричеството, което телевизорите в американските домакинства консумират за среден ден.",
+          "Компанията твърди, че това е първото проучване в индустрията, което отчита както директно използваната вода в центровете за данни, така и водата, изразходвана по веригата за производство на тяхното електричество. OpenAI посочва и постигнат напредък в ефективността: между март и юли средният разход на електричество за запитване е спаднал с 27%, а средният разход на вода в центровете за данни — с 49%, най-вече благодарение на софтуерни подобрения, докато общото използване на AI продължава да расте.",
+          "OpenAI признава ограниченията на проучването: то обхваща само един месец трафик за извод и не включва обучението на моделите, използването през API, както и енергията и емисиите, свързани със строителството на центрове за данни или производството на чипове. За сравнение компанията посочва, че предварителното обучение на един от водещите ѝ модели е изразходвало досега около 2,43 Wh на еквивалентно запитване.",
+          "Публикацията идва в момент на засилващ се обществен и политически контрол върху натиска, който центровете за данни оказват върху местните електрически мрежи и водните запаси — натиск, отразен тази седмица и в предложението на републикански сенатор за федерален мораториум върху изграждането на нови AI центрове за данни."
+        ]
+      }
+    },
+    {
       "slug": "canva-cora-ai-assistant-launch",
       "source": "techcrunch.com",
       "sourceUrl": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",

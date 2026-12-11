@@ -1,0 +1,35 @@
+<svg viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="bgG" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0%" stop-color="#f2f6ff"/>
+<stop offset="100%" stop-color="#e3edff"/>
+</linearGradient>
+</defs>
+<rect width="800" height="500" fill="url(#bgG)"/>
+<g>
+<ellipse cx="220" cy="230" rx="90" ry="80" fill="#4285f4"/>
+<circle cx="195" cy="215" r="10" fill="#ffffff"/>
+<circle cx="245" cy="215" r="10" fill="#ffffff"/>
+<path d="M195 255 Q220 275 245 255" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/>
+</g>
+<g>
+<ellipse cx="400" cy="190" rx="100" ry="90" fill="#ea4335"/>
+<circle cx="372" cy="175" r="11" fill="#ffffff"/>
+<circle cx="428" cy="175" r="11" fill="#ffffff"/>
+<path d="M370 220 Q400 245 430 220" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
+</g>
+<g>
+<ellipse cx="590" cy="240" rx="85" ry="75" fill="#34a853"/>
+<circle cx="568" cy="225" r="9" fill="#ffffff"/>
+<circle cx="612" cy="225" r="9" fill="#ffffff"/>
+<path d="M568 262 Q590 280 612 262" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/>
+</g>
+<g>
+<ellipse cx="480" cy="340" rx="60" ry="55" fill="#fbbc05"/>
+<circle cx="463" cy="330" r="7" fill="#ffffff"/>
+<circle cx="497" cy="330" r="7" fill="#ffffff"/>
+<path d="M463 358 Q480 370 497 358" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+</g>
+<text x="400" y="440" font-family="Arial, sans-serif" font-size="26" fill="#1a1a2e" text-anchor="middle" font-weight="bold">Google Launches Gemini Minis</text>
+<text x="400" y="470" font-family="Arial, sans-serif" font-size="15" fill="#4a4a6a" text-anchor="middle">Cute AI subagents join Workspace to help with work</text>
+</svg>
