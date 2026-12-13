@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="A glowing astral core with concentric rings, speed streaks and an audio waveform">
+  <defs>
+    <radialGradient id="bgAstra" cx="0.5" cy="0.4" r="0.8">
+      <stop offset="0" stop-color="#241a3a"/><stop offset="1" stop-color="#110a1e"/>
+    </radialGradient>
+    <radialGradient id="coreAstra" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fff2d6"/><stop offset="0.4" stop-color="#c9a6ff"/><stop offset="1" stop-color="#6a3fb0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bgAstra)"/>
+  <g stroke="#9a7fd0" fill="none" opacity="0.5">
+    <circle cx="400" cy="210" r="90"/>
+    <circle cx="400" cy="210" r="130"/>
+    <circle cx="400" cy="210" r="170"/>
+  </g>
+  <circle cx="400" cy="210" r="55" fill="url(#coreAstra)"/>
+  <g stroke="#d8c6ff" stroke-width="4" opacity="0.8">
+    <line x1="470" y1="150" x2="540" y2="110"/>
+    <line x1="485" y1="210" x2="560" y2="210"/>
+    <line x1="470" y1="270" x2="540" y2="310"/>
+  </g>
+  <g transform="translate(220,380)" stroke="#fff2d6" stroke-width="6" stroke-linecap="round">
+    <line x1="0" y1="-10" x2="0" y2="10"/>
+    <line x1="25" y1="-28" x2="25" y2="28"/>
+    <line x1="50" y1="-45" x2="50" y2="45"/>
+    <line x1="75" y1="-20" x2="75" y2="20"/>
+    <line x1="100" y1="-35" x2="100" y2="35"/>
+    <line x1="125" y1="-12" x2="125" y2="12"/>
+    <line x1="150" y1="-30" x2="150" y2="30"/>
+    <line x1="175" y1="-15" x2="175" y2="15"/>
+  </g>
+  <text x="400" y="440" text-anchor="middle" font-family="Georgia, serif" font-size="22" letter-spacing="5" fill="#f1e8ff">FASTEST FRONTIER YET</text>
+  <text x="400" y="468" text-anchor="middle" font-family="Georgia, serif" font-size="12" letter-spacing="3" fill="#a994cf">OPENAI LAUNCHES GPT-6.3 ASTRA</text>
+</svg>

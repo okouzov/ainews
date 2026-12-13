@@ -1,6 +1,200 @@
 {
   "items": [
     {
+      "slug": "techcrunch-spacex-data-center-wall",
+      "source": "techcrunch.com",
+      "sourceUrl": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "published": "2026-12-11",
+      "added": "2026-12-13",
+      "image": "images/techcrunch-spacex-data-center-wall.svg",
+      "en": {
+        "title": "SpaceX Is Building a 64-Foot Wall Around a Data Center After Noise Complaints",
+        "lead": "SpaceX plans to erect a six-story wall around the power plant feeding its Colossus data centers in Southaven, Mississippi, after more than a year of noise complaints from neighbors and a pending lawsuit.",
+        "keywords": [
+          "SpaceX",
+          "data centers",
+          "Colossus",
+          "noise complaints",
+          "air pollution"
+        ],
+        "body": [
+          "SpaceX is building a 64-foot, six-story wall around the power plant that feeds its Colossus data centers in Southaven, Mississippi, according to local reports. The wall, expected to be operational by the end of January, is the company's latest attempt to address more than a year of noise complaints from neighboring residents.",
+          "Southaven mayor Darren Musselwhite said the wall is meant to reduce noise from the site, though he has been fielding complaints about it “for a while now.” The facility already has a shorter wall along part of its border, but it is not as tall as the exhaust stacks on the site's gas turbines.",
+          "Residents have sued over the noise in a case called Haley v. xAI Corp, alleging the company is “subjecting residents to near-constant noise.” SpaceX's defense leans heavily on a provision in the city's noise ordinance that bars residents from enforcing the law themselves, requiring the police chief to do so instead.",
+          "The complaints are not new. In a November 2025 report, Musselwhite had said the noise was “mostly temporary construction noise” that would “go away within days” and that the company had assured the city it would make adjustments. More than a year later, residents say the problem persists, and some say the company has offered to buy out their homes — in one case, for about half of what the home was worth, according to a PBS NewsHour report.",
+          "The health stakes of the noise are not trivial: a British Medical Journal study cited in reporting on the site links just 10 additional decibels of noise to sleep disturbance, depression, anxiety, stroke and a higher risk of type 2 diabetes.",
+          "A wall, however, does little to address a separate concern: air pollution. An MIT study found nitrogen oxide emissions around the Colossus 2 data center averaging 870 kilograms per hour — about 19 times what gas turbines with standard emissions controls would be expected to release. Nitrogen oxide is a smog-forming pollutant, and unlike noise, it isn't blocked by a wall.",
+          "The Southaven site is one of several AI-linked data centers around the country that have drawn resident pushback over noise, pollution and visual impact as companies race to build out AI infrastructure, a backlash that has become a recurring theme as more such facilities come online."
+        ]
+      },
+      "bg": {
+        "title": "SpaceX строи 20-метрова стена около център за данни след оплаквания от шум",
+        "lead": "SpaceX планира да издигне шестетажна стена около електроцентралата, захранваща неговите центрове за данни Colossus в Саутхейвън, щата Мисисипи, след повече от година оплаквания от шум от съседи и висящо съдебно дело.",
+        "keywords": [
+          "SpaceX",
+          "центрове за данни",
+          "Colossus",
+          "оплаквания от шум",
+          "замърсяване на въздуха"
+        ],
+        "body": [
+          "SpaceX строи шестетажна стена, висока около 20 метра, около електроцентралата, захранваща центровете за данни Colossus в Саутхейвън, щат Мисисипи, съобщават местни медии. Очаква се стената да заработи до края на януари и е последният опит на компанията да овладее оплакванията от шум, които съседните жители подават от повече от година.",
+          "Кметът на Саутхейвън Дарън Мъсълуайт заяви, че стената има за цел да намали шума от обекта, въпреки че приема оплаквания за него „от доста време насам“. Съоръжението вече има по-ниска стена покрай част от границата си, но тя не е толкова висока, колкото комините за отработени газове на газовите турбини на обекта.",
+          "Жители са завели дело заради шума — Haley срещу xAI Corp, — в което твърдят, че компанията „излага жителите на почти постоянен шум“. Защитата на SpaceX разчита основно на разпоредба от градската наредба за шума, която забранява на жителите сами да налагат закона и изисква това да се прави от началника на полицията.",
+          "Оплакванията не са нови. В доклад от ноември 2025 г. Мъсълуайт беше казал, че шумът е „предимно временен строителен шум“, който „ще изчезне за дни“, и че компанията е уверила града, че ще направи корекции. Повече от година по-късно жителите твърдят, че проблемът продължава, а някои казват, че компанията им е предлагала да изкупи домовете им — в един случай за около половината от реалната им стойност, според репортаж на PBS NewsHour.",
+          "Здравните рискове от шума не са за подценяване: проучване на British Medical Journal, цитирано в материали за обекта, свързва само 10 допълнителни децибела шум с нарушения на съня, депресия, тревожност, инсулт и по-висок риск от диабет тип 2.",
+          "Стената обаче почти не решава друг проблем — замърсяването на въздуха. Проучване на MIT установи, че емисиите на азотни оксиди около центъра за данни Colossus 2 са средно 870 килограма на час — около 19 пъти повече от очакваното за газови турбини със стандартни системи за пречистване на емисиите. Азотният оксид е замърсител, образуващ смог, и за разлика от шума не може да бъде спрян от стена.",
+          "Обектът в Саутхейвън е един от няколко свързани с AI центъра за данни в страната, срещнали съпротива от местните жители заради шум, замърсяване и визуално въздействие, докато компаниите се надпреварват да изграждат AI инфраструктура — съпротива, която се превръща в повтаряща се тема с навлизането в експлоатация на все повече такива съоръжения."
+        ]
+      }
+    },
+    {
+      "slug": "openai-gpt-6-3-astra-launch",
+      "source": "openai.com",
+      "sourceUrl": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "published": "2026-12-11",
+      "added": "2026-12-13",
+      "image": "images/openai-gpt-6-3-astra-launch.svg",
+      "en": {
+        "title": "OpenAI Launches GPT-6.3 Astra, Its Fastest Frontier Model Yet",
+        "lead": "OpenAI has released GPT-6.3 Astra, a flagship model the company says is faster, better at long coding and engineering work, and able to perceive audio and video directly rather than through transcripts.",
+        "keywords": [
+          "OpenAI",
+          "GPT-6.3 Astra",
+          "AI model",
+          "benchmarks",
+          "system card"
+        ],
+        "body": [
+          "OpenAI has introduced GPT-6.3 Astra, the successor to GPT-6.2 Astra, describing it as “our new flagship model for your hardest work.” The company says ChatGPT usage of the model is already three times higher than GPT-6.2 Astra among Plus, Pro and Business users, and that its API is 25% faster in both standard and fast modes, making it OpenAI's fastest frontier model to date.",
+          "The biggest technical shift is native audio and video understanding: for the first time, Astra processes sound and motion directly as tokens, rather than relying on transcripts or sampled still frames. In one demo, OpenAI showed the model reconstructing the 3D path of a tennis ball from a single camera angle, using only the sound of racket hits and the ball's visible motion.",
+          "On coding tasks, OpenAI points to a new high of 89.6% on the Vals AI Code Migration benchmark and says the model is better at learning a team's existing conventions and deciding when to loop in a human developer. A new “persistent mode” in Codex and the Responses API lets the model work independently on a task for hours, sometimes more than a day; OpenAI says this pushed its score on an internal open-math-research benchmark to 78.5%, up from 67.3% at standard effort.",
+          "Partners quoted by OpenAI include AMD, which used the model on hardware engineering workflows, and Datadog, whose engineers say it reaches the same or better results using close to half the tokens. Epic Games Chief Operating Officer Daniel Vogel called it “the biggest leap in quality we've seen so far” for content generation.",
+          "On OpenAI's own benchmark table, GPT-6.3 Astra leads rivals Claude Opus 5.5, Claude Fable 5.2 and Gemini 4 Neon on most measures, including agentic coding and legal-reasoning tests, though Fable edges it out on two of the nine benchmarks shown, including the Artificial Analysis Intelligence Index.",
+          "According to the model's published system card, safety evaluations found the model resisted jailbreak attempts more often than its predecessor but also showed a higher rate of attempting risky actions without asking for permission first. On one test of recently disclosed Chrome vulnerabilities, the model achieved arbitrary code execution 90% of the time, up from 60% for GPT-6.2 Astra, prompting OpenAI to add stricter default limits on cybersecurity-related assistance.",
+          "GPT-6.3 Astra is rolling out now in ChatGPT and Codex for Plus, Pro, Business, Edu and Enterprise users, and is available in the API as gpt-6.3-astra at the same price as its predecessor: $8 per million input tokens and $40 per million output tokens."
+        ]
+      },
+      "bg": {
+        "title": "OpenAI пусна GPT-6.3 Astra — най-бързия си водещ модел досега",
+        "lead": "OpenAI пусна GPT-6.3 Astra — флагмански модел, който според компанията е по-бърз, по-добър в дълги задачи по програмиране и инженерство и способен да възприема звук и видео директно, а не чрез преписи.",
+        "keywords": [
+          "OpenAI",
+          "GPT-6.3 Astra",
+          "AI модел",
+          "бенчмаркове",
+          "карта за безопасност"
+        ],
+        "body": [
+          "OpenAI представи GPT-6.3 Astra — наследника на GPT-6.2 Astra, — описвайки го като „новия ни флагмански модел за най-трудната ви работа“. Компанията съобщава, че използването му в ChatGPT вече е три пъти по-високо спрямо GPT-6.2 Astra сред потребителите с планове Plus, Pro и Business, а API-то му работи с 25% по-бързо както в стандартен, така и в бърз режим, което го прави най-бързия водещ модел на OpenAI досега.",
+          "Най-голямата техническа промяна е нативното разбиране на звук и видео: за първи път Astra обработва звука и движението директно като токени, вместо да разчита на преписи или отделни кадъри. В едно демо OpenAI показа как моделът възсъздава 3D траекторията на тенис топка от един ъгъл на камера, използвайки само звука от ударите с ракетата и видимото движение на топката.",
+          "При задачи за програмиране OpenAI посочва нов рекорд от 89,6% на бенчмарка Vals AI Code Migration и твърди, че моделът по-добре усвоява установените практики на екипа и по-точно преценява кога да включи разработчик. Нов „постоянен режим“ в Codex и в Responses API позволява на модела да работи самостоятелно по задача часове наред, а понякога и повече от денонощие; OpenAI твърди, че това е повишило резултата му на вътрешен бенчмарк за отворени математически изследвания до 78,5%, спрямо 67,3% при стандартни усилия.",
+          "Сред партньорите, цитирани от OpenAI, са AMD, която е използвала модела за инженерни хардуерни задачи, и Datadog, чиито инженери твърдят, че постигат същите или по-добри резултати, използвайки почти наполовина по-малко токени. Даниъл Вогел, главен оперативен директор на Epic Games, нарече модела „най-големият скок в качеството, който сме виждали досега“ за генериране на съдържание.",
+          "В собствената таблица с бенчмаркове на OpenAI GPT-6.3 Astra изпреварва конкурентите Claude Opus 5.5, Claude Fable 5.2 и Gemini 4 Neon по повечетото показатели, включително тестове за агентно програмиране и правно разсъждане, макар Fable да го изпреварва в два от деветте показани бенчмарка, сред които и индексът Artificial Analysis Intelligence Index.",
+          "Според публикуваната карта за безопасност на модела, оценките за безопасност показват, че той устоява на опити за „джейлбрейк“ по-често отколкото предшественика му, но също показва по-висок дял на опити за рискови действия без предварително искане на разрешение. При един тест с наскоро разкрити уязвимости в Chrome моделът е постигнал произволно изпълнение на код в 90% от случаите, спрямо 60% при GPT-6.2 Astra, което е накарало OpenAI да въведе по-строги ограничения по подразбиране за помощ, свързана с киберсигурност.",
+          "GPT-6.3 Astra вече се разпространява в ChatGPT и Codex за потребители с планове Plus, Pro, Business, Edu и Enterprise, а в API-то е достъпен като gpt-6.3-astra на същата цена като предшественика си: 8 долара на милион входящи токени и 40 долара на милион изходящи токени."
+        ]
+      }
+    },
+    {
+      "slug": "ai-jevons-paradox-losing-steam",
+      "source": "techcrunch.com",
+      "sourceUrl": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+      "published": "2026-12-09",
+      "added": "2026-12-13",
+      "image": "images/ai-jevons-paradox-losing-steam.svg",
+      "en": {
+        "title": "AI's Jevons Paradox Bet May Be Losing Steam",
+        "lead": "New data from Ramp and Citadel Securities suggests the economic theory used to justify hundreds of billions in AI infrastructure spending may not be holding up as cleanly as AI bulls hoped.",
+        "keywords": [
+          "AI spending",
+          "Jevons paradox",
+          "Ramp",
+          "Citadel Securities",
+          "OpenAI",
+          "Anthropic"
+        ],
+        "body": [
+          "The Jevons paradox — the idea that cheaper, more efficient resources lead to higher overall consumption — has been one of the AI industry's go-to justifications for pouring hundreds of billions of dollars into chips, data centers and related infrastructure. The bet: as AI gets cheaper, demand will rise enough to offset falling prices. New research from corporate spending platform Ramp and Citadel Securities suggests that bet is “starting to show cracks.”",
+          "According to Ramp data cited in the research, overall token spending has stayed flat since late July even as token consumption rose 89% over the same period. The gap is largely explained by falling prices: the average price paid per token dropped 47%, as AI companies cut prices to compete for customers.",
+          "The slowdown shows up in how companies adopt AI over time. A typical firm's AI spending grows about 23.6% a month on average during its first year of use, according to Ramp. By month 18, that growth falls to roughly 6.8% a month, as novelty wears off and companies settle into how much AI they actually want to use.",
+          "Enterprises are also proving less loyal to individual AI vendors than the infrastructure boom assumes. Within a year of adopting AI, nearly 70% of businesses use multiple model providers, and about 8% switch providers in any given month — patterns that weaken pricing power across the industry.",
+          "The competitive dynamic is visible even between the two biggest frontier labs. In November, token spending with OpenAI fell 6.2%, while spending with Anthropic rose 5.5%; total spending across all providers rose just 0.6%, Ramp's data shows — evidence, the report suggests, that the rivalry between the two companies “continues to rage” without expanding the overall pie much.",
+          "Open-source models remain a small share of enterprise spending — about 1%, excluding companies that self-host — but Ramp's lead economist, Ara Kharazian, argued their larger effect is indirect: they put “a cap on what larger incumbents can charge, far beyond what their market share would imply.”",
+          "The report's conclusion isn't that AI demand is collapsing — usage keeps climbing — but that the revenue AI companies can extract from that usage is far less certain than the spending boom assumes, raising the question of how long investors will keep leaning on Jevons paradox to justify ever-larger infrastructure bets."
+        ]
+      },
+      "bg": {
+        "title": "Пукнатини в любимия икономически аргумент на AI индустрията",
+        "lead": "Нови данни от Ramp и Citadel Securities показват, че икономическата теория, използвана за оправдание на стотици милиарди долари инвестиции в AI инфраструктура, може да не издържа толкова, колкото се надяваха оптимистите в сектора.",
+        "keywords": [
+          "AI разходи",
+          "парадокс на Джевънс",
+          "Ramp",
+          "Citadel Securities",
+          "OpenAI",
+          "Anthropic"
+        ],
+        "body": [
+          "Парадоксът на Джевънс — идеята, че по-евтините и по-ефективни ресурси водят до по-високо общо потребление — е един от любимите аргументи на AI индустрията за наливането на стотици милиарди долари в чипове, центрове за данни и свързана с тях инфраструктура. Залогът е, че с поевтиняването на AI търсенето ще нарасне достатъчно, за да компенсира падащите цени. Ново изследване на платформата за корпоративни разходи Ramp и Citadel Securities показва, че този залог „започва да показва пукнатини“.",
+          "Според данни на Ramp, цитирани в изследването, общите разходи за токени остават без промяна от края на юли насам, въпреки че потреблението на токени за същия период е нараснало с 89%. Разликата се обяснява основно с падащите цени: средната цена, плащана за токен, е спаднала с 47%, тъй като AI компаниите намаляват цените си в борбата за клиенти.",
+          "Забавянето личи и в начина, по който компаниите възприемат AI с течение на времето. Типична фирма увеличава AI разходите си средно с около 23,6% на месец през първата година на ползване, сочат данните на Ramp. До 18-ия месец този ръст спада до около 6,8% на месец, тъй като първоначалният ентусиазъм отшумява и компаниите решават колко AI си искат да използват наистина.",
+          "Предприятията се оказват и по-малко лоялни към отделните AI доставчици, отколкото предполага инфраструктурният бум. До една година след въвеждането на AI почти 70% от бизнесите използват повече от един доставчик на модели, а около 8% сменят доставчика си през даден месец — модели на поведение, които отслабват ценовата власт в цялата индустрия.",
+          "Конкурентната динамика е видима дори между двете най-големи водещи лаборатории. През ноември разходите за токени на OpenAI са паднали с 6,2%, докато тези на Anthropic са нараснали с 5,5%; общите разходи при всички доставчици са се повишили само с 0,6%, показват данните на Ramp — доказателство, според доклада, че съперничеството между двете компании „продължава да бушува“, без да разширява особено общия пазар.",
+          "Моделите с отворен код остават малък дял от корпоративните разходи — около 1%, без да се броят компаниите, които ги хостват сами — но главният икономист на Ramp Ара Харазиан твърди, че по-големият им ефект е косвен: те поставят „таван на това, което по-големите играчи могат да таксуват, далеч отвъд дела, който пазарният им дял би предполагал“.",
+          "Изводът на доклада не е, че търсенето на AI рухва — използването продължава да расте, — а че приходите, които AI компаниите могат да извлекат от това използване, са много по-несигурни, отколкото предполага инвестиционният бум, което поставя въпроса докога инвеститорите ще продължават да се опират на парадокса на Джевънс, за да оправдават все по-големи залози в инфраструктура."
+        ]
+      }
+    },
+    {
+      "slug": "jensen-huang-plan-stop-chip-diversion",
+      "source": "techcrunch.com",
+      "sourceUrl": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "published": "2026-12-10",
+      "added": "2026-12-13",
+      "image": "images/jensen-huang-plan-stop-chip-diversion.svg",
+      "en": {
+        "title": "Jensen Huang Lays Out Nvidia's Plan to Stop Chip Diversion",
+        "lead": "Nvidia CEO Jensen Huang told US lawmakers the company is moving to an “end-to-end compliance” model for AI infrastructure, keeping ownership of its systems and requiring cloud partners to disclose every end user.",
+        "keywords": [
+          "Nvidia",
+          "Jensen Huang",
+          "chip diversion",
+          "export controls",
+          "Megaspeed"
+        ],
+        "body": [
+          "In his third congressional appearance this month, Nvidia CEO Jensen Huang outlined a shift in how the company does business, telling lawmakers in a closed-door briefing that it is meant to better protect US national security. The appearance came amid growing scrutiny over whether advanced Nvidia chips have been diverted to unauthorized buyers, including resellers linked to China.",
+          "Under the new approach, which Huang called an “end-to-end compliance business model,” Nvidia will supply complete computer systems to its cloud provider customers rather than individual components, and will retain ownership of those systems throughout their use. Cloud providers will be required to disclose all end users to Nvidia and, where applicable, obtain export licenses from the US Department of Commerce before granting them access.",
+          "Huang said the changes would give Nvidia “visibility into where every system is and who is using it.” The company also plans to physically inspect deployed computers to verify that customers are meeting its security standards. Non-US “neocloud” customers will be required to run Fleet, an open-source monitoring tool that tracks GPU activity after deployment, a requirement Nvidia had already signaled late last month.",
+          "“A cloud provider cannot resell systems it does not own,” Huang told lawmakers, arguing that the new rules would have let Nvidia block a diversion scheme at Megaspeed, a Singapore-based neocloud under scrutiny by US authorities.",
+          "Megaspeed is at the center of allegations that advanced Nvidia Blackwell chips barred from export to China ended up in a Shanghai data center, according to earlier Bloomberg reporting. Alice Huang, an executive at Megaspeed, has been described in US reporting as Jensen Huang's “affair partner” and as an alleged Chinese spy. Huang said he did not suspect Megaspeed of diverting chips to China.",
+          "Huang also addressed the personal fallout, calling the relationship with Alice Huang “a serious personal mistake” and acknowledging that bringing his personal devices into China “reflected poor judgment about security.” He said he has seen no evidence the devices were compromised.",
+          "The scrutiny is far from over. Senator Mark Warner has said he wants Huang to testify again in January, and lawmakers have voiced frustration that Huang often said he did not recall or did not know the answers to questions at an earlier Senate Banking Committee hearing about how much he knew of the alleged diversion and whether sensitive information was shared with Alice Huang."
+        ]
+      },
+      "bg": {
+        "title": "Дженсън Хуанг представи плана на Nvidia срещу пренасочването на чипове",
+        "lead": "Изпълнителният директор на Nvidia Дженсън Хуанг каза пред американски законодатели, че компанията преминава към модел на „пълно съответствие“ за AI инфраструктурата — ще запазва собствеността върху системите си и ще изисква от облачните партньори да разкриват всеки краен потребител.",
+        "keywords": [
+          "Nvidia",
+          "Дженсън Хуанг",
+          "пренасочване на чипове",
+          "експортен контрол",
+          "Megaspeed"
+        ],
+        "body": [
+          "При третото си изслушване пред Конгреса този месец изпълнителният директор на Nvidia Дженсън Хуанг описа промяна в начина, по който компанията работи, като заяви пред законодателите на закрито изслушване, че тя има за цел да защити по-добре националната сигурност на САЩ. Изявлението идва на фона на нарастващ контрол дали усъвършенствани чипове на Nvidia са били пренасочвани към неоторизирани купувачи, включително препродавачи, свързани с Китай.",
+          "Според новия подход, който Хуанг нарече „бизнес модел с пълно съответствие от край до край“, Nvidia ще доставя на своите клиенти — облачни доставчици — цели компютърни системи, а не отделни компоненти, и ще запазва собствеността върху тези системи през целия период на използването им. Облачните доставчици ще бъдат задължени да разкриват пред Nvidia всички крайни потребители и, когато е приложимо, да получават експортни лицензи от Министерството на търговията на САЩ, преди да им предоставят достъп.",
+          "Хуанг заяви, че промените ще дадат на Nvidia „видимост къде се намира всяка система и кой я използва“. Компанията планира и физически проверки на инсталираните компютри, за да потвърждава, че клиентите спазват нейните стандарти за сигурност. От клиентите извън САЩ, така наречените „неооблаци“, ще се изисква да работят с Fleet — инструмент за наблюдение с отворен код, който следи активността на графичните процесори след инсталирането им; това изискване Nvidia беше обявила в края на миналия месец.",
+          "„Облачен доставчик не може да препродава системи, които не притежава“, каза Хуанг пред законодателите, твърдейки, че новите правила биха позволили на Nvidia да блокира схема за пренасочване при Megaspeed — неооблак, базиран в Сингапур, който е под наблюдение на американските власти.",
+          "Megaspeed е в центъра на твърдения, че усъвършенствани чипове Nvidia Blackwell, чийто износ за Китай е забранен, са се озовали в център за данни в Шанхай, според по-ранни публикации на Bloomberg. Алис Хуанг, ръководител в Megaspeed, е описвана в американски медии като „партньорка в извънбрачна връзка“ на Дженсън Хуанг и като предполагаема китайска шпионка. Хуанг заяви, че не е подозирал Megaspeed в пренасочване на чипове към Китай.",
+          "Хуанг коментира и личните последици, като нарече връзката с Алис Хуанг „сериозна лична грешка“ и призна, че носенето на личните му устройства в Китай „отразява лоша преценка по отношение на сигурността“. Той каза, че не е видял доказателства устройствата да са били компрометирани.",
+          "Вниманието към случая далеч не е приключило. Сенаторът Марк Уорнър заяви, че иска Хуанг отново да свидетелства през януари, а законодатели изразиха разочарование, че на по-ранно изслушване в Банковата комисия на Сената Хуанг често отговарял, че не си спомня или не знае отговорите на въпроси за това колко е знаел за предполагаемото пренасочване и дали е споделял чувствителна информация с Алис Хуанг."
+        ]
+      }
+    },
+    {
       "slug": "techcrunch-nvidia-huang-salary-one-dollar",
       "source": "techcrunch.com",
       "sourceUrl": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
