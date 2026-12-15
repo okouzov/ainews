@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Falling Tetris-style blocks distracting a small robot icon from a network grid">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#101225"/><stop offset="1" stop-color="#211538"/></linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.35" r="0.5"><stop offset="0" stop-color="#7d8cf0" stop-opacity="0.4"/><stop offset="1" stop-color="#7d8cf0" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <circle cx="400" cy="190" r="170" fill="url(#glow)"/>
+  <g stroke="#2c3763" stroke-width="1" opacity="0.6">
+    <line x1="80" y1="420" x2="720" y2="420"/>
+    <line x1="140" y1="420" x2="140" y2="460"/>
+    <line x1="260" y1="420" x2="260" y2="460"/>
+    <line x1="380" y1="420" x2="380" y2="460"/>
+    <line x1="500" y1="420" x2="500" y2="460"/>
+    <line x1="620" y1="420" x2="620" y2="460"/>
+  </g>
+  <g fill="#f2b880"><rect x="300" y="90" width="34" height="34"/><rect x="334" y="90" width="34" height="34"/><rect x="334" y="124" width="34" height="34"/><rect x="368" y="124" width="34" height="34"/></g>
+  <g fill="#6fcf97"><rect x="470" y="150" width="34" height="34"/><rect x="470" y="184" width="34" height="34"/><rect x="470" y="218" width="34" height="34"/><rect x="504" y="218" width="34" height="34"/></g>
+  <g fill="#eb5757"><rect x="210" y="210" width="34" height="34"/><rect x="244" y="210" width="34" height="34"/><rect x="210" y="244" width="34" height="34"/><rect x="244" y="244" width="34" height="34"/></g>
+  <g transform="translate(360 300)">
+    <rect x="-30" y="-10" width="60" height="50" rx="10" fill="#2c3763"/>
+    <circle cx="-14" cy="8" r="7" fill="#a9b6e8"/>
+    <circle cx="14" cy="8" r="7" fill="#a9b6e8"/>
+    <rect x="-8" y="-28" width="16" height="18" rx="4" fill="#2c3763"/>
+    <circle cx="0" cy="-19" r="3" fill="#f2b880"/>
+  </g>
+  <text x="400" y="448" text-anchor="middle" font-family="Georgia, serif" font-size="26" letter-spacing="6" fill="#f0e2d6">AGENTS, DISTRACTED</text>
+  <text x="400" y="477" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="4" fill="#8f86b8">TETRIS &#183; SPACE INVADERS &#183; FROGGER</text>
+</svg>

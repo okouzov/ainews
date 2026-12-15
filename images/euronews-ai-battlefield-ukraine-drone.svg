@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="A drone silhouette over concentric radar rings against a dark battlefield gradient">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0e1512"/><stop offset="1" stop-color="#21241a"/></linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.45" r="0.5"><stop offset="0" stop-color="#a7c957" stop-opacity="0.3"/><stop offset="1" stop-color="#a7c957" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <circle cx="400" cy="250" r="170" fill="url(#glow)"/>
+  <g fill="none" stroke="#3d4a33" stroke-width="2" opacity="0.8">
+    <circle cx="400" cy="260" r="60"/>
+    <circle cx="400" cy="260" r="120"/>
+    <circle cx="400" cy="260" r="180"/>
+  </g>
+  <line x1="400" y1="100" x2="400" y2="420" stroke="#3d4a33" stroke-width="1.5" opacity="0.6"/>
+  <line x1="220" y1="260" x2="580" y2="260" stroke="#3d4a33" stroke-width="1.5" opacity="0.6"/>
+  <g transform="translate(400 250) rotate(-15)" fill="#1c2417" stroke="#a7c957" stroke-width="2">
+    <ellipse cx="0" cy="0" rx="90" ry="16"/>
+    <ellipse cx="-60" cy="0" rx="18" ry="10"/>
+    <ellipse cx="60" cy="0" rx="18" ry="10"/>
+    <polygon points="90,0 120,0 90,-14"/>
+    <circle cx="0" cy="0" r="10" fill="#e8c08a" stroke="none"/>
+  </g>
+  <circle cx="620" cy="140" r="4" fill="#eb5757"><animate attributeName="opacity" values="1;0.2;1" dur="1.6s" repeatCount="indefinite"/></circle>
+  <text x="400" y="448" text-anchor="middle" font-family="Georgia, serif" font-size="26" letter-spacing="6" fill="#eef0e6">AI ON THE BATTLEFIELD</text>
+  <text x="400" y="477" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="4" fill="#9cae86">BARS &#183; GERMANY &#8212; UKRAINE</text>
+</svg>

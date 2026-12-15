@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="A red magazine cover frame around a dark portrait silhouette, Person of the Year">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#151017"/><stop offset="1" stop-color="#2c141a"/></linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.38" r="0.55"><stop offset="0" stop-color="#e8c08a" stop-opacity="0.45"/><stop offset="1" stop-color="#e8c08a" stop-opacity="0"/></radialGradient>
+    <linearGradient id="face" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a2a2e"/><stop offset="1" stop-color="#171012"/></linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <circle cx="400" cy="205" r="170" fill="url(#glow)"/>
+  <rect x="40" y="40" width="26" height="420" fill="#c1272d"/>
+  <rect x="734" y="40" width="26" height="420" fill="#c1272d"/>
+  <path d="M310 90 q90 -34 180 0 l0 230 q-90 60 -180 0 z" fill="url(#face)"/>
+  <circle cx="400" cy="175" r="92" fill="url(#face)"/>
+  <rect x="356" y="250" width="88" height="110" fill="url(#face)"/>
+  <g stroke="#e8c08a" stroke-width="2" opacity="0.5">
+    <line x1="150" y1="90" x2="150" y2="410"/>
+    <line x1="650" y1="90" x2="650" y2="410"/>
+  </g>
+  <text x="400" y="96" text-anchor="middle" font-family="Georgia, serif" font-size="15" letter-spacing="7" fill="#e8c08a">PERSON OF THE YEAR</text>
+  <text x="400" y="448" text-anchor="middle" font-family="Georgia, serif" font-size="30" letter-spacing="4" fill="#f3e6da">DARIO AMODEI</text>
+  <text x="400" y="477" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="5" fill="#caa38a">ANTHROPIC &#183; 2026</text>
+</svg>

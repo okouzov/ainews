@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="A revenue growth line that climbs steeply then flattens near the end">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#121420"/><stop offset="1" stop-color="#231421"/></linearGradient>
+    <linearGradient id="ln" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6fcf97"/><stop offset="1" stop-color="#eb5757"/></linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#eb5757" stop-opacity="0.3"/><stop offset="1" stop-color="#eb5757" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <circle cx="620" cy="260" r="150" fill="url(#glow)"/>
+  <g stroke="#2c3763" stroke-width="1" opacity="0.8">
+    <line x1="110" y1="80" x2="110" y2="380"/>
+    <line x1="110" y1="380" x2="700" y2="380"/>
+    <line x1="110" y1="140" x2="700" y2="140" opacity="0.4"/>
+    <line x1="110" y1="200" x2="700" y2="200" opacity="0.4"/>
+    <line x1="110" y1="260" x2="700" y2="260" opacity="0.4"/>
+    <line x1="110" y1="320" x2="700" y2="320" opacity="0.4"/>
+  </g>
+  <polyline points="130,340 250,270 370,180 490,150 580,148 650,152" fill="none" stroke="url(#ln)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="130" cy="340" r="7" fill="#6fcf97"/>
+  <circle cx="250" cy="270" r="7" fill="#6fcf97"/>
+  <circle cx="370" cy="180" r="7" fill="#6fcf97"/>
+  <circle cx="490" cy="150" r="7" fill="#f2c94c"/>
+  <circle cx="580" cy="148" r="7" fill="#eb5757"/>
+  <circle cx="650" cy="152" r="7" fill="#eb5757"/>
+  <g transform="translate(455 110)"><path d="M0 0 l150 0 l-18 30 l-150 0 z" fill="#eb5757" opacity="0.9"/><text x="60" y="20" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#241a33">-42% ENTERPRISE</text></g>
+  <text x="400" y="448" text-anchor="middle" font-family="Georgia, serif" font-size="26" letter-spacing="5" fill="#f0e2d6">GROWTH SLOWDOWN</text>
+  <text x="400" y="477" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="4" fill="#9aa3c7">OPENAI &#183; NOVEMBER 2026</text>
+</svg>
