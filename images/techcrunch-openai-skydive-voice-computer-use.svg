@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="A sound waveform accelerating into a swift cursor arrow, representing OpenAI's voice-controlled computer-use feature Skydive">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a1420"/><stop offset="1" stop-color="#132a3a"/>
+    </linearGradient>
+    <radialGradient id="spot" cx="0.5" cy="0.35" r="0.6"><stop offset="0" stop-color="#ffffff" stop-opacity="0.14"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#7be8ff" stop-opacity="0.85"/><stop offset="1" stop-color="#7be8ff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <ellipse cx="400" cy="190" rx="330" ry="220" fill="url(#spot)"/>
+  <g fill="#7be8ff">
+    <rect x="150" y="210" width="10" height="20"/>
+    <rect x="170" y="190" width="10" height="60"/>
+    <rect x="190" y="160" width="10" height="120"/>
+    <rect x="210" y="180" width="10" height="80"/>
+    <rect x="230" y="205" width="10" height="30"/>
+    <rect x="250" y="170" width="10" height="100"/>
+    <rect x="270" y="150" width="10" height="140"/>
+    <rect x="290" y="190" width="10" height="60"/>
+  </g>
+  <g stroke="#ffd9a8" stroke-width="3" opacity="0.7">
+    <line x1="330" y1="200" x2="420" y2="200"/>
+    <line x1="330" y1="220" x2="450" y2="220"/>
+    <line x1="330" y1="240" x2="400" y2="240"/>
+  </g>
+  <g transform="translate(470 180)">
+    <circle r="40" fill="url(#glow)"/>
+    <polygon points="0,0 60,24 32,30 48,60 36,66 20,36 0,52" fill="#eaf6ff"/>
+  </g>
+  <circle cx="620" cy="140" r="6" fill="#ffd9a8"/>
+  <circle cx="650" cy="250" r="5" fill="#c9a8ff"/>
+  <g transform="translate(400 370)" fill="#132436">
+    <polygon points="-260,0 260,0 190,60 -190,60" opacity="0.9"/>
+  </g>
+  <text x="400" y="450" text-anchor="middle" font-family="Georgia, serif" font-size="26" letter-spacing="6" fill="#eaf6ff">OPENAI SKYDIVE</text>
+  <text x="400" y="478" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="3" fill="#9fc9d6">VOICE-CONTROLLED COMPUTER USE</text>
+</svg>

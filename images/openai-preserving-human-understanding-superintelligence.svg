@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="A human profile linked by thin lines to a network of AI nodes, with a dashed boundary marking the edge of human comprehension">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#140b1f"/><stop offset="1" stop-color="#2a1030"/>
+    </linearGradient>
+    <radialGradient id="spot" cx="0.5" cy="0.35" r="0.6"><stop offset="0" stop-color="#ffffff" stop-opacity="0.13"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <ellipse cx="400" cy="190" rx="330" ry="220" fill="url(#spot)"/>
+  <circle cx="400" cy="210" r="170" fill="none" stroke="#7a6ba0" stroke-width="2" stroke-dasharray="5 9" opacity="0.6"/>
+  <path d="M250,260 Q240,200 270,170 Q295,140 330,150 Q345,120 375,125 Q400,120 405,150 Q420,160 415,185 Q430,195 420,215 Q425,250 400,265 Q390,290 360,290 L360,320 L250,320 Z" fill="#efe6ff" opacity="0.92"/>
+  <circle cx="345" cy="175" r="4" fill="#2a1030"/>
+  <g fill="#8fd6ff">
+    <circle cx="520" cy="150" r="7"/>
+    <circle cx="580" cy="190" r="9"/>
+    <circle cx="540" cy="230" r="6"/>
+    <circle cx="610" cy="130" r="5"/>
+    <circle cx="630" cy="220" r="7"/>
+  </g>
+  <g stroke="#8fd6ff" stroke-width="1.3" opacity="0.55">
+    <line x1="420" y1="200" x2="520" y2="150"/>
+    <line x1="420" y1="200" x2="580" y2="190"/>
+    <line x1="420" y1="210" x2="540" y2="230"/>
+    <line x1="520" y1="150" x2="610" y2="130"/>
+    <line x1="580" y1="190" x2="630" y2="220"/>
+    <line x1="540" y1="230" x2="580" y2="190"/>
+  </g>
+  <g transform="translate(400 370)" fill="#201335">
+    <polygon points="-260,0 260,0 190,60 -190,60" opacity="0.9"/>
+  </g>
+  <text x="400" y="450" text-anchor="middle" font-family="Georgia, serif" font-size="22" letter-spacing="3" fill="#efe6ff">PRESERVING HUMAN UNDERSTANDING</text>
+  <text x="400" y="478" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="3" fill="#b7a6d6">OPENAI ON SUPERINTELLIGENCE</text>
+</svg>

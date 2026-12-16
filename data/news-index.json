@@ -1,6 +1,150 @@
 {
   "items": [
     {
+      "slug": "techcrunch-openai-skydive-voice-computer-use",
+      "source": "techcrunch.com",
+      "sourceUrl": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "published": "2026-12-14",
+      "added": "2026-12-16",
+      "image": "images/techcrunch-openai-skydive-voice-computer-use.svg",
+      "en": {
+        "title": "OpenAI's Skydive offers high-speed voice-controlled computer use",
+        "lead": "OpenAI has launched Skydive, a new feature in its desktop ChatGPT app that lets people control their computer by voice, at a speed the company says is far faster than its existing products.",
+        "keywords": [
+          "OpenAI",
+          "Skydive",
+          "ChatGPT",
+          "voice control",
+          "computer use",
+          "AI safety"
+        ],
+        "body": [
+          "OpenAI unveiled Skydive on Monday, a feature built into the desktop ChatGPT app that lets users operate their computer by speaking instructions rather than typing or clicking. The company says the tool runs roughly 17 times faster than its existing Voice offering, and in its fastest mode can execute around 300 clicks per minute — about 26 times faster than OpenAI's Terra model in ChatGPT.",
+          "Three OpenAI engineers demonstrated Skydive live on Monday, giving the model spoken instructions while it played a number game, drafted an email, and sketched a visual diagram to explain how the product works. Ryan Hileman of OpenAI's product and engineering team said the achievement rests on matching performance across the whole chain: “The model, the network, and the client all have to perform at incredible speeds.” If any one element lags, he said, the entire system slows down.",
+          "OpenAI already offered separate computer-use and voice products; Skydive's novelty, according to the company, is combining the two at low latency while keeping a safety system fast enough to keep pace. That required a highly capable underlying model, which OpenAI calls Astra, along with substantial additional infrastructure investment.",
+          "Real-time voice control broke OpenAI's earlier prompt-by-prompt safety checks, so the company built a new two-stage safety stack specifically for Skydive. A probe examines the model's internal activations to flag possible misbehavior, and a second reasoning system reviews flagged cases. An OpenAI safety engineer identified only as Tomer said the team made the probe larger than usual and kept it running continuously, while speeding up the review stage as much as possible, since, for instance, a user sending a payment should not be left waiting.",
+          "Skydive is rolling out to ChatGPT's Pro-tier subscribers first, and the company has cautioned that it uses significant computing resources. Ari Weinstein, who leads OpenAI's frontier interfaces team, called it “a bit compute-intensive to run.” According to OpenAI, the $100-a-month plan includes five hours of Skydive use per week, while the $500-a-month tier includes 25 hours; the company expects most usage to come in short bursts rather than long sessions.",
+          "OpenAI framed the launch partly around accessibility. Hileman, who has a condition that causes severe hand pain, said the project pushed him toward building more accessible ways to use a computer. OpenAI also shared a video of actors and writers Danny Kurtzman and Steve Way — known for the 2024 film “Good Bad Things,” inspired by their experiences with muscular dystrophy — using Skydive to edit video by voice. Kurtzman called the ability “a gift.”",
+          "Hileman summed up OpenAI's pitch for Skydive: “I think we're entering a completely new era where we are now faster than the keyboard and mouse.” The company has not detailed how the feature will expand beyond Pro subscribers or how it compares with rival voice-controlled computer-use tools."
+        ]
+      },
+      "bg": {
+        "title": "„Skydive“ на OpenAI носи гласово управление на компютъра със висока скорост",
+        "lead": "OpenAI пусна Skydive — нова функция в настолното приложение на ChatGPT, която позволява на потребителите да управляват компютъра си с глас, със скорост, която компанията посочва като много по-висока от досегашните й продукти.",
+        "keywords": [
+          "OpenAI",
+          "Skydive",
+          "ChatGPT",
+          "гласово управление",
+          "управление на компютъра",
+          "AI сигурност"
+        ],
+        "body": [
+          "OpenAI представи Skydive в понеделник — функция, вградена в настолното приложение на ChatGPT, която позволява на потребителите да управляват компютъра си чрез гласови команди, вместо да пишат или кликат. Компанията твърди, че инструментът работи около 17 пъти по-бързо от съществуващия й продукт Voice, а в най-бързия си режим може да изпълнява около 300 клика в минута — около 26 пъти по-бързо от модела Terra на OpenAI в ChatGPT.",
+          "Трима инженери на OpenAI демонстрираха Skydive на живо в понеделник, като даваха гласови инструкции на модела, докато той играеше игра с числа, съставяше имейл и скицираше визуална диаграма, обясняваща работата на продукта. Райън Хилман от екипа по продукти и инженерство на OpenAI каза, че постижението се дължи на съгласуваната производителност по цялата верига: „Моделът, мрежата и клиентското устройство трябва да работят с невероятна скорост.“ По негови думи, ако дори един елемент изостане, цялата система се забавя.",
+          "OpenAI вече предлагаше поотделно продукти за управление на компютъра и за глас; новото при Skydive, според компанията, е съчетаването на двете с ниско закъснение, при това със система за сигурност, достатъчно бърза, за да ги следва. За целта бил нужен много способен базов модел, който OpenAI нарича Astra, както и съществена допълнителна инвестиция в инфраструктура.",
+          "Управлението в реално време чрез глас направи неприложим предишния подход на OpenAI за проверка на всяка отделна команда, затова компанията изгради нов двустепенен стек за сигурност специално за Skydive. Сонда изследва вътрешните активации на модела, за да улови възможно неправомерно поведение, а втора система за разсъждане преглежда отбелязаните случаи. Инженер по сигурност на OpenAI, посочен само с името Томер, каза, че екипът направил сондата по-голяма от обичайното и я поддържа да работи непрекъснато, като същовременно ускорил максимално етапа на преглед — защото, например, потребител, изпращащ плащане, не бива да чака дълго.",
+          "Skydive се въвежда първо за абонатите на плана Pro на ChatGPT, като компанията предупреждава, че функцията изисква значителен изчислителен ресурс. Ари Уайнстийн, ръководител на екипа на OpenAI за фронтирни интерфейси, я нарече „донякъде изчислително натоварена за работа“. Според OpenAI абонаментът за 100 долара на месец включва пет часа използване на Skydive седмично, а планът за 500 долара — 25 часа; компанията очаква повечетото използване да бъде на кратки сесии, а не на продължителна работа.",
+          "OpenAI представи пускането отчасти през призмата на достъпността. Хилман, който страда от състояние, причиняващо силна болка в ръцете, каза, че проектът го насочил към изграждането на по-достъпни начини за работа с компютър. OpenAI сподели и видео с актьорите и сценаристи Дани Куртцман и Стив Уей — известни с филма от 2024 година „Good Bad Things“, вдъхновен от техния опит с мускулна дистрофия — които използват Skydive, за да монтират видео с глас. Куртцман определи тази възможност като „подарък“.",
+          "Хилман обобщи посланието на OpenAI за Skydive така: „Мисля, че навлизаме в напълно нова ера, в която вече сме по-бързи от клавиатурата и мишката.“ Компанията засега не уточнява как функцията ще се разшири отвъд абонатите на Pro, нито как се сравнява с конкурентни инструменти за гласово управление на компютъра."
+        ]
+      }
+    },
+    {
+      "slug": "openai-preserving-human-understanding-superintelligence",
+      "source": "openai.com",
+      "sourceUrl": "https://openai.com/index/preserving-human-understanding/",
+      "published": "2026-12-14",
+      "added": "2026-12-16",
+      "image": "images/openai-preserving-human-understanding-superintelligence.svg",
+      "en": {
+        "title": "Preserving human understanding in the age of superintelligence",
+        "lead": "OpenAI published an essay arguing that as AI grows more capable, preserving humanity's own understanding and agency must become an explicit goal — one the company says it would accept slower progress to protect.",
+        "keywords": [
+          "OpenAI",
+          "superintelligence",
+          "AI alignment",
+          "human oversight",
+          "recursive self-improvement",
+          "AI safety"
+        ],
+        "body": [
+          "OpenAI's head of alignment, Kai Chen, published an essay on December 14 arguing that AI's benefits go beyond scientific discovery and material prosperity. As AI models become more capable, the essay warns, people and institutions that hand them consequential decisions gain an advantage — and that convenience can slide into a dependence that erodes independent human judgment. The feared endpoint: a humanity that is comfortable and entertained, but no longer shaping where civilization goes.",
+          "The essay sets this apart from more familiar AI risks such as misuse, economic disruption, or misaligned model behavior, which it calls urgent but separate priorities. Its focus instead is on what it calls a more fundamental challenge: keeping humans able to understand, and therefore meaningfully oversee, systems that may soon exceed human intelligence. OpenAI says it is willing to accept slower progress and less efficient systems to preserve that capacity.",
+          "The piece argues understanding does not always have to come before progress — clinical trials can show a treatment works without a known mechanism, for instance, and engineers improved steam engines before thermodynamics existed as a field. But OpenAI says it wants to keep investing in understanding regardless, and states plainly: “We should work to expand human comprehension and limit AI capabilities relative to it.” It raises three open questions it has not resolved: whose understanding counts when no one person can grasp everything; how expertise is sustained once research itself is automated; and whether comprehension alone translates into genuine agency over decisions that affect people's lives.",
+          "OpenAI lists three commitments. First, research aimed at keeping AI's work legible to humans — including training models under weaker supervision, improving how models explain themselves (the essay admits OpenAI is “already struggling” with verbose, low-quality internal writeups), and building interpretability tools to catch failures that outputs alone would not reveal.",
+          "Second, the company says it will hold people accountable for signing off on AI-run work through documented “safety cases,” attested by named owners who must explain why their evidence supports the decision and what would change their minds. Third, OpenAI commits to keeping recursive self-improvement — a closed loop in which AI designs and trains its successors without human assessment — under human direction. “We are not pursuing full recursive self-improvement,” the essay states, adding that any method must clear human review before large-scale training, and that OpenAI is renaming an internal team previously called “RSI” to “Research Intelligence” to avoid suggesting otherwise.",
+          "The essay closes by calling for industry-wide coordination, urging other frontier labs to adopt similar pacing standards, and repeating a line from an earlier OpenAI post: the company says it “would rather never build superintelligence than build it in a way that surrenders humanity's control over its own future.” OpenAI frames the essay as a starting point for public discussion rather than a finished policy, acknowledging that reliable measures of human understanding — and clear thresholds for when development should slow — remain unresolved."
+        ]
+      },
+      "bg": {
+        "title": "„Запазване на човешкото разбиране в епохата на свръхинтелигентността“",
+        "lead": "OpenAI публикува есе, в което твърди, че с нарастването на възможностите на AI запазването на самото човешко разбиране и на способността на хората да влияе върху събитията трябва да стане изрична цел — цел, заради която компанията казва, че би приела по-бавен напредък.",
+        "keywords": [
+          "OpenAI",
+          "свръхинтелигентност",
+          "привеждане в съответствие на AI",
+          "човешки надзор",
+          "рекурсивно самоусъвършенстване",
+          "AI сигурност"
+        ],
+        "body": [
+          "Ръководителят на направлението за привеждане в съответствие в OpenAI Кай Чън публикува на 14 декември есе, в което твърди, че ползите от AI надхвърлят научните открития и материалното благополучие. С нарастването на способностите на AI моделите, предупреждава есето, хората и институциите, които им поверяват решения със сериозни последици, печелят предимство — но това удобство може да прерасне в зависимост, която разяжда самостоятелната човешка преценка. Опасеният краен резултат: човечество, което живее удобно и забавлявано, но вече не определя посоката на цивилизацията.",
+          "Есето отделя тази опасност от по-познатите рискове от AI — злоупотреба, икономически сътресения или несъответствено поведение на моделите — които определя като спешни, но отделни приоритети. Вместо това фокусът е върху нещо, наречено по-фундаментално предизвикателство: да се запази способността на хората да разбира, и следователно смислено да надзирава, системи, които скоро могат да надминат човешкия интелект. OpenAI казва, че е готова да приеме по-бавен напредък и по-малко ефективни системи, за да запази тази способност.",
+          "Текстът твърди, че разбирането невинаги трябва да предхожда напредъка — клиничните изпитвания могат да покажат, че дадено лечение работи, без да е известен механизъмът му, а инженерите са подобрявали парните машини, преди термодинамиката да съществува като наука. Въпреки това OpenAI казва, че иска да продължи да инвестира в разбирането, и заявява директно: „Трябва да работим за разширяване на човешкото разбиране и да ограничаваме възможностите на AI спрямо него.“ Есето поставя три отворени въпроса: чие разбиране се брои, когато никой отделен човек не може да обхване всичко; как се поддържа експертизата, след като самото изследване бъде автоматизирано; и дали разбирането само по себе си се превръща в реално влияние върху решения, засягащи живота на хората.",
+          "OpenAI изброява три ангажимента. Първият е изследователска работа, насочена към запазване на разбираемостта на работата на AI за хората — включително обучение на модели при по-слаб надзор, подобряване на начина, по който моделите обясняват себе си (есето признава, че OpenAI вече „се затруднява“ с многословни и некачествени вътрешни текстове), и изграждане на инструменти за интерпретируемост, които улавят пропуски, невидими само в крайния резултат.",
+          "Вторият ангажимент е компанията да държи хората отговорни чрез документирани „досиета за сигурност“, заверени от посочени поименно отговорници, които трябва да обяснят, защо доказателствата им подкрепя решението и какво би ги накарало да го преразгледат. Третият ангажимент е OpenAI да запази рекурсивното самоусъвършенстване — затворен цикъл, в който AI проектира и обучава своите наследници без човешка преценка — под човешко ръководство. „Не преследваме пълно рекурсивно самоусъвършенстване“, заявява есето, като добавя, че всеки метод трябва да мине през човешки преглед, преди да бъде приложен в мащабно обучение, и че OpenAI преименува вътрешен екип, досега наричан „RSI“, на „Research Intelligence“, за да не внушава обратното.",
+          "Есето завършва с призив за координация в цялата индустрия, като подканва другите водещи лаборатории да приемат подобни стандарти за темпото на развитие, и повтаря изречение от по-ранна публикация на OpenAI: компанията казва, че „по-скоро никога не би изградила свръхинтелигентност, отколкото да я изгради по начин, който отнема контрола на човечеството върху собственото му бъдеще“. OpenAI представя есето като отправна точка за обществен дебат, а не като завършена политика, и признава, че надеждни мерки за човешкото разбиране — и ясни прагове за това кога развитието трябва да се забави — остават неизяснени."
+        ]
+      }
+    },
+    {
+      "slug": "euronews-eu-strategy-industrial-ai-power",
+      "source": "euronews.com",
+      "sourceUrl": "https://www.euronews.com/2026/12/14/can-the-eus-new-strategy-upgrade-its-industrial-ai-power",
+      "published": "2026-12-14",
+      "added": "2026-12-16",
+      "image": "images/euronews-eu-strategy-industrial-ai-power.svg",
+      "en": {
+        "title": "Can the EU's new strategy upgrade its industrial AI power?",
+        "lead": "The European Union has a 12-to-18-month window to close its growing AI gap with the United States and China, according to a blueprint presented to the European Commission by special envoy Jim Hagemann Snabe.",
+        "keywords": [
+          "European Union",
+          "AI strategy",
+          "industrial AI",
+          "computing capacity",
+          "semiconductors",
+          "European Commission"
+        ],
+        "body": [
+          "Europe is lagging badly behind its rivals in the computing power that underpins AI. The EU controls less than 5% of global AI computing capacity, compared with roughly 75% for the United States and 15% for China, according to figures cited by Euronews. The bloc also accounts for only around 6% of global AI companies and 3% of AI patents.",
+          "That gap matters beyond the tech sector itself. Industries such as manufacturing, energy, logistics and infrastructure — all of which increasingly rely on AI tools to boost productivity and efficiency — depend heavily on foreign suppliers for computing power, AI models and semiconductors, leaving European firms exposed to decisions made elsewhere.",
+          "EU Special Envoy Jim Hagemann Snabe has warned the European Commission that the bloc has 12 to 18 months to catch up with the US and China, and has proposed a blueprint to accelerate AI deployment across key sectors, including healthcare, transport, manufacturing, agriculture and food, and robotics.",
+          "The plan also sets four technology-focused priorities — domain-specific AI models, computing capacity, semiconductor design, and open AI governance — alongside four “enablers” meant to support them: shared industrial data pools, cutting regulatory red tape without weakening safety rules, faster product certification, and more funding for high-risk projects.",
+          "Euronews did not report whether the European Commission has formally adopted Snabe's blueprint, nor did it cite reaction from industry groups or member states. The outlet has opened the question to its readers as part of its EU.XL series, asking whether targeting these sectors can meaningfully reverse the EU's industrial AI trends."
+        ]
+      },
+      "bg": {
+        "title": "Може ли новата стратегия на ЕС да повдигне индустриалната му AI мощ?",
+        "lead": "Европейският съюз разполага с прозорец от 12 до 18 месеца, за да намали нарастващото си изоставане в AI спрямо САЩ и Китай, според план, представен пред Европейската комисия от специалния пратеник Джим Хагеман Снабе.",
+        "keywords": [
+          "Европейски съюз",
+          "AI стратегия",
+          "индустриален AI",
+          "изчислителен капацитет",
+          "полупроводници",
+          "Европейска комисия"
+        ],
+        "body": [
+          "Европа изостава сериозно от съперниците си по изчислителна мощ, която стои в основата на AI. ЕС контролира по-малко от 5% от глобалния капацитет за AI изчисления, срещу около 75% за САЩ и 15% за Китай, според данни, цитирани от Euronews. Блокът има също и само около 6% от AI компаниите в света и 3% от патентите в областта.",
+          "Това изоставане има значение отвъд самия технологичен сектор. Индустрии като производството, енергетиката, логистиката и инфраструктурата — които все повече разчитат на AI инструменти за повишаване на производителността и ефективността — силно зависят от чуждестранни доставчици на изчислителна мощ, AI модели и полупроводници, което прави европейските компании уязвими на решения, вземани надругаде.",
+          "Специалният пратеник на ЕС Джим Хагеман Снабе предупреди Европейската комисия, че блокът разполага с 12 до 18 месеца, за да настигне САЩ и Китай, и предложи план за ускоряване на внедряването на AI в ключови сектори, сред които здравеопазване, транспорт, производство, селско стопанство и хранителна промишленост, както и роботика.",
+          "Планът поставя и четири технологични приоритета — специализирани AI модели, изчислителен капацитет, проектиране на полупроводници и отворено управление на AI — заедно с четири „фактора за подпомагане“, предназначени да ги подкрепят: споделени индустриални масиви от данни, намаляване на регулаторната тежест без отслабване на правилата за безопасност, по-бърза сертификация на продукти и повече финансиране за рискови проекти.",
+          "Euronews не съобщава дали Европейската комисия вече е приела официално плана на Снабе, нито цитира реакции от индустриални групи или държави членки. Изданието отваря въпроса към читателите си като част от поредицата си EU.XL, като пита дали насочването на усилията към тези сектори може реално да обърне индустриалните AI тенденции на ЕС."
+        ]
+      }
+    },
+    {
       "slug": "techcrunch-spacex-data-center-wall",
       "source": "techcrunch.com",
       "sourceUrl": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
