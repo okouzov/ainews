@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="A chip branching into decision paths, representing an open-weight decision model">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b1a10"/><stop offset="1" stop-color="#122a19"/>
+    </linearGradient>
+    <linearGradient id="chip" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9ce86a"/><stop offset="1" stop-color="#5fae3a"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <g stroke="#3d6b2e" stroke-width="1.5" opacity="0.6">
+    <line x1="60" y1="60" x2="60" y2="440"/><line x1="100" y1="40" x2="100" y2="460"/>
+    <line x1="740" y1="60" x2="740" y2="440"/><line x1="700" y1="40" x2="700" y2="460"/>
+  </g>
+  <rect x="330" y="150" width="140" height="140" rx="14" fill="url(#chip)"/>
+  <g stroke="#9ce86a" stroke-width="4">
+    <line x1="400" y1="150" x2="400" y2="120"/><line x1="400" y1="290" x2="400" y2="320"/>
+    <line x1="330" y1="220" x2="300" y2="220"/><line x1="470" y1="220" x2="500" y2="220"/>
+    <line x1="350" y1="150" x2="350" y2="120"/><line x1="450" y1="150" x2="450" y2="120"/>
+    <line x1="350" y1="290" x2="350" y2="320"/><line x1="450" y1="290" x2="450" y2="320"/>
+  </g>
+  <circle cx="400" cy="220" r="28" fill="#0b1a10"/>
+  <path d="M388 220 l9 9 l17 -20" fill="none" stroke="#9ce86a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g stroke="#6fbf4a" stroke-width="2" opacity="0.8" fill="none">
+    <path d="M400 320 L250 400"/><path d="M400 320 L550 400"/>
+    <path d="M400 320 L400 410"/>
+  </g>
+  <g fill="#9ce86a">
+    <circle cx="250" cy="400" r="9"/><circle cx="550" cy="400" r="9"/><circle cx="400" cy="410" r="9"/>
+  </g>
+  <text x="400" y="452" text-anchor="middle" font-family="Georgia, serif" font-size="23" letter-spacing="5" fill="#e4f5dc">NEMOTRON 3.5 DECISION</text>
+  <text x="400" y="478" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="4" fill="#a9d79a">NVIDIA'S OPEN-WEIGHT DECISION MODEL</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="A worm coiling around a code configuration file, representing a self-replicating virus">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1a0a0c"/><stop offset="1" stop-color="#2a1216"/>
+    </linearGradient>
+    <linearGradient id="worm" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff7a6b"/><stop offset="1" stop-color="#c23a33"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect x="300" y="110" width="200" height="260" rx="10" fill="#3a1a1d" stroke="#6b2b2b" stroke-width="2"/>
+  <g stroke="#9a5555" stroke-width="6" stroke-linecap="round" opacity="0.8">
+    <line x1="325" y1="150" x2="440" y2="150"/>
+    <line x1="325" y1="180" x2="475" y2="180"/>
+    <line x1="325" y1="210" x2="400" y2="210"/>
+    <line x1="325" y1="300" x2="460" y2="300"/>
+    <line x1="325" y1="330" x2="420" y2="330"/>
+  </g>
+  <path d="M260 120 C 320 150, 240 200, 320 240 C 400 280, 300 320, 380 360 C 430 385, 470 360, 500 340"
+        fill="none" stroke="url(#worm)" stroke-width="22" stroke-linecap="round"/>
+  <circle cx="500" cy="340" r="16" fill="#ff7a6b"/>
+  <circle cx="494" cy="336" r="3" fill="#2a1216"/>
+  <circle cx="506" cy="336" r="3" fill="#2a1216"/>
+  <text x="400" y="452" text-anchor="middle" font-family="Georgia, serif" font-size="23" letter-spacing="5" fill="#f6dcd8">AI-HULUD</text>
+  <text x="400" y="478" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="4" fill="#d79a92">A WORM IN THE AGENT'S CONFIG FILE</text>
+</svg>

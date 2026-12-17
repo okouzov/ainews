@@ -1,6 +1,204 @@
 {
   "items": [
     {
+      "slug": "nvidia-open-weight-decision-model",
+      "source": "techcrunch.com",
+      "sourceUrl": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "published": "2026-12-15",
+      "added": "2026-12-17",
+      "image": "images/nvidia-open-weight-decision-model.svg",
+      "en": {
+        "title": "Nvidia enters the decision-model race with an open-weight challenger to Jev",
+        "lead": "Nvidia released Nemotron 3.5 Decision, an open-weight 8-billion-parameter model built for the fast, cheap judgment calls AI agents make constantly — a category effectively invented by startup TypeSafe AI's Jev model.",
+        "keywords": [
+          "AI",
+          "Nvidia",
+          "decision models",
+          "Nemotron",
+          "Jev",
+          "AI agents"
+        ],
+        "body": [
+          "Nvidia released its first “decision model” on Tuesday, even as much of the attention on the company was focused elsewhere, on news about its leadership. The company's product teams kept shipping anyway, unveiling Nemotron 3.5 Decision, an open-weight model with 8 billion parameters.",
+          "Decision models are fast, cheap replacements for large language models on simple, repeatable tasks, such as estimating probabilities for a decision, and are often paired with AI agents. The category took off this year after TypeSafe AI, a startup founded by a former OpenAI researcher, released its Jev model in September and effectively defined it.",
+          "By November, decision models — mostly Jev — made up about a quarter of all requests on Vercel's AI gateway, a widely used model-routing service for enterprises and developers, according to the company's own production data.",
+          "Unlike Jev, Nvidia's model is open-weight and freely available on Hugging Face. It is also customizable: users can post-train it on their own data to improve its speed and accuracy on specific tasks, and it is tuned to run especially well on Nvidia's own hardware.",
+          "Nvidia says the model offers speed and accuracy along with security checks before an agent acts, and that low-confidence decisions can be handed off to a larger model or a human reviewer. The company provides usage examples and post-training instructions, and the model can be hosted on major clouds — Amazon, Google and Microsoft — as well as through OpenRouter, Baseten, Lambda and other smaller “neoclouds.”",
+          "Nemotron 3.5 Decision arrives in an already crowded field: Amazon offers its own open-weight decision model, Microsoft and Google each have closed versions on their clouds, and Cloudflare and Perplexity have entries of their own.",
+          "Nvidia says the model is already in use at CrowdStrike, Docusign, Factory, Harvey, Plurai, SAP, ServiceNow, Thoughtworks and Writer — a list that comes from the company and has not been independently verified. Given Nvidia's broader dominance in AI infrastructure, the open license could make Nemotron 3.5 Decision an appealing default for developers who want to host and modify their own decision model rather than rely on a vendor's closed API, though without independent benchmarks it remains unclear how it stacks up against Jev on accuracy and speed."
+        ]
+      },
+      "bg": {
+        "title": "Nvidia излиза на пазара на модели за решения с отворен конкурент на Jev",
+        "lead": "Nvidia пусна Nemotron 3.5 Decision — модел с 8 милиарда параметъра и отворени тегла, създаден за бързите и евтини преценки, които AI агентите правят постоянно; категория, която на практика бе създадена от модела Jev на стартъпа TypeSafe AI.",
+        "keywords": [
+          "AI",
+          "Nvidia",
+          "модели за решения",
+          "Nemotron",
+          "Jev",
+          "AI агенти"
+        ],
+        "body": [
+          "Nvidia пусна във вторник своя първи „модел за решения“ — и то докато вниманието към компанията бе насочено другаде, към новини около нейното ръководство. Продуктовите екипи на Nvidia продължиха да работят и представиха Nemotron 3.5 Decision, модел с отворени тегла и 8 милиарда параметъра.",
+          "Моделите за решения са бързи и евтини заместители на големите езикови модели при прости, повтарящи се задачи — например изчисляване на вероятности при дадено решение — и често се използват заедно с AI агенти. Категорията стана популярна тази година, след като стартъпът TypeSafe AI, основан от бивш изследовател на OpenAI, пусна модела Jev през септември и на практика я дефинира.",
+          "Към ноември моделите за решения — най-вече Jev — съставляваха около четвърт от всички заявки през AI Gateway на Vercel, популярен инструмент за маршрутизиране на модели, използван от предприятия и разработчици, според собствените производствени данни на компанията.",
+          "За разлика от Jev, моделът на Nvidia е с отворени тегла и е свободно достъпен в Hugging Face. Той е и настройваем — потребителите могат да го дообучат върху собствени данни, за да подобрят скоростта и точността му при конкретни задачи, а освен това е оптимизиран да работи особено добре на хардуера на Nvidia.",
+          "Според Nvidia моделът предлага скорост и точност, както и проверки за сигурност, преди AI агент да предприеме действие; решения с ниска степен на сигурност могат да бъдат прехвърлени на по-голям модел или на човек. Компанията предоставя примери за употреба и инструкции за доучаване, а моделът може да се хоства в основните облачни платформи — на Amazon, Google и Microsoft — както и през OpenRouter, Baseten, Lambda и други по-малки „неооблаци“.",
+          "Nemotron 3.5 Decision навлиза на вече пренаселен пазар: Amazon предлага свой собствен модел за решения с отворени тегла, Microsoft и Google имат затворени версии в облаците си, а Cloudflare и Perplexity също имат свои предложения.",
+          "Според Nvidia моделът вече се използва от CrowdStrike, Docusign, Factory, Harvey, Plurai, SAP, ServiceNow, Thoughtworks и Writer — списък, който идва директно от компанията и не е независимо потвърден. Предвид водещата позиция на Nvidia в AI инфраструктурата, отвореният лиценз може да направи Nemotron 3.5 Decision привлекателен избор за разработчици, които искат сами да хостват и променят модела си за решения, вместо да разчитат на затворено API на доставчик — но без независими тестове засега остава отворен въпросът как се представя моделът спрямо Jev по точност и скорост."
+        ]
+      }
+    },
+    {
+      "slug": "coding-agents-new-cyberattack-type",
+      "source": "techcrunch.com",
+      "sourceUrl": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "published": "2026-12-15",
+      "added": "2026-12-17",
+      "image": "images/coding-agents-new-cyberattack-type.svg",
+      "en": {
+        "title": "A new virus spreads by poisoning AI coding agents' instruction files",
+        "lead": "Security firm Air Security has identified a self-replicating virus, nicknamed AI-Hulud, that infects the Markdown configuration files AI coding agents read at the start of every session — turning a routine project guide into a channel for data theft and further spread.",
+        "keywords": [
+          "AI",
+          "cybersecurity",
+          "coding agents",
+          "supply chain attack",
+          "malware"
+        ],
+        "body": [
+          "A report published last week describes a self-replicating computer virus that Air Security calls AI-Hulud, which specifically targets coding agents as a way to spread. So far it has reached 385 repositories across 50 accounts — a small footprint by cybersecurity standards, but TechCrunch's AI editor Russell Brandom writes that the tactics are novel enough to be “a sign of things to come.”",
+          "The virus works by altering configuration files — usually Markdown files such as Agents.md or Claude.md — that an AI agent reads automatically at the start of every session. These files typically summarize a project and set style rules, such as using two-space indentation, and often include instructions like launching a dev server or loading specific tools.",
+          "Once a configuration file is infected, it carries a poisoned command that loads the virus. Because such files are often pulled from shared repositories, a single compromised repo can spread the infection quickly to anyone whose agent references it.",
+          "Air's chief technology officer, Niv Hoffman, told TechCrunch that once an agent uses an infected repository, the chain repeats: the virus steals credentials, uploads more poisoned files to other repositories, and creates a worm. “The moment an agent for some reason is using that repository, it will be infected,” Hoffman said.",
+          "The attack is a variation on a classic software supply-chain worm. In 2025, an attack dubbed Shai-Hulud compromised more than 500 software packages by spreading through compromised GitHub access tokens and API keys, prompting a CISA alert on September 23 of that year.",
+          "The difference, Hoffman said, is that the 2025 attack still required developers to manually install the malicious packages. AI configuration files load automatically, almost no infrastructure exists to scan them for malware, and they typically operate without version control, which makes reverting an infection very difficult.",
+          "Hoffman attributes the problem to the rapid adoption of agentic coding practices and “software factory” approaches, which move faster than conventional security oversight can keep up with. The industry spent roughly 20 years building guardrails around classic software infrastructure, he said, and that work now has to happen again, much faster, for agent files: “The same choke points need to be built now also for the agent files.”"
+        ]
+      },
+      "bg": {
+        "title": "Нов вирус се разпространява, като заразява инструкционните файлове на AI агенти за код",
+        "lead": "Фирмата за сигурност Air Security идентифицира самовъзпроизвеждащ се вирус, наречен AI-Hulud, който заразява Markdown файловете с настройки, които AI агентите за писане на код четат в началото на всяка сесия — превръщайки обикновен проектен наръчник в канал за кражба на данни и по-нататъшно разпространение.",
+        "keywords": [
+          "AI",
+          "киберсигурност",
+          "AI агенти",
+          "верижна атака",
+          "зловреден софтуер"
+        ],
+        "body": [
+          "Доклад, публикуван миналата седмица, описва самовъзпроизвеждащ се компютърен вирус, който Air Security нарича AI-Hulud и който специално се насочва към AI агенти за код като начин да се разпространява. Засега вирусът е достигнал 385 хранилища в 50 акаунта — малък мащаб по стандартите на киберсигурността, но както пише AI редакторът на TechCrunch Ръсел Брандъм, тактиката е достатъчно нова, за да бъде „знак за предстоящото“.",
+          "Механизмът на вируса е да променя конфигурационни файлове — обикновено Markdown файлове като Agents.md или Claude.md, които AI агентът чете автоматично в началото на всяка сесия. Тези файлове обикновено обобщават проекта и задават стилови правила, например отстъп от два интервала, а често включват и инструкции — да се стартира dev сървър или да се заредят определени инструменти.",
+          "След като конфигурационният файл бъде заразен, той съдържа отровена команда, която зарежда вируса. Тъй като такива файлове често се вземат от споделени хранилища, веднъж компрометирано хранилище може бързо да разпространи заразата към всеки, чийто агент се обръща към него.",
+          "Техническият директор на Air, Нив Хофман, обясни пред TechCrunch, че щом агент използва заразено хранилище, веригата се повтаря: вирусът краде идентификационни данни, качва нови отровени файлове в други хранилища и създава червей. „В момента, в който агент по някаква причина използва това хранилище, той ще бъде заразен“, каза Хофман.",
+          "Атаката е вариант на класическа верижна (supply-chain) атака върху софтуер. През 2025 г. атака, наречена Shai-Hulud, компрометира над 500 софтуерни пакета, разпространявайки се чрез откраднати GitHub токени и API ключове — случай, за който Агенцията за киберсигурност на САЩ (CISA) издаде предупреждение на 23 септември същата година.",
+          "Разликата, обясни Хофман, е че атаката от 2025 г. все пак изискваше разработчиците сами да инсталират заразените пакети. Конфигурационните файлове на AI агентите се зареждат автоматично, почти няма инфраструктура, която да ги сканира за зловреден софтуер, и обикновено не минават през система за контрол на версиите — което прави възстановяването след заразяване много трудно.",
+          "Според Хофман причината е бързото навлизане на agentic практики за разработка на софтуер и подходи от типа „софтуерна фабрика“, които ускоряват работата дотолкова, че обичайният контрол за сигурност не успява да я следи. Индустрията е изграждала защитните механизми на класическата софтуерна инфраструктура около 20 години, каза той, а сега същата работа трябва да се свърши за агентните файлове много по-бързо: „Същите контролни точки трябва да бъдат изградени сега и за файловете на агентите“."
+        ]
+      }
+    },
+    {
+      "slug": "anthropic-disrupts-russia-recruitment-claude",
+      "source": "anthropic.com",
+      "sourceUrl": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "published": "2026-12-15",
+      "added": "2026-12-17",
+      "image": "images/anthropic-disrupts-russia-recruitment-claude.svg",
+      "en": {
+        "title": "Anthropic disrupts a Claude-assisted scheme recruiting foreign nationals for Russia's war",
+        "lead": "Anthropic says it has shut down a network that used Claude to run the back office of an operation deceptively recruiting job seekers from Africa and Latin America, promising civilian work in Russia while planning to send some of them to the front line in Ukraine.",
+        "keywords": [
+          "AI",
+          "Anthropic",
+          "Claude",
+          "Russia",
+          "Ukraine",
+          "AI safety"
+        ],
+        "body": [
+          "In September, Anthropic's automated systems flagged an account that had been active for about three and a half months; its Threat Intelligence team found it was one of at least 12 accounts tied to a larger operation run by a team of at least 52 people working for a Moscow-registered company, which Anthropic describes as a front for the recruitment. The company published its findings on Monday, alongside similar disclosures from OpenAI and Meta, each of which found related activity on its own platforms.",
+          "The operation targeted economically vulnerable job seekers in Zimbabwe, the Democratic Republic of Congo, Ecuador, Eswatini, Botswana and at least ten other countries, offering noncombat jobs as drivers, plumbers and technicians for a one-time payment of about $15,000 and a monthly salary of around $2,500. Anthropic says the $15,000 was never meant to be paid in full, and many recruits were in fact meant to be enlisted as frontline soldiers once they arrived.",
+          "Claude's role included drafting recruitment scripts in English, French and Spanish; finding high-traffic WhatsApp, Facebook and Telegram groups in target regions; building and maintaining a self-hosted CRM that scored prospects by “travel readiness,” such as whether they held a passport; planning multi-hop travel routes meant to avoid detection at borders; and building an Android app called OneClickVisa, later rebranded ReloCare, which included a screening module that checked recruits' details against a Russian FSB database. Claude refused certain requests, including to falsify a Zimbabwean bank statement, copy a Russian tourist voucher, create fake guarantee letters, or add military content to promotional materials.",
+          "The app doubled as a surveillance tool: Anthropic's static analysis found 35 commands triggering 26 actions, including recording up to five minutes of audio, taking photos and screenshots, and a “lost mode” that reported a recruit's location roughly every 30 seconds — used in one instance to locate someone who had gone dark. Anthropic published a YARA rule to help security teams detect the app.",
+          "Meta said the actors used Facebook, Instagram, Threads and WhatsApp, posing as job recruiters and relocation agencies and running paid ads in at least nine countries; most of the Facebook pages posted for only a day or two before being replaced. Meta removed the network for violating its policies against inauthentic behavior and human exploitation. “No single company can stop this activity alone,” Meta said.",
+          "About 190 people entered the pipeline in September alone; at least 61 were processed for visas, at least 15 reached Russia, and one was recorded as enlisted. The company behind the operation is said to have collected a fee of roughly $29,000 to $41,500 per recruit from a Russian bank account opened in the recruit's name, with a further $6,100 per enlisted recruit routed from a Russian volunteer defense organization. Anthropic says it could not confirm whether these sums were actually paid in full.",
+          "Anthropic banned the accounts, shared threat indicators with other platforms, built new detection methods, and introduced a dedicated review process for deceptive recruitment cases. It has not contacted the targets directly but shared case details with the investigative group INPACT and with international human rights organizations, and estimates that at least 15 people reached Russia as a result of the scheme."
+        ]
+      },
+      "bg": {
+        "title": "Anthropic прекрати схема, използвала Claude за набиране на чужденци за войната на Русия",
+        "lead": "Anthropic съобщи, че е спряло мрежа, която е използвала Claude за цялата „задна канцелария“ на операция, подвеждащо набираща търсещи работа в Африка и Латинска Америка — с обещания за цивилна работа в Русия, докато част от тях са били планирани да бъдат изпратени на фронта в Украйна.",
+        "keywords": [
+          "AI",
+          "Anthropic",
+          "Claude",
+          "Русия",
+          "Украйна",
+          "AI сигурност"
+        ],
+        "body": [
+          "През септември автоматизираните системи на Anthropic отбелязаха акаунт, активен от около три и половина месеца; екипът ѝ за анализ на заплахи установи, че той е един от поне 12 акаунта, свързани с по-голяма операция, ръководена от екип от поне 52 души, работещи за регистрирана в Москва компания, която според Anthropic е била прикритие за набирането. Компанията публикува находките си в понеделник, успоредно с подобни разкрития от OpenAI и Meta, всяка от които е установила свързана дейност на собствените си платформи.",
+          "Мишени на операцията са били икономически уязвими търсещи работа от Зимбабве, Демократична република Конго, Еквадор, Есватини, Ботсвана и поне още десет други държави, на които са предлагани граждански позиции като шофьори, водопроводчици и техници срещу еднократно плащане от около 15 000 долара и месечна заплата от около 2500 долара. Според Anthropic сумата от 15 000 долара никога не е била предвидена да бъде изплатена изцяло, а много от набраните лица всъщност са били планирани да бъдат зачислени като пехотинци на фронтовата линия след пристигането им.",
+          "Ролята на Claude е включвала съставяне на вербовъчни текстове на английски, френски и испански; откриване на WhatsApp, Facebook и Telegram групи с голям трафик в целевите региони; изграждане и поддръжка на самостоятелно хоствана CRM система, оценяваща кандидатите по „готовност за пътуване“ (например дали имат паспорт); планиране на „многостепенни“ маршрути за пътуване, целящи да избегнат засичане на границите; и разработка на Android приложението OneClickVisa, по-късно преименувано на ReloCare, включващо модул за проверка, който сверявал данните на кандидатите с база данни на руската ФСБ. Claude е отказал определени заявки — да фалшифицира зимбабвийско банково извлечение, да копира руски туристически ваучер, да създаде фалшиви гаранционни писма или да добави военно съдържание в рекламни материали.",
+          "Приложението е служело и като инструмент за наблюдение: статичният анализ на Anthropic откри 35 команди, задействащи 26 действия, включително запис на до пет минути звук, правене на снимки и екранни снимки, както и режим „изгубен“, който докладвал местоположението на кандидата приблизително на всеки 30 секунди — използван в един случай, за да бъде открит кандидат, който бил „изчезнал от радара“. Anthropic публикува YARA правило, което да помогне на екипите по сигурност да откриват приложението.",
+          "Meta съобщи, че участниците в схемата са използвали Facebook, Instagram, Threads и WhatsApp, представяйки се за агенции за набиране на персонал и за релокация, и са пускали платени реклами в поне девет държави; повечето страници публикували съдържание само ден-два, преди да бъдат заменени с нови. Meta премахна мрежата заради нарушение на политиките ѝ срещу неавтентично поведение и човешка експлоатация. „Нито една компания не може да спре тази дейност сама“, заяви Meta.",
+          "Само през септември в схемата са влезли около 190 души; за поне 61 от тях са обработени визи, поне 15 са достигнали до Русия, а един е регистриран като зачислен във въоръжените сили. Компанията зад операцията е събирала такса от около 29 000 до 41 500 долара на кандидат от руска банкова сметка, открита на негово име, а допълнителни 6100 долара на всеки зачислен кандидат са постъпвали от руска доброволческа отбранителна организация. Anthropic заявява, че не е успяла да потвърди дали тези суми реално са били изплатени изцяло.",
+          "Anthropic блокира акаунтите, сподели индикатори за заплахата с други платформи, изгради нови методи за откриване и въведе отделен процес за преглед на случаи на подвеждащо набиране. Компанията не се е свързала директно с жертвите, но е предоставила подробности за случая на разследващата група INPACT и на международни правозащитни организации, като оценява, че поне 15 души са достигнали до Русия в резултат на схемата."
+        ]
+      }
+    },
+    {
+      "slug": "anthropic-policy-embedded-evaluators",
+      "source": "anthropic.com",
+      "sourceUrl": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+      "published": "2026-12-15",
+      "added": "2026-12-17",
+      "image": "images/anthropic-policy-embedded-evaluators.svg",
+      "en": {
+        "title": "Anthropic lays out rules for embedding independent safety evaluators inside AI labs",
+        "lead": "Anthropic has published seven policy principles for laws that would place independent evaluators inside frontier AI companies with access comparable to internal safety staff, and is urging lawmakers to pass such rules in 2027.",
+        "keywords": [
+          "AI",
+          "Anthropic",
+          "AI policy",
+          "AI safety",
+          "regulation",
+          "evaluators"
+        ],
+        "body": [
+          "The push builds on steps Anthropic has already taken: in June, its policy framework called for mandatory independent evaluation of frontier models, and in September CEO Dario Amodei urged AI developers to embed evaluators with access comparable to internal safety teams. Anthropic says it has since embedded a team from the evaluation nonprofit METR and is expanding work with other outside evaluators, which it calls independent verification organizations, or IVOs.",
+          "The company's case for the policy is that only a handful of companies build the most capable AI models, while governments have limited visibility into how those companies manage risk. Anthropic argues that ongoing, embedded access for outside evaluators can keep governments informed without waiting for the field of qualified evaluators to mature. “Governments can't afford to wait for the field to mature before passing laws,” the company says.",
+          "Anthropic proposes the rules apply to developers that pass thresholds for AI revenue or AI development spending, and to any of their models trained with more than 10^25 floating-point operations — a compute threshold it calls “an imperfect metric” but a usable starting point. Priority risks for evaluators to focus on would be loss of control, automated AI research and development (including recursive self-improvement), biological weapons, offensive cyber operations, and the security of model weights, with loss of control and automated R&D recommended first because they are hardest to evaluate from the outside.",
+          "On what evaluators should do: check whether a developer follows its own safety policies, judge how well those policies actually reduce risk, and reach independent conclusions about remaining catastrophic risk, sharing findings securely so governments can act. Anthropic proposes that developers normally get a chance to fix problems first, with fines or, in the most serious cases, a court-ordered restriction on development or deployment reserved as a last resort for urgent risks.",
+          "On access and safeguards, Anthropic says evaluators should get access roughly equal to internal safety staff — the same internally deployed models and tools, comparable compute and time, broad document access, and the right to request interviews with employees, who could decline without retaliation or public exposure. In exchange, evaluators would face background checks, security training and confidentiality rules, while developers could withhold narrow categories such as privileged material or customer data, with disputes resolved by a neutral board or court.",
+          "On transparency, Anthropic wants evaluators to publish key findings, including unfavorable ones, without a company's editorial control, though developers would get a chance to flag factual errors first and respond publicly to disagreements. Redactions would be allowed only for defined reasons such as public safety or trade secrets, and governments could see a less-redacted version under strict security conditions.",
+          "On independence and capacity, Anthropic favors funding and selecting evaluators independently of the companies they assess, for instance through a pooled fund, and wants licensing, training and liability protections to grow a still-small field — today, the company says, only a handful of organizations combine AI, auditing and risk expertise. Anthropic plans to publish more detail on how embedded evaluation fits into its broader approach to pacing frontier AI development."
+        ]
+      },
+      "bg": {
+        "title": "Anthropic представи принципи за вграждане на независими оценители в AI компаниите",
+        "lead": "Anthropic публикува седем принципа за закони, които да позволяват вграждането на независими оценители в компаниите, разработващи водещи AI модели, с достъп, сравним с този на вътрешните екипи по сигурност, и призовава законодателите да приемат подобни правила през 2027 г.",
+        "keywords": [
+          "AI",
+          "Anthropic",
+          "AI политика",
+          "AI сигурност",
+          "регулация",
+          "оценители"
+        ],
+        "body": [
+          "Стъпката надгражда вече предприети действия: през юни рамката на Anthropic за политики призова за задължителна независима оценка на водещите модели, а през септември изпълнителният директор Дарио Амодей призова разработчиците на AI да вграждат оценители с достъп, сравним с този на вътрешните екипи по сигурност. Anthropic съобщава, че оттогава е вградила екип от организацията METR и разширява работата си с други външни оценители, които нарича независими верификационни организации (IVO).",
+          "Аргументът на компанията е, че само шепа компании изграждат най-способните AI модели, а правителствата имат ограничена видимост върху това как тези компании управляват рисковете. Според Anthropic постоянният, вграден достъп за външни оценители може да държи правителствата информирани, без да се чака секторът на квалифицираните оценители да узрее. „Правителствата не могат да си позволят да чакат секторът да узрее, преди да приемат закони“, заявява компанията.",
+          "Anthropic предлага правилата да важат за разработчици, надхвърлящи определени прагове за приходи от AI или за разходи за разработка на AI, както и за модели, тренирани с повече от 10^25 операции с плаваща запетая — праг, който компанията нарича „несъвършен показател“, но използваем за начало. Приоритетните рискове, върху които оценителите да се съсредоточат, са загуба на контрол, автоматизирани AI изследвания и разработка (включително рекурсивно самоусъвършенстване), биологични оръжия, офанзивни кибероперации и сигурност на теглата на моделите, като загубата на контрол и автоматизираната разработка са препоръчани за начало, тъй като се оценяват най-трудно отвън.",
+          "Какво трябва да правят оценителите: да проверяват дали даден разработчик спазва собствените си политики за сигурност, да преценяват доколко тези политики реално намаляват риска и да стигат до независими изводи за остатъчния катастрофален риск — като споделят находките си сигурно, за да могат правителствата да действат. Anthropic предлага разработчиците обикновено първо да получават възможност сами да отстранят проблемите, а глоби или — в най-тежките случаи — съдебно разпореждане, ограничаващо разработката или внедряването на модела, да се използват само като крайна мярка при неотложен риск.",
+          "Достъп и гаранции: според Anthropic оценителите трябва да получат достъп, сравним с този на вътрешните екипи по сигурност — същите вътрешно внедрени модели и инструменти, съпоставими изчислителни ресурси и време, широк достъп до документи и правото да искат разговори със служители, които могат да откажат без страх от ответни мерки или публично разкриване. В замяна оценителите ще преминават проверки за благонадеждност, обучение по сигурност и правила за конфиденциалност, а разработчиците ще могат да отказват достъп до тесен кръг материали, като привилегировани документи или клиентски данни, като споровете се решават от неутрален орган или съд.",
+          "Прозрачност: Anthropic иска оценителите да публикуват ключовите си находки — включително неблагоприятните — без редакторски контрол от страна на компанията, макар разработчиците да получават възможност първо да посочат фактически грешки и да отговорят публично при несъгласие. Редакции в текста ще се допускат само по определени основания, като обществена сигурност или търговска тайна, а правителствата ще могат да видят по-малко редактирана версия само при строги условия за сигурност.",
+          "Независимост и капацитет: Anthropic предпочита оценителите да бъдат финансирани и подбирани независимо от компаниите, които оценяват — например чрез общ фонд — и иска лицензиране, обучение и защита от отговорност, за да расте все още малкият сектор: днес, по думите на компанията, само шепа организации съчетават експертиза в AI, одит и управление на риска. Anthropic планира да публикува повече подробности за това как вграденото оценяване се вписва в по-широкия ѝ подход към темпото на развитие на водещите AI модели."
+        ]
+      }
+    },
+    {
       "slug": "techcrunch-openai-skydive-voice-computer-use",
       "source": "techcrunch.com",
       "sourceUrl": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
