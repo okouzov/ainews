@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="A glowing flask connected to data nodes, symbolizing scientists using AI in research">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#071a1c"/><stop offset="1" stop-color="#0c2d30"/>
+    </linearGradient>
+    <linearGradient id="flask" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7cf0e0"/><stop offset="1" stop-color="#1fa89a"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <g stroke="#1f5a56" stroke-width="1.5" opacity="0.6">
+    <line x1="60" y1="60" x2="60" y2="440"/><line x1="100" y1="40" x2="100" y2="460"/>
+    <line x1="740" y1="60" x2="740" y2="440"/><line x1="700" y1="40" x2="700" y2="460"/>
+  </g>
+  <line x1="375" y1="120" x2="375" y2="220" stroke="#7cf0e0" stroke-width="6"/>
+  <line x1="425" y1="120" x2="425" y2="220" stroke="#7cf0e0" stroke-width="6"/>
+  <line x1="360" y1="120" x2="440" y2="120" stroke="#7cf0e0" stroke-width="6" stroke-linecap="round"/>
+  <path d="M375 220 L300 340 Q290 360 312 360 L488 360 Q510 360 500 340 L425 220 Z" fill="url(#flask)" opacity="0.9"/>
+  <path d="M340 300 L460 300 L488 345 L312 345 Z" fill="#0c2d30" opacity="0.55"/>
+  <g fill="#0c2d30">
+    <circle cx="370" cy="320" r="6"/><circle cx="400" cy="335" r="5"/><circle cx="430" cy="318" r="6"/>
+  </g>
+  <g stroke="#4fe0cc" stroke-width="2" opacity="0.8" fill="none">
+    <path d="M400 360 L260 420"/><path d="M400 360 L540 420"/><path d="M400 360 L400 430"/>
+  </g>
+  <g fill="#7cf0e0">
+    <circle cx="260" cy="420" r="8"/><circle cx="540" cy="420" r="8"/><circle cx="400" cy="430" r="8"/>
+  </g>
+  <text x="400" y="458" text-anchor="middle" font-family="Georgia, serif" font-size="23" letter-spacing="5" fill="#daffef">AI IN SCIENCE</text>
+  <text x="400" y="482" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="3" fill="#8fd4c8">HOW RESEARCHERS REALLY USE AI, NEW DATA SHOWS</text>
+</svg>

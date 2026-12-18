@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="A glowing circuit shield symbolizing Google's Titanium cybersecurity model">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#081420"/><stop offset="1" stop-color="#0d2535"/>
+    </linearGradient>
+    <linearGradient id="shield" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8fd8ff"/><stop offset="1" stop-color="#2f8fd1"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <g stroke="#1f4a63" stroke-width="1.5" opacity="0.6">
+    <line x1="60" y1="60" x2="60" y2="440"/><line x1="100" y1="40" x2="100" y2="460"/>
+    <line x1="740" y1="60" x2="740" y2="440"/><line x1="700" y1="40" x2="700" y2="460"/>
+  </g>
+  <path d="M400 110 L480 140 L480 240 Q480 320 400 360 Q320 320 320 240 L320 140 Z" fill="url(#shield)"/>
+  <g stroke="#0d2535" stroke-width="4" fill="none">
+    <path d="M400 150 L400 330"/>
+    <path d="M355 180 L445 180"/>
+    <path d="M345 230 L455 230"/>
+    <path d="M360 280 L440 280"/>
+  </g>
+  <circle cx="400" cy="230" r="26" fill="#0d2535"/>
+  <path d="M388 230 l9 9 l17 -20" fill="none" stroke="#8fd8ff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g stroke="#4fb3e8" stroke-width="2" opacity="0.8" fill="none">
+    <path d="M400 360 L260 420"/><path d="M400 360 L540 420"/><path d="M400 360 L400 430"/>
+  </g>
+  <g fill="#8fd8ff">
+    <circle cx="260" cy="420" r="8"/><circle cx="540" cy="420" r="8"/><circle cx="400" cy="430" r="8"/>
+  </g>
+  <text x="400" y="458" text-anchor="middle" font-family="Georgia, serif" font-size="23" letter-spacing="5" fill="#d9f1ff">TITANIUM</text>
+  <text x="400" y="482" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="3" fill="#8fc2dd">GOOGLE'S FIRST FRONTIER CYBER MODEL</text>
+</svg>

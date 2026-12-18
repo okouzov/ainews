@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="A tilted scale of justice beside stacked documents, symbolizing safety standards under pressure">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1c1208"/><stop offset="1" stop-color="#2d1b0a"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd27a"/><stop offset="1" stop-color="#d1943a"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <g stroke="#5a3a18" stroke-width="1.5" opacity="0.6">
+    <line x1="60" y1="60" x2="60" y2="440"/><line x1="100" y1="40" x2="100" y2="460"/>
+    <line x1="740" y1="60" x2="740" y2="440"/><line x1="700" y1="40" x2="700" y2="460"/>
+  </g>
+  <line x1="400" y1="110" x2="400" y2="300" stroke="url(#metal)" stroke-width="6"/>
+  <line x1="260" y1="150" x2="540" y2="190" stroke="url(#metal)" stroke-width="6" stroke-linecap="round"/>
+  <line x1="260" y1="150" x2="260" y2="235" stroke="#d1943a" stroke-width="3"/>
+  <line x1="540" y1="190" x2="540" y2="275" stroke="#d1943a" stroke-width="3"/>
+  <path d="M225 235 Q260 290 295 235 Z" fill="none" stroke="url(#metal)" stroke-width="4"/>
+  <path d="M505 275 Q540 320 575 275 Z" fill="none" stroke="url(#metal)" stroke-width="4"/>
+  <circle cx="400" cy="106" r="10" fill="#ffd27a"/>
+  <rect x="320" y="300" width="160" height="26" rx="4" fill="url(#metal)"/>
+  <g fill="#3a2410" opacity="0.9">
+    <rect x="300" y="335" width="90" height="60" rx="4"/>
+    <rect x="410" y="345" width="90" height="60" rx="4"/>
+  </g>
+  <g stroke="#ffd27a" stroke-width="2" opacity="0.7">
+    <line x1="312" y1="350" x2="378" y2="350"/><line x1="312" y1="365" x2="378" y2="365"/><line x1="312" y1="380" x2="360" y2="380"/>
+    <line x1="422" y1="360" x2="488" y2="360"/><line x1="422" y1="375" x2="488" y2="375"/><line x1="422" y1="390" x2="470" y2="390"/>
+  </g>
+  <text x="400" y="440" text-anchor="middle" font-family="Georgia, serif" font-size="23" letter-spacing="5" fill="#ffe4b8">SAFETY UNDER PRESSURE</text>
+  <text x="400" y="464" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="3" fill="#d1a06a">WHISTLEBLOWERS ALLEGE LABS CUT CORNERS</text>
+</svg>

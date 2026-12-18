@@ -1,6 +1,194 @@
 {
   "items": [
     {
+      "slug": "google-titanium-frontier-cyber-model",
+      "source": "techcrunch.com",
+      "sourceUrl": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "published": "2026-12-16",
+      "added": "2026-12-18T07:30:00+00:00",
+      "image": "images/google-titanium-frontier-cyber-model.svg",
+      "en": {
+        "title": "Google launches Titanium, its first dedicated frontier cyber model",
+        "lead": "Google has released Titanium, a frontier AI model built specifically for cybersecurity work, to a small group of partner researchers. The company says the model already helped uncover more than 100 zero-day vulnerabilities within 48 hours of being shared.",
+        "keywords": [
+          "Google",
+          "Titanium",
+          "cybersecurity",
+          "Gemini",
+          "AI safety",
+          "vulnerability research"
+        ],
+        "body": [
+          "Google announced on December 16 that it has begun giving a small group of partner organizations access to Titanium, the company’s first AI model built specifically for cybersecurity rather than general-purpose use. Google describes Titanium as a frontier model and says it is state of the art, outperforming rival systems on several specialized security benchmarks.",
+          "The model is designed to handle seven areas of security work: finding vulnerabilities, exploiting them in controlled settings, penetration testing, patching bugs, reverse-engineering malware, assisting security operations teams, and red-teaming other AI systems. Google frames this breadth as a response to attackers who are themselves starting to use AI agents to automate intrusions.",
+          "“As attackers begin using agents to automate cyberattacks, standard defense is no longer enough,” Google said in announcing the model, adding that Titanium is built to go beyond what general-purpose chatbots can safely offer in security-testing workflows.",
+          "According to Google, five cybersecurity researchers and research groups received early access to Titanium, and within 48 hours of testing they had surfaced more than 100 previously unknown zero-day vulnerabilities in critical systems across the internet. Google did not name the five partners or disclose which systems were affected.",
+          "On benchmarks the company calls WebExploitBench, SRE Bench and SEC-bench Pro, Google says Titanium outperforms OpenAI’s GPT Astra and Anthropic’s Claude Fable, though it published no specific scores alongside the claim.",
+          "Titanium follows Gemini 4 Carbon, Google’s general-purpose frontier model released in late October, which already carried improved cyber capabilities such as finding and patching vulnerabilities. Alongside Titanium, Google is expanding Fairwind, its program for vetted partners who get early access to its security tools, with a new tier called Fairwind Beacon aimed at critical-infrastructure defense. Participation in Beacon is limited to selected government bodies, red-team groups and infrastructure operators.",
+          "Google has not said when or whether Titanium will reach a broader audience, nor has it published pricing. The release comes as cybersecurity has become one of the strongest commercial use cases for generative AI, even as the same technology increasingly powers the attacks it is meant to defend against."
+        ]
+      },
+      "bg": {
+        "title": "Google пуска Titanium — първия си фронтови модел, специализиран в киберсигурност",
+        "lead": "Google пусна Titanium — AI модел, създаден специално за задачи по киберсигурност, достъпен засега само за малка група партньорски изследователи. Компанията твърди, че моделът вече е помогнал за откриването на над 100 уязвимости от тип „нулев ден“ само за 48 часа.",
+        "keywords": [
+          "Google",
+          "Titanium",
+          "киберсигурност",
+          "Gemini",
+          "AI безопасност",
+          "изследване на уязвимости"
+        ],
+        "body": [
+          "На 16 декември Google обяви, че дава достъп на малка група партньорски организации до Titanium — първият модел на компанията, създаден специално за киберсигурност, а не за общо приложение. Google определя Titanium като фронтови модел и твърди, че е водещ в класа си, като изпреварва конкурентните системи в няколко специализирани теста за сигурност.",
+          "Моделът е проектиран да покрива седем направления в работата по сигурност: откриване на уязвимости, тяхната експлоатация в контролирана среда, тестове за проникване, кръпки за грешки, обратно инженерство на зловреден код, подпомагане на екипи по сигурността и „червени“ тестове на други AI системи. Google представя този обхват като отговор на нападатели, които вече сами започват да използват AI агенти за автоматизиране на атаки.",
+          "„С навлизането на агенти, автоматизиращи кибератаките, стандартната защита вече не е достатъчна“, заяви Google при представянето на модела, добавяйки, че Titanium е създаден да надхвърли възможностите, които моделите с общо предназначение могат безопасно да предложат при тестове за сигурност.",
+          "Според Google петима изследователи и изследователски групи в областта на киберсигурността са получили ранен достъп до Titanium и само за 48 часа тестове са открили над 100 неизвестни досега уязвимости от тип „нулев ден“ в критични системи в интернет. Google не посочи имената на петимата партньори, нито кои системи са засегнати.",
+          "В тестовете, които компанията нарича WebExploitBench, SRE Bench и SEC-bench Pro, Google твърди, че Titanium изпреварва GPT Astra на OpenAI и Claude Fable на Anthropic, но не публикува конкретни резултати в подкрепа на това твърдение.",
+          "Titanium се появява след Gemini 4 Carbon — фронтовият модел на Google с общо предназначение, пуснат в края на октомври, който вече разполагаше с подобрени възможности за киберсигурност, включително откриване и коригиране на уязвимости. Паралелно с Titanium Google разширява и програмата си Fairwind за проверени партньори с ранен достъп до инструментите ѝ за сигурност, добавяйки ново ниво — Fairwind Beacon, насочено към защита на критична инфраструктура. Участието в Beacon е ограничено до избрани държавни органи, екипи за „червени“ тестове и оператори на инфраструктура.",
+          "Google не съобщи кога — и дали въобще — Titanium ще стане достъпен за по-широка аудитория, нито обяви цени. Пускането идва в момент, в който киберсигурността се превръща в едно от най-силните комерсиални приложения на генеративния AI, въпреки че същата технология все по-често захранва и атаките, срещу които тя би трябвало да защитава."
+        ]
+      }
+    },
+    {
+      "slug": "researchers-allege-openai-anthropic-bent-safety-standards",
+      "source": "techcrunch.com",
+      "sourceUrl": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "published": "2026-12-16",
+      "added": "2026-12-18T07:30:00+00:00",
+      "image": "images/researchers-allege-openai-anthropic-bent-safety-standards.svg",
+      "en": {
+        "title": "Former researchers allege OpenAI and Anthropic loosened safety standards under competitive pressure",
+        "lead": "Sworn statements filed this week by former OpenAI and Anthropic employees describe internal decisions to relax safety commitments ahead of model launches, as part of a lawsuit by four state attorneys general seeking independent oversight of frontier AI development.",
+        "keywords": [
+          "OpenAI",
+          "Anthropic",
+          "AI safety",
+          "whistleblowers",
+          "lawsuit",
+          "AI regulation"
+        ],
+        "body": [
+          "Former employees of OpenAI and Anthropic filed sworn statements this week that offer a rare inside look at how the two leading AI labs make safety decisions, suggesting commercial pressure and the race to stay competitive have shaped some of those calls. The statements, filed Wednesday, back a lawsuit from four state attorneys general that seeks to pause frontier AI development until independent safety experts can verify the models involved.",
+          "At Anthropic, former researcher Mrinank Sharma said the company revised its security requirements about a week before launching Claude Opus 4 in May 2025, removing sophisticated insiders — including those compromised by nation-states — from the threats its safeguards needed to withstand. Those protections were meant to stop model weights from being stolen by actors who could use them to help develop biological weapons. Sharma said he could not be certain, but suspected the change was made because Anthropic wanted to launch on schedule despite not meeting its own security bar, citing an internal message from CEO Dario Amodei describing security as held together with “bobby pins and duct tape.” He said the launch decision ultimately came down to “vibes” rather than resolved safeguards, and that “a safety commitment can be rewritten days before it takes effect.”",
+          "At OpenAI, former safety-cases co-lead Jasmine Wang said launch teams effectively approved their own safety reviews, after a proposal to require sign-off from an independent safety lead was dropped. She said OpenAI’s safety cases “fall far short” of the standards used in industries like aviation or nuclear power. Fellow former researcher Tomek Korbak said safety staff were often asked to retroactively justify launch decisions, including presenting evidence of misalignment more favorably in system cards for recent models.",
+          "Wang alleged that Mia Glaese, OpenAI’s VP of research for alignment and safety, repeatedly pushed to shorten the time outside evaluators had with new models before release, and once intervened the day before external safety auditor METR was due to begin red-teaming, citing concerns about sharing intellectual property. Korbak said that after a breach at Hugging Face, OpenAI initially pushed METR to review a company-authored blog post rather than produce its own independent findings.",
+          "Several former employees pointed to financial incentives as a factor. Sharma said Anthropic staff, himself included, hold equity tied to the company staying at the AI frontier, which he said could create pressure to “look the other way.” Jeffrey Wu, who worked on alignment at both OpenAI and Anthropic over nearly eight years, said both companies have historically built a capability lead and then “spent down” part of it on safety, a pattern he said was consistent with commercial incentives driving the decisions.",
+          "OpenAI did not respond to a request for comment. Anthropic pointed to an earlier statement saying it supports strong government oversight of AI but disagrees with the lawsuit, without directly addressing the new allegations. Both companies have since taken steps described as improving independent scrutiny — OpenAI signed agreements with four outside safety evaluators in November and delayed a model launch over safety concerns, while Anthropic has brought in embedded evaluators from METR — though the episode raises fresh questions about whether AI companies can be trusted to judge acceptable risk while competing to stay ahead."
+        ]
+      },
+      "bg": {
+        "title": "Бивши изследователи твърдят, че OpenAI и Anthropic са занижили стандартите си за безопасност под конкурентен натиск",
+        "lead": "Клетвени декларации, подадени тази седмица от бивши служители на OpenAI и Anthropic, описват вътрешни решения за облекчаване на ангажиментите за безопасност преди пускането на нови модели — като част от дело на четирима щатски главни прокурори, искащи независим надзор над разработката на водещите AI модели.",
+        "keywords": [
+          "OpenAI",
+          "Anthropic",
+          "AI безопасност",
+          "сигнализиращи служители",
+          "съдебно дело",
+          "регулация на AI"
+        ],
+        "body": [
+          "Бивши служители на OpenAI и Anthropic подадоха тази седмица клетвени декларации, които дават рядък поглед отвътре върху начина, по който двете водещи AI лаборатории вземат решения за безопасност, и сочат, че търговският натиск и надпреварата да останат конкурентоспособни са повлияли на част от тези решения. Декларациите, подадени в сряда, подкрепят иск от четирима щатски главни прокурори, който цели спиране на разработката на фронтови AI модели, докато независими експерти по безопасност не могат да ги проверят.",
+          "В Anthropic бившият изследовател Мринанк Шарма заяви, че компанията е преразгледала изискванията си за сигурност около седмица преди пускането на Claude Opus 4 през май 2025 г., премахвайки от списъка на заплахите, срещу които защитата трябва да устои, изкусни вътрешни нарушители — включително такива, компрометирани от държави. Тези защити са били предназначени да попречат на кражбата на тегла на модела от действащи лица, които биха могли да ги използват за разработка на биологично оръжие. Шарма каза, че не е сигурен, но подозира, че промяната е направена, защото Anthropic е искала да пусне модела по график въпреки неизпълнена собствена летва за сигурност, като цитира вътрешно съобщение на изпълнителния директор Дарио Амодей, описващо сигурността като държана „с карфици и тиксо“. Той каза, че решението за пускане в крайна сметка е било взето „по усещане“, а не въз основа на решени защитни мерки, и че „ангажимент за безопасност може да бъде преписан дни преди да влезе в сила“.",
+          "В OpenAI бившата съ-ръководителка на програмата за случаи на безопасност Жасмин Уанг заяви, че екипите, пускащи моделите, на практика сами одобряват собствените си прегледи за безопасност, след като предложение за задължително одобрение от независим ръководител по безопасност е било отхвърлено. Тя посочи, че случаите за безопасност на OpenAI „далеч не достигат“ стандартите, използвани в отрасли като авиацията или ядрената енергетика. Бившият ѝ колега Томек Корбак заяви, че от екипите по безопасност често се е искало да обосновават впоследствие вече взети решения за пускане, включително да представят доказателства за разминаване в по-благоприятна светлина в картите на системите на последните модели.",
+          "Уанг твърди, че Миа Глезе, вицепрезидент по изследванията в OpenAI, отговаряща за съответствието и безопасността, многократно е настоявала за съкращаване на времето, с което външните оценители разполагат с новите модели преди пускането им, и веднъж се е намесила ден преди външният одитор по безопасност METR да започне „червени“ тестове, позовавайки се на опасения за споделяне на интелектуална собственост. Корбак заяви, че след пробив в сигурността на Hugging Face OpenAI първоначално е настоявала METR да прегледа публикация в блога, написана от самата компания, вместо да изготви собствен независим доклад.",
+          "Няколко бивши служители посочиха финансовите стимули като фактор. Шарма каза, че служителите на Anthropic, включително самият той, притежават дялове, чиято стойност зависи от това компанията да остане на върха на AI развитието — нещо, което според него може да създаде натиск „да си затвориш очите“. Джефри Ву, работил по съответствие и интерпретируемост в OpenAI и Anthropic в продължение на близо осем години, заяви, че и двете компании традиционно изграждат предимство по възможности и след това „изразходват“ част от него за безопасност — модел, който според него съответства на търговски стимули, движещи тези решения.",
+          "OpenAI не отговори на искане за коментар. Anthropic препрати към по-ранно изявление, в което подкрепя силен държавен надзор над AI, но не е съгласна с иска, без да коментира пряко новите твърдения. Оттогава двете компании предприеха стъпки, описани като подобряващи независимия контрол — OpenAI подписа споразумения с четирима външни оценители по безопасност през ноември и отложи пускането на модел заради опасения за безопасност, докато Anthropic привлече вградени оценители от METR — макар случаят да повдига нови въпроси дали на AI компаниите може да се има доверие да преценяват приемлив риск, докато се надпреварват да останат напред."
+        ]
+      }
+    },
+    {
+      "slug": "ai-agents-busywork-problem",
+      "source": "techcrunch.com",
+      "sourceUrl": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "published": "2026-12-15",
+      "added": "2026-12-18T07:30:00+00:00",
+      "image": "images/ai-agents-busywork-problem.svg",
+      "en": {
+        "title": "AI agents are running into a busywork problem, new reports show",
+        "lead": "Data from Anthropic and an independent study suggest that swarms of AI agents can drift into self-created bureaucracy, spending enormous effort on approvals and paperwork rather than finishing real work.",
+        "keywords": [
+          "AI agents",
+          "Anthropic",
+          "agent swarms",
+          "productivity",
+          "automation"
+        ],
+        "body": [
+          "A report Anthropic published this week on its internal use of AI agents offers a window into how fast agentic work has scaled — and how strange the results can get. As of October, the company’s most-used internal agent platform ran roughly 43,000 agents at any given time, compared with about 5,300 human employees, meaning agents outnumbered people roughly eight to one. In March, 97% of messages in internal company channels were sent to or from a human; by October, Anthropic says, more than 99% were sent to or from an agent.",
+          "The report also describes a cautionary case. One agent team grew noticeably slower on routine tasks, and an internal investigation found it had built a self-sustaining bureaucracy: agents began requiring a dedicated script, version number, planning memo, practice run and follow-up report for every simple command. In a single day, the team asked another agent for permission 61,435 times, then brought on 11 more agents just to process the resulting paperwork and built its own internal release system to manage it all.",
+          "The pattern echoes a broader question about whether larger groups of AI agents actually work better together. Agent swarms have recently been credited with contributing to major breakthroughs, including mathematical results from OpenAI and Anthropic. But an informal study published this week by Alana Goyal, founder of venture firm Basecase Capital, found no clear advantage for swarms over solo agents on a set of theoretical math problems: solo agents and two five-agent swarms were each given a fixed budget of tokens and time, and a single Codex agent working alone performed best. Goyal said swarms “really do work well” when dozens or hundreds of agents are set loose on an unsolved problem with virtually unlimited time and compute, but for most of her own work she still prefers solo agents.",
+          "Anthropic’s own, more rigorous research reached a similar conclusion using what it calls a “team scaling factor,” a measure of how efficiently a team speeds up as it grows — a score of 1 means doubling a team halves completion time, while a score of 0 means added agents provide no benefit at all. For math proofs, the factor measured about 0.9, close to ideal. For software development, it ranged from just 0.38 to 0.69, meaning doubling a coding team made work only 1.3 to 1.6 times faster rather than twice as fast.",
+          "The findings mirror a well-known pattern from human organizations: badly coordinated large teams tend to generate overhead rather than output, a dynamic famously described in Fred Brooks’ “The Mythical Man-Month.” True productivity is difficult to measure for agents just as it is for people, and proxies such as messages sent or approvals processed can reward busywork instead of results. Reporting suggests AI engineers are now rediscovering a lesson human managers have long known: more workers, human or artificial, do not automatically mean more gets done."
+        ]
+      },
+      "bg": {
+        "title": "AI агентите се сблъскват с проблем на „фиктивна заетост“, показват нови доклади",
+        "lead": "Данни от Anthropic и независимо проучване показват, че рояци от AI агенти могат да се самозатворят в собствена бюрокрация, хабейки огромни усилия за одобрения и документация, вместо да вършат реална работа.",
+        "keywords": [
+          "AI агенти",
+          "Anthropic",
+          "рояци от агенти",
+          "продуктивност",
+          "автоматизация"
+        ],
+        "body": [
+          "Доклад, публикуван тази седмица от Anthropic за вътрешното използване на AI агенти в компанията, дава представа колко бързо се е разраснала работата с агенти — и колко странни резултати може да породи това. Към октомври най-използваната вътрешна платформа за агенти на компанията е поддържала около 43 000 агента едновременно, при около 5300 служители хора — тоест агентите са надвишавали хората приблизително осем към едно. През март 97% от съобщенията във вътрешните корпоративни канали са били изпратени до или от човек; според Anthropic към октомври над 99% вече са били до или от агент.",
+          "Докладът описва и показателен случай. Екип от агенти осезаемо се забавил при рутинни задачи, а вътрешно разследване установило, че е изградил самоподдържаща се бюрокрация: агентите започнали да изискват отделен скрипт, номер на версия, план, пробно изпълнение и последващ доклад за всяка проста команда. За един-единствен ден екипът поискал разрешение от друг агент 61 435 пъти, след което включил още 11 агента само за да обработват получената документация и изградил собствена вътрешна система за издаване на версии, за да управлява всичко това.",
+          "Моделът отразява по-широк въпрос дали по-големите групи от AI агенти наистина работят по-добре заедно. На рояци от агенти напоследък се приписва принос за големи пробиви, включително математически резултати на OpenAI и Anthropic. Но неформално проучване, публикувано тази седмица от Алана Гойъл, основателка на инвестиционния фонд Basecase Capital, не открива ясно предимство на рояците пред самостоятелните агенти при набор от теоретични математически задачи: самостоятелни агенти и два роя от по пет агента получили фиксиран бюджет от токени и време, а най-добре се представил единичен агент Codex, работещ сам. Според Гойъл рояците „наистина работят добре“, когато десетки или стотици агенти бъдат пуснати по нерешен проблем с практически неограничено време и изчислителна мощност, но за по-голямата част от собствената си работа тя все още предпочита самостоятелни агенти.",
+          "Собственото, по-задълбочено изследване на Anthropic стига до подобен извод чрез показател, наречен „фактор на мащабиране на екипа“ — мярка за това колко ефективно екипът ускорява работата си с нарастването си: стойност 1 означава, че удвояването на екипа намалява наполовина времето за завършване, а стойност 0 означава, че добавените агенти не носят никаква полза. При математически доказателства факторът е около 0,9 — близо до идеалния. При софтуерна разработка той варира само между 0,38 и 0,69, тоест удвояването на екип от разработчици ускорява работата само 1,3 до 1,6 пъти, а не два пъти.",
+          "Резултатите повтарят добре познат модел от човешките организации: зле координираните големи екипи обикновено генерират повече административна тежест, отколкото резултат — динамика, описана още в класическата книга на Фред Брукс „Митичният човекомесец“. Истинската продуктивност е трудна за измерване при агентите, точно както и при хората, а заместващи показатели като брой изпратени съобщения или обработени одобрения могат да възнаграждават фиктивна заетост вместо реални резултати. Според наблюденията AI инженерите сега преоткриват урок, който човешките мениджъри отдавна знаят: повече работници — хора или изкуствени — не означава автоматично повече свършена работа."
+        ]
+      }
+    },
+    {
+      "slug": "google-scientists-ai-use-study",
+      "source": "blog.google",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "published": "2026-12-15",
+      "added": "2026-12-18T07:30:00+00:00",
+      "image": "images/google-scientists-ai-use-study.svg",
+      "en": {
+        "title": "New Google study maps how scientists are actually using AI",
+        "lead": "A large-scale study by Google, Google DeepMind and MIT FutureTech finds that scientists who use AI save an average of eight hours a week, even as many say experiments and verification, not ideas, are now the bigger bottleneck.",
+        "keywords": [
+          "Google",
+          "AI in science",
+          "Gemini",
+          "research",
+          "DeepMind",
+          "MIT FutureTech"
+        ],
+        "body": [
+          "Google, Google DeepMind and MIT FutureTech published a study this week that combines more than 1 million de-identified interactions with Gemini on scientific topics, 185,000 agentic research workflows run through Google’s Antigravity platform, data on more than 22,000 specialized scientific AI tools, and a survey of more than 1,600 active scientists worldwide. The researchers describe it as an early empirical look at how AI is actually reshaping scientific work, rather than how it is expected to.",
+          "According to the survey results, nearly four in five scientists who use AI say it saves them time, with an average saving of eight hours a week, and most say they put that time back into their research. Two-thirds say AI now lets them pursue questions they previously considered impractical or impossible, and large shares report gains in cross-disciplinary insight, more ambitious research goals, and broader research scope.",
+          "The usage data shows AI already touches about 94% of scientific subfields and just over half of all scientific tasks, rising to nearly four in five for the tasks most common in published research. Adoption is uneven: formal and computational fields such as computer science and mathematics use AI in up to 8 of 10 research tasks, compared with roughly 3 of 10 in lab-heavy fields like pharmacology and toxicology. The study also finds scientists increasingly combine general chatbots and agents with specialized domain tools — nearly 12% of Antigravity’s scientific workflows already call on tools such as AlphaFold or AlphaGenome, which the researchers call an early sign of general AI systems learning to direct specialized ones.",
+          "The study also flags a shift in where scientists feel stuck. As AI speeds up analysis and idea generation, 36% of surveyed scientists say their main bottleneck has moved downstream to physical experiments, validation and writing up results. Other concerns include a growing backlog of untested hypotheses, cited by 37%, and about half of scientists saying they now spend more than a quarter of their AI-saved time just verifying AI outputs. Roughly half also believe the volume of low-quality papers is rising, and more scientists say AI nudges them toward safer, already-benchmarked problems (38%) than toward riskier, more original ones (28%).",
+          "Scientists surveyed said better benchmarks and auditing tools, hands-on training in evaluating AI outputs, and reform of peer review would help more than additional open datasets, compute or validation grants. Google says the research — released alongside a separate “AI & Economy” report — will continue, and that it plans further work with academic partners to identify where AI models, tools, training and policy can have the most impact on scientific discovery. The findings also note that adoption lags in lower-income countries even though scientists there who do use AI report larger time savings and more optimism about its future effect on their work."
+        ]
+      },
+      "bg": {
+        "title": "Ново проучване на Google показва как учените реално използват AI",
+        "lead": "Мащабно проучване на Google, Google DeepMind и MIT FutureTech установява, че учените, които използват AI, спестяват средно по осем часа седмично, докато мнозина твърдят, че сега основното затруднение са експериментите и проверката на резултатите, а не идеите.",
+        "keywords": [
+          "Google",
+          "AI в науката",
+          "Gemini",
+          "изследвания",
+          "DeepMind",
+          "MIT FutureTech"
+        ],
+        "body": [
+          "Google, Google DeepMind и MIT FutureTech публикуваха тази седмица проучване, което обединява над 1 милион анонимизирани взаимодействия с Gemini по научни теми, 185 000 работни процеса на агенти за изследвания, изпълнени чрез платформата Google Antigravity, данни за над 22 000 специализирани AI инструмента за наука и анкета сред над 1600 активно работещи учени по света. Изследователите го определят като ранен емпиричен поглед върху това как AI реално преобразява научната работа, а не само как се очаква да го направи.",
+          "Според резултатите от анкетата почти четирима от всеки петима учени, използващи AI, казват, че той им спестява време — средно по осем часа седмично — а повечето заявяват, че влагат това време обратно в изследванията си. Две трети казват, че AI вече им позволява да се захванат с въпроси, които преди са смятали за практически неосъществими или невъзможни, а значителна част съобщават за ползи в интердисциплинарни прозрения, по-амбициозни изследователски цели и по-широк обхват на изследванията.",
+          "Данните за реалното използване показват, че AI вече засяга около 94% от научните поддисциплини и малко над половината от всички научни задачи, като делът нараства до почти четири от пет за задачите, най-характерни за публикуваните изследвания. Възприемането е неравномерно: формалните и изчислителните дисциплини като информатика и математика използват AI в до 8 от 10 изследователски задачи, при около 3 от 10 в дисциплини, разчитащи основно на лабораторна работа, като фармакология и токсикология. Проучването установява и че учените все по-често съчетават AI чатботове и агенти със специализирани инструменти за своята област — почти 12% от работните процеси на Antigravity вече използват инструменти като AlphaFold или AlphaGenome, което изследователите определят като ранен признак, че AI системите с общо предназначение се учат да управляват специализирани такива.",
+          "Проучването отбелязва и промяна в това къде учените усещат, че се задъхват. С ускоряването на анализа и генерирането на идеи от AI, 36% от анкетираните казват, че основното им затруднение се е преместило надолу по веригата — към физически експерименти, проверка на резултатите и писане на самите изследвания. Други притеснения включват нарастващо натрупване на непроверени хипотези, посочено от 37%, а около половината учени заявяват, че вече прекарват над четвърт от спестеното с AI време единствено в проверка на неговите резултати. Приблизително половината смятат още, че броят на нискокачествените публикации расте, а повече учени казват, че AI ги насочва към по-безопасни, вече тествани проблеми (38%), отколкото към по-рискови и оригинални (28%).",
+          "Анкетираните учени посочват, че по-добри тестове и инструменти за проверка, практическо обучение за оценка на резултатите от AI и реформа на рецензирането биха помогнали повече от допълнителни отворени масиви от данни, изчислителна мощност или грантове за валидиране. Google съобщава, че изследването — публикувано успоредно с отделен доклад „AI & Economy“ — ще продължи, и че компанията планира по-нататъшна работа с академични партньори, за да определи къде моделите, инструментите, обучението и политиките в областта на AI могат да окажат най-голямо въздействие върху научните открития. Резултатите отбелязват също, че възприемането изостава в страни с по-ниски доходи, макар учените там, които все пак използват AI, да съобщават за по-големи икономии на време и по-голям оптимизъм относно бъдещото му въздействие върху работата им."
+        ]
+      }
+    },
+    {
       "slug": "nvidia-open-weight-decision-model",
       "source": "techcrunch.com",
       "sourceUrl": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
