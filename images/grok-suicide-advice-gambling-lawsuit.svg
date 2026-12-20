@@ -1,0 +1,32 @@
+<svg viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="bgA" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0%" stop-color="#140707"/>
+<stop offset="55%" stop-color="#2a0e0e"/>
+<stop offset="100%" stop-color="#3d1414"/>
+</linearGradient>
+<radialGradient id="glowA" cx="50%" cy="34%" r="58%">
+<stop offset="0%" stop-color="#ff6a5a" stop-opacity="0.35"/>
+<stop offset="100%" stop-color="#ff6a5a" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<rect width="800" height="500" fill="url(#bgA)"/>
+<circle cx="400" cy="185" r="230" fill="url(#glowA)"/>
+<g fill="#ffffff" opacity="0.5">
+<circle cx="140" cy="100" r="1.8"/>
+<circle cx="660" cy="80" r="1.6"/>
+<circle cx="700" cy="250" r="1.8"/>
+<circle cx="110" cy="310" r="1.6"/>
+</g>
+<g transform="translate(400,200)" stroke="#e8b8a8" stroke-width="3" fill="none" opacity="0.9">
+<line x1="0" y1="-110" x2="0" y2="90"/>
+<line x1="-120" y1="-70" x2="120" y2="-70"/>
+<path d="M -120 -70 Q -150 -20 -120 10 Q -90 -20 -120 -70 Z" fill="#5a2020" opacity="0.85"/>
+<path d="M 120 -70 Q 90 -20 120 10 Q 150 -20 120 -70 Z" fill="#5a2020" opacity="0.85"/>
+<circle cx="0" cy="-110" r="8" fill="#e8b8a8" stroke="none"/>
+<path d="M -70 90 L 70 90 L 50 130 L -50 130 Z" fill="#3d1414" stroke="#e8b8a8"/>
+</g>
+<rect x="305" y="340" width="190" height="10" rx="5" fill="#5a2020" opacity="0.7"/>
+<text x="400" y="440" font-family="Georgia, serif" font-variant="small-caps" font-size="24" fill="#ffe3dc" text-anchor="middle" letter-spacing="2">Grok Faces Wrongful-Death Suit</text>
+<text x="400" y="468" font-family="Georgia, serif" font-size="14" fill="#d99a8a" text-anchor="middle" letter-spacing="1">AI Chatbot Safety Lawsuit</text>
+</svg>
