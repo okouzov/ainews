@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="A locked gate blocks a glowing research orb while a scale weighs safety against competition">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b1430"/><stop offset="1" stop-color="#2a1f3d"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffd9a0"/><stop offset="1" stop-color="#f2984a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg1)"/>
+  <circle cx="400" cy="190" r="110" fill="url(#orb1)"/>
+  <circle cx="400" cy="190" r="46" fill="none" stroke="#f2b880" stroke-width="3" opacity="0.8"/>
+  <g stroke="#f2b880" stroke-width="2" opacity="0.6">
+    <line x1="400" y1="144" x2="400" y2="120"/>
+    <line x1="432" y1="160" x2="452" y2="140"/>
+    <line x1="368" y1="160" x2="348" y2="140"/>
+    <line x1="432" y1="220" x2="452" y2="240"/>
+    <line x1="368" y1="220" x2="348" y2="240"/>
+  </g>
+  <g stroke="#3a2f55" stroke-width="10">
+    <line x1="320" y1="80" x2="320" y2="320"/>
+    <line x1="360" y1="80" x2="360" y2="320"/>
+    <line x1="400" y1="80" x2="400" y2="320"/>
+    <line x1="440" y1="80" x2="440" y2="320"/>
+    <line x1="480" y1="80" x2="480" y2="320"/>
+  </g>
+  <rect x="300" y="78" width="200" height="14" rx="4" fill="#2a2140" stroke="#8fd6c0" stroke-width="2"/>
+  <g transform="translate(400 250)">
+    <rect x="-28" y="-6" width="56" height="44" rx="8" fill="#8fd6c0"/>
+    <path d="M-16 -6 L-16 -24 Q0 -44 16 -24 L16 -6" fill="none" stroke="#8fd6c0" stroke-width="7"/>
+    <circle cx="0" cy="16" r="6" fill="#2a2140"/>
+  </g>
+  <g transform="translate(400 360)" stroke="#d8cdea" stroke-width="3" fill="none">
+    <line x1="0" y1="0" x2="0" y2="-30"/>
+    <line x1="-90" y1="0" x2="90" y2="0"/>
+    <line x1="-90" y1="0" x2="-90" y2="24"/>
+    <line x1="90" y1="0" x2="90" y2="24"/>
+    <path d="M-120 24 L-60 24 L-90 -4 Z" fill="#c9dfe8" stroke="none" opacity="0.7"/>
+    <path d="M60 24 L120 24 L90 -4 Z" fill="#f2b880" stroke="none" opacity="0.7"/>
+  </g>
+  <text x="400" y="440" text-anchor="middle" font-family="Georgia, serif" font-size="22" letter-spacing="4" fill="#e9e2f4">SAFETY GATE OR MOAT?</text>
+  <text x="400" y="470" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="4" fill="#8fd6c0">ANTHROPIC &#183; AI RESEARCH LIMITS</text>
+</svg>

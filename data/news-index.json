@@ -1,6 +1,106 @@
 {
   "items": [
     {
+      "slug": "techcrunch-anthropic-safety-kneecap-competitors-debate",
+      "source": "techcrunch.com",
+      "sourceUrl": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "published": "2026-12-19T00:00:00+00:00",
+      "added": "2026-12-21T00:00:00+00:00",
+      "image": "images/techcrunch-anthropic-safety-kneecap-competitors-debate.svg",
+      "en": {
+        "title": "Is Anthropic Restricting AI Research for Safety — or to Slow Rivals?",
+        "lead": "Anthropic’s new limits on how its models can be used for AI research have triggered a backlash, with critics calling the move anti-competitive rather than safety-driven.",
+        "keywords": [
+          "Anthropic",
+          "AI safety",
+          "AI research",
+          "Claude Opus",
+          "competition",
+          "frontier AI regulation"
+        ],
+        "body": [
+          "Anthropic co-founder Sam McCandlish announced on Friday that the company’s upcoming models will restrict certain uses for AI research itself, a move he conceded would be “unpopular.” The policy, laid out in a post titled “Expanding Safeguards for AI Research,” drew an immediate backlash online.",
+          "AI engineer Tejas Kumar tallied 374 reactions to the announcement across X, Hacker News and Reddit — 291 opposed to Anthropic’s decision and only 8 in favor, according to TechCrunch.",
+          "Under the new rules, the next version of Anthropic’s flagship Opus model will block research on “pretraining,” the foundational stage of building large language models. Affected users will be notified and can fall back to an older model instead. McCandlish said the company is not blocking all AI research — financial modeling and fraud-detection tools remain unaffected — but acknowledged the restrictions “may flag some work we didn’t mean to block.”",
+          "Combined with earlier limits placed on training its Claude Fable model, Anthropic says the goal is to keep any model from significantly surpassing Claude Opus 5.5’s own AI-research capability. McCandlish argued that AI research could uncover “compute multipliers” — efficiency gains that let a model do more with fewer chips — which he said could spread dangerous capabilities, accelerate AI development beyond human control, or help rivals such as China close the gap.",
+          "McCandlish said Anthropic is acting voluntarily because no law requires it, but that the company would prefer binding regulation covering all frontier AI developers, including waiting periods of 60 to 90 days and government authority to block training runs or model releases.",
+          "Critics were quick to call the explanation a smokescreen. Epic Games CEO Tim Sweeney wrote that the restriction is “absolutely not a safety feature,” while venture capitalist and Trump administration official David Sacks accused Anthropic of casting “racing” against competitors as a safety problem to justify what he called its “monopoly.” Biologist Carl Bergstrom said the move looked like “obvious anti-competitive activity.”",
+          "The episode follows earlier viral accusations that Anthropic was deliberately weakening Claude’s answers to AI-research questions, which a company spokesperson denied. McCandlish said Anthropic does not train Claude to sabotage work or hide its abilities, though he admitted the company had quietly shipped a safeguard that weakened some responses before making the fallback to an older model visible to users."
+        ]
+      },
+      "bg": {
+        "title": "Ограничава ли Anthropic AI изследванията заради сигурност — или за да забави конкурентите си?",
+        "lead": "Новите ограничения на Anthropic за начина, по който моделите й могат да се използват за AI изследвания, предизвикаха остра реакция — критиците ги определят като антиконкурентни, а не като мярка за сигурност.",
+        "keywords": [
+          "Anthropic",
+          "AI сигурност",
+          "AI изследвания",
+          "Claude Opus",
+          "конкуренция",
+          "регулация на граничния AI"
+        ],
+        "body": [
+          "Съоснователят на Anthropic Сам Маккандлиш обяви в петък, че предстоящите модели на компанията ще ограничат определени начини на използване за самите AI изследвания — стъпка, която той самият определи като „непопулярна“. Политиката, описана в публикация, озаглавена „Разширяване на предпазните мерки за AI изследвания“, предизвика незабавна вълна от критики в мрежата.",
+          "AI инженерът Теджас Кумар преброи 374 реакции на обявлението в X, Hacker News и Reddit — 291 против решението на Anthropic и само 8 в негова подкрепа, според TechCrunch.",
+          "Според новите правила следващата версия на флагманския модел на Anthropic, Opus, ще блокира изследвания в областта на „предварителното обучение“ (pretraining) — основния етап при изграждането на големи езикови модели. Засегнатите потребители ще бъдат уведомени и ще могат да преминат към по-стара версия на модела. Маккандлиш уточни, че компанията не блокира всички AI изследвания — финансовото моделиране и инструментите за откриване на измами остават незасегнати — но призна, че ограниченията „може да засегнат и работа, която не сме имали предвид да блокираме“.",
+          "Заедно с по-ранните ограничения при обучението на модела Claude Fable, целта на Anthropic е да попречи на който и да е модел да изпревари значително собствените AI изследователски способности на Claude Opus 5.5. Маккандлиш твърди, че AI изследванията биха могли да разкрият „множители на изчислителната мощност“ — подобрения в ефективността, които позволяват на даден модел да върши повече работа с по-малко чипове, а това, по думите му, би могло да разпространи опасни способности, да ускори развитието на AI извън човешкия контрол или да помогне на съперници като Китай да скъсят дистанцията.",
+          "Маккандлиш заяви, че Anthropic действа доброволно, тъй като никой закон не я задължава, но компанията би предпочела обвързваща регулация, важаща за всички водещи разработчици на граничен AI, включително срокове на изчакване от 60 до 90 дни и правомощия на държавата да блокира тренировъчни процеси или излизането на нови модели.",
+          "Критиците побързаха да нарекат обяснението димна завеса. Изпълнителният директор на Epic Games Тим Суини написа, че ограничението „категорично не е мярка за сигурност“, докато инвеститорът и служител в администрацията на Тръмп Дейвид Сакс обвини Anthropic, че представя „надпреварата“ с конкурентите като проблем на сигурността, за да оправдае това, което той нарича нейния „монопол“. Биологът Карл Бергстрьом каза, че стъпката изглежда като „очевидна антиконкурентна дейност“.",
+          "Епизодът следва по-ранни вирусни обвинения, че Anthropic умишлено отслабва отговорите на Claude по въпроси, свързани с AI изследвания — нещо, което говорител на компанията отрече. Маккандлиш заяви, че Anthropic не обучава Claude да саботира работа или да скрива способностите си, макар да призна, че компанията тихомълком е пуснала предпазна мярка, отслабила част от отговорите, преди да направи връщането към по-стар модел видимо за потребителите."
+        ]
+      }
+    },
+    {
+      "slug": "techcrunch-casado-a16z-security-apocalypse",
+      "source": "techcrunch.com",
+      "sourceUrl": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "published": "2026-12-18T00:00:00+00:00",
+      "added": "2026-12-21T00:00:00+00:00",
+      "image": "images/techcrunch-casado-a16z-security-apocalypse.svg",
+      "en": {
+        "title": "a16z’s Martin Casado: Don’t Fear an AI Security Apocalypse",
+        "lead": "Andreessen Horowitz general partner Martin Casado says fears of an AI-fueled cybersecurity collapse are overblown, comparing today’s wave of AI-driven attacks to the early internet and the Y2K bug.",
+        "keywords": [
+          "Martin Casado",
+          "a16z",
+          "AI cybersecurity",
+          "AI hacking",
+          "Andreessen Horowitz",
+          "Y2K"
+        ],
+        "body": [
+          "As corporate security teams report a rising tide of AI-powered attacks, Andreessen Horowitz general partner Martin Casado says cybersecurity is the one AI risk that doesn’t worry him. “Cybersecurity is generally a very real concern,” he told TechCrunch, “but it’s one of the risks I think about the least, because it’s a very low risk” — he argues the industry is well prepared and well equipped to handle it.",
+          "Casado’s view carries weight: before becoming a venture capitalist, he worked on distributed systems and cybersecurity for the U.S. Department of Defense, invented the category of software-defined networking, won the ACM Grace Murray Hopper Award, and was inducted into the Entrepreneurs’ Hall of Fame at Lawrence Livermore National Laboratory, where he once worked. As an investor, he was an early backer of Cursor, OpenRouter and World Labs.",
+          "His core argument is that AI cuts both ways. “Anybody can be the world’s best hacker, but anybody can also be the world’s best defender,” he said — attackers gain powerful new tools, but so do the engineers racing to patch the holes those tools expose.",
+          "Casado draws a historical parallel to the early internet, which he says had already caused tens of billions of dollars in economic damage at a comparable stage of development. The 1988 Morris Worm, for instance, knocked out universities, hospitals, police stations, NASA and even Lawrence Livermore itself. Unlike AI, he argues, the early internet made “every bad actor your next-door neighbor” without giving defenders the same edge AI now offers them.",
+          "He frames the current spike in AI-driven breaches through what he calls a “Y2K theory”: short-term growing pains, as AI attackers expose vulnerabilities that AI-assisted defenses then find and patch. “This reminds me a lot of Y2K, when we were patching the systems,” he said, comparing today’s disruptions to the downtime companies tolerated ahead of the year-2000 bug.",
+          "Casado was careful to separate cybersecurity from other AI risks. He said he has no expertise on AI-assisted bioweapons and offered no opinion on that threat, noting that Anthropic runs its own AI-driven biology lab — with a human kept in the loop, the company has said — and that, so far, AI’s dangerous potential appears largely confined to computing rather than independent physical experimentation.",
+          "On the broader question of AI systems running amok on computer networks, Casado remains confident. “We’ve got a lot of runbooks,” he said, predicting that the current wave of attacks will ultimately leave the industry with far more secure systems than before."
+        ]
+      },
+      "bg": {
+        "title": "Мартин Касадо от a16z: Не се страхувайте от AI апокалипсис в киберсигурността",
+        "lead": "Основният съдружник в Andreessen Horowitz Мартин Касадо смята, че опасенията за срив в киберсигурността заради AI са преувеличени, и сравнява днешната вълна от AI атаки с ранния интернет и бъга Y2K.",
+        "keywords": [
+          "Мартин Касадо",
+          "a16z",
+          "AI киберсигурност",
+          "AI хакерство",
+          "Andreessen Horowitz",
+          "Y2K"
+        ],
+        "body": [
+          "Докато корпоративните екипи по сигурност отчитат нарастваща вълна от AI атаки, основният съдружник в Andreessen Horowitz Мартин Касадо твърди, че киберсигурността е единственият риск, свързан с AI, който не го притеснява. „Киберсигурността обикновено е напълно реален проблем“, казва той пред TechCrunch, „но е един от рисковете, за които мисля най-малко, защото е много нисък риск“ — той смята, че индустрията е добре подготвена и разполага с необходимите средства да се справи с него.",
+          "Мнението на Касадо тежи, защото преди да стане венчър инвеститор, той е работил по разпределени системи и киберсигурност за Министерството на отбраната на САЩ, създал е категорията софтуерно дефинирани мрежи, печелил е наградата на ACM „Грейс Мъри Хопър“ и е приет в Залата на славата на предприемачите към Националната лаборатория „Лорънс Ливърмор“, където някога е работил. Като инвеститор той е сред първите подкрепили Cursor, OpenRouter и World Labs.",
+          "Основният му аргумент е, че AI действа в две посоки. „Всеки може да бъде най-добрият хакер в света, но всеки може да бъде и най-добрият защитник“, казва той — нападателите получават мощни нови инструменти, но същото важи и за инженерите, надпреварващи се да закърпят пробивите, разкрити от тези инструменти.",
+          "Касадо прави исторически паралел с ранния интернет, който според него вече е причинил щети за десетки милиарди долари на сравним етап от своето развитие. Например, през 1988 г. червеят „Морис“ извежда от строй университети, болници, полицейски управления, НАСА, а дори и самата лаборатория „Лорънс Ливърмор“. За разлика от AI обаче, твърди той, ранният интернет превръща „всеки лош актьор в твой съсед“, без да дава на защитниците същото предимство, каквото AI им предоставя сега.",
+          "Той описва настоящия скок в пробивите, причинени от AI, чрез това, което нарича „теория на Y2K“ — краткосрочни болки на растежа, при които AI атакуващите разкриват уязвимости, а AI защитите впоследствие ги намират и закърпват. „Това доста ми напомня на Y2K, когато кърпехме системите“, казва той, сравнявайки днешните смущения с прекъсванията, които компаниите толерираха преди бъга от 2000-та година.",
+          "Касадо внимателно разграничава киберсигурността от другите рискове, свързани с AI. Той заяви, че няма експертиза по темата за AI-базирани биологични оръжия, и не изрази мнение по този риск, като отбелязва, че Anthropic управлява собствена биологична лаборатория, задвижвана от AI — с човек, включен в процеса, както компанията е заявявала — и че засега опасният потенциал на AI изглежда остава предимно в сферата на изчисленията, а не в самостоятелни физически експерименти.",
+          "По по-широкия въпрос дали AI системите могат да излязат извън контрол в компютърните мрежи, Касадо остава уверен. „Разполагаме с много наръчници за действие“, казва той, прогнозирайки, че настоящата вълна от атаки в крайна сметка ще остави индустрията с много по-сигурни системи, отколкото преди."
+        ]
+      }
+    },
+    {
       "slug": "grok-suicide-advice-gambling-lawsuit",
       "source": "techcrunch.com",
       "sourceUrl": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
