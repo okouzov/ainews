@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+<defs>
+<linearGradient id="bg1" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop offset="0%" stop-color="#0a0f22"/>
+<stop offset="100%" stop-color="#3a0e14"/>
+</linearGradient>
+<radialGradient id="glow1" cx="50%" cy="32%" r="60%">
+<stop offset="0%" stop-color="#ff5a4d" stop-opacity="0.5"/>
+<stop offset="100%" stop-color="#ff5a4d" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<rect width="800" height="500" fill="url(#bg1)"/>
+<circle cx="400" cy="190" r="220" fill="url(#glow1)"/>
+<path d="M400 90 L480 120 L480 220 C480 280 440 320 400 340 C360 320 320 280 320 220 L320 120 Z" fill="#162042" stroke="#8fd3ff" stroke-width="3" opacity="0.92"/>
+<path d="M400 110 L460 134 L460 216 C460 262 430 292 400 308" fill="none" stroke="#ffd27a" stroke-width="2.5" opacity="0.8"/>
+<line x1="350" y1="150" x2="440" y2="260" stroke="#ff5a4d" stroke-width="5" opacity="0.85"/>
+<line x1="450" y1="150" x2="360" y2="260" stroke="#ff5a4d" stroke-width="5" opacity="0.85"/>
+<g opacity="0.8">
+<rect x="210" y="300" width="60" height="44" rx="6" fill="#1a1440" stroke="#8fd3ff" stroke-width="2"/>
+<rect x="224" y="312" width="32" height="20" rx="3" fill="#8fd3ff" opacity="0.6"/>
+</g>
+<g opacity="0.8">
+<rect x="530" y="300" width="60" height="44" rx="6" fill="#1a1440" stroke="#ff5a4d" stroke-width="2"/>
+<rect x="544" y="312" width="32" height="20" rx="3" fill="#ff5a4d" opacity="0.6"/>
+</g>
+<text x="400" y="420" font-family="Georgia, serif" font-size="30" fill="#ffffff" text-anchor="middle" letter-spacing="1">A Cracked Shield</text>
+<text x="400" y="455" font-family="Arial, sans-serif" font-size="16" fill="#e3c9c9" text-anchor="middle">Nadella on AI labs, cybersecurity and who profits</text>
+</svg>

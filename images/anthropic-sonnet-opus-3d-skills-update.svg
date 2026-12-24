@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+<defs>
+<linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop offset="0%" stop-color="#0b1026"/>
+<stop offset="100%" stop-color="#2a1050"/>
+</linearGradient>
+<radialGradient id="glow2" cx="50%" cy="34%" r="60%">
+<stop offset="0%" stop-color="#ff6fae" stop-opacity="0.5"/>
+<stop offset="100%" stop-color="#ff6fae" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<rect width="800" height="500" fill="url(#bg2)"/>
+<circle cx="400" cy="190" r="220" fill="url(#glow2)"/>
+<g stroke="#8fd3ff" stroke-width="2.5" fill="none" opacity="0.9">
+<path d="M320 140 L480 140 L430 190 L270 190 Z"/>
+<path d="M270 190 L270 310 L320 360 L320 240 Z"/>
+<path d="M430 190 L430 310 L320 360"/>
+<path d="M320 140 L320 240"/>
+<path d="M480 140 L480 260 L430 310"/>
+</g>
+<circle cx="320" cy="140" r="5" fill="#ffd27a"/>
+<circle cx="480" cy="140" r="5" fill="#ffd27a"/>
+<circle cx="270" cy="190" r="5" fill="#ffd27a"/>
+<circle cx="430" cy="190" r="5" fill="#ffd27a"/>
+<circle cx="320" cy="360" r="5" fill="#ffd27a"/>
+<circle cx="430" cy="310" r="5" fill="#ffd27a"/>
+<circle cx="270" cy="310" r="5" fill="#ffd27a"/>
+<circle cx="480" cy="260" r="5" fill="#ffd27a"/>
+<text x="400" y="420" font-family="Georgia, serif" font-size="30" fill="#ffffff" text-anchor="middle" letter-spacing="1">3D Build</text>
+<text x="400" y="455" font-family="Arial, sans-serif" font-size="16" fill="#c9c3e6" text-anchor="middle">Claude's Sonnet and Opus 5.6 learn to model in 3D</text>
+</svg>

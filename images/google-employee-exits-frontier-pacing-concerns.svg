@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+<defs>
+<linearGradient id="bg3" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop offset="0%" stop-color="#081a1c"/>
+<stop offset="100%" stop-color="#0e2f3a"/>
+</linearGradient>
+<radialGradient id="glow3" cx="50%" cy="34%" r="60%">
+<stop offset="0%" stop-color="#5fe0c8" stop-opacity="0.45"/>
+<stop offset="100%" stop-color="#5fe0c8" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<rect width="800" height="500" fill="url(#bg3)"/>
+<circle cx="400" cy="190" r="220" fill="url(#glow3)"/>
+<rect x="470" y="110" width="20" height="220" fill="#16343a" stroke="#5fe0c8" stroke-width="2" opacity="0.9"/>
+<circle cx="330" cy="200" r="34" fill="#f5f0ff" opacity="0.95"/>
+<circle cx="330" cy="200" r="34" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.5"/>
+<path d="M330 234 C330 270 300 280 290 320" stroke="#ffffff" stroke-width="3" fill="none" opacity="0.6"/>
+<path d="M290 320 L250 360" stroke="#ffffff" stroke-width="3" opacity="0.6"/>
+<path d="M330 234 C330 270 360 280 370 320" stroke="#ffffff" stroke-width="3" fill="none" opacity="0.6"/>
+<line x1="260" y1="200" x2="150" y2="200" stroke="#ffd27a" stroke-width="3" stroke-dasharray="6 8" opacity="0.85"/>
+<path d="M170 190 L150 200 L170 210" fill="none" stroke="#ffd27a" stroke-width="3"/>
+<text x="400" y="420" font-family="Georgia, serif" font-size="30" fill="#ffffff" text-anchor="middle" letter-spacing="1">Stepping Away</text>
+<text x="400" y="455" font-family="Arial, sans-serif" font-size="16" fill="#bfe8e0" text-anchor="middle">A DeepMind interpretability lead warns AI is moving too fast</text>
+</svg>

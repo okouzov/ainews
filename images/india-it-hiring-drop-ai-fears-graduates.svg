@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+<defs>
+<linearGradient id="bg3" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop offset="0%" stop-color="#1c0f0a"/>
+<stop offset="100%" stop-color="#3a1f12"/>
+</linearGradient>
+<linearGradient id="downline" x1="0%" y1="0%" x2="100%" y2="0%">
+<stop offset="0%" stop-color="#ffb86b"/>
+<stop offset="100%" stop-color="#ff6b6b"/>
+</linearGradient>
+</defs>
+<rect width="800" height="500" fill="url(#bg3)"/>
+<g opacity="0.25">
+<rect x="60" y="80" width="2" height="300" fill="#ffffff"/>
+<rect x="60" y="378" width="650" height="2" fill="#ffffff"/>
+</g>
+<polyline points="90,180 220,210 340,170 460,260 580,300 690,360" fill="none" stroke="url(#downline)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="90" cy="180" r="7" fill="#ffb86b"/>
+<circle cx="220" cy="210" r="7" fill="#ffb86b"/>
+<circle cx="340" cy="170" r="7" fill="#ffb86b"/>
+<circle cx="460" cy="260" r="7" fill="#ff8f6b"/>
+<circle cx="580" cy="300" r="7" fill="#ff6b6b"/>
+<circle cx="690" cy="360" r="7" fill="#ff6b6b"/>
+<g transform="translate(690,150)" opacity="0.9">
+<rect x="-45" y="-30" width="90" height="70" rx="8" fill="#241208" stroke="#ffb86b" stroke-width="2"/>
+<rect x="-32" y="-14" width="64" height="10" rx="3" fill="#ffb86b" opacity="0.8"/>
+<rect x="-32" y="2" width="44" height="10" rx="3" fill="#ffb86b" opacity="0.5"/>
+<rect x="-32" y="18" width="54" height="10" rx="3" fill="#ffb86b" opacity="0.65"/>
+</g>
+<text x="400" y="440" font-family="Georgia, serif" font-size="28" fill="#ffffff" text-anchor="middle" letter-spacing="1">Graduate Hiring Slows</text>
+<text x="400" y="470" font-family="Arial, sans-serif" font-size="16" fill="#e8c9b8" text-anchor="middle">India's entry-level IT jobs feel the AI squeeze</text>
+</svg>
