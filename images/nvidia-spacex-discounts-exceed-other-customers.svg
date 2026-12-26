@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+<defs>
+<linearGradient id="g5" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#0a0f1f"/>
+  <stop offset="1" stop-color="#14213d"/>
+</linearGradient>
+<radialGradient id="glow5" cx="0.5" cy="0.35" r="0.6">
+  <stop offset="0" stop-color="#9be89b" stop-opacity="0.3"/>
+  <stop offset="1" stop-color="#9be89b" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<rect width="800" height="500" fill="url(#g5)"/>
+<circle cx="400" cy="200" r="250" fill="url(#glow5)"/>
+<g transform="translate(360,80) rotate(35)">
+  <polygon points="20,0 40,0 46,120 14,120" fill="#f4ede1" opacity="0.92"/>
+  <polygon points="14,120 46,120 56,160 4,160" fill="#79c2ff" opacity="0.9"/>
+  <polygon points="24,160 36,160 30,200" fill="#ff7a59" opacity="0.9"/>
+  <polygon points="2,100 14,120 2,140" fill="#c9c9c9" opacity="0.8"/>
+  <polygon points="58,100 46,120 58,140" fill="#c9c9c9" opacity="0.8"/>
+</g>
+<g transform="translate(560,300)">
+  <path d="M0 0 h110 a14 14 0 0 1 14 14 v40 a14 14 0 0 1 -14 14 h-110 l-28 -34 z" fill="none" stroke="#9be89b" stroke-width="4" opacity="0.9"/>
+  <circle cx="14" cy="34" r="7" fill="none" stroke="#9be89b" stroke-width="3"/>
+  <text x="62" y="40" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#9be89b" opacity="0.95">-%</text>
+</g>
+<text x="400" y="420" text-anchor="middle" font-family="Georgia, serif" font-size="15" letter-spacing="2" fill="#f4ede1" opacity="0.75">PRIORITY CHIP ACCESS</text>
+<text x="400" y="468" text-anchor="middle" font-family="Georgia, serif" font-size="20" font-variant="small-caps" letter-spacing="3" fill="#f4ede1" opacity="0.92">Chip Discount Deal</text>
+</svg>
