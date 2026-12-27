@@ -1,6 +1,102 @@
 {
   "items": [
     {
+      "slug": "altman-federal-agency-ai-smarter-humans",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "published": "2026-12-23",
+      "added": "2026-12-27",
+      "image": "images/altman-federal-agency-ai-smarter-humans.svg",
+      "en": {
+        "title": "Altman calls for new US agency to cap AI systems smarter than people",
+        "lead": "Sam Altman said AI models are now smarter than humans in important ways and urged the federal government to create an agency to limit the most advanced systems before they pose catastrophic risks.",
+        "keywords": [
+          "Sam Altman",
+          "OpenAI",
+          "AI regulation",
+          "federal agency",
+          "AI safety",
+          "superintelligence"
+        ],
+        "body": [
+          "On December 23, 2026, OpenAI co-founder and CEO Sam Altman posted on X that AI has reached “an urgent moment,” writing that “models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government,” according to a report by TechCrunch’s Amanda Silberling.",
+          "Altman proposed a new federal agency dedicated to AI safety, saying it should focus narrowly on “the handful” of companies building the most capable systems, and only on “systems reasonably capable of causing catastrophic harm.” He said systems reaching that threshold should be bound by “common capability limits” and meet “safety case requirements” before advancing further.",
+          "Looking further ahead, Altman wrote that the agency would eventually “have to place limits on how smart AI can be relative to people to ensure that people stay in control of the future,” adding that those limits “can go up over time as human capability increases.” He said the agency should also help lead international standards for handling increasingly capable systems.",
+          "Altman stressed that OpenAI’s own safety commitments do not hinge on government action, writing: “OpenAI’s commitment to safety does not depend on whether or how governments regulate AI.”",
+          "The proposal lands amid a broader, if informal, consensus among some AI leaders that the pace of capability development needs to slow. TechCrunch noted that Altman, Anthropic CEO Dario Amodei, and Elon Musk have each said in the past that decelerating AI progress will be necessary, an idea Amodei has pressed in his essay “Pacing the Frontier.”",
+          "As of the article’s publication, other AI industry leaders had not yet responded to Altman’s proposal, and he did not specify what form the agency should take, how it would be funded, or how it would apply to labs operating outside the United States."
+        ]
+      },
+      "bg": {
+        "title": "Алтман иска нова федерална агенция в САЩ за ограничаване на AI системи, по-умни от хората",
+        "lead": "Сам Алтман заяви, че AI моделите вече надминават хората в редица важни отношения, и призова федералното правителство да създаде агенция, която да ограничи най-напредналите системи, преди да породят катастрофален риск.",
+        "keywords": [
+          "Сам Алтман",
+          "OpenAI",
+          "регулиране на AI",
+          "федерална агенция",
+          "безопасност на AI",
+          "свръхинтелигентност"
+        ],
+        "body": [
+          "На 23 декември 2026 г. съоснователят и изпълнителен директор на OpenAI Сам Алтман публикува в X, че AI е достигнал „неотложен момент“, като написа, че „моделите вече са по-умни от хората в някои важни отношения, а това е качествена промяна, която изисква вниманието на федералното правителство“, според материал на Аманда Силбърлинг от TechCrunch.",
+          "Алтман предложи създаването на нова федерална агенция, посветена на безопасността на AI, като посочи, че тя трябва да се съсредоточи тясно върху „шепата“ компании, изграждащи най-способните системи, и само върху „системи, реално способни да причинят катастрофална вреда“. Според него системите, достигнали този праг, трябва да спазват „общи ограничения на способностите“ и да покриват „изисквания за доказване на безопасност“, преди да продължат напред.",
+          "Гледайки по-напред, Алтман написа, че с времето агенцията ще трябва „да постави граници колко умен може да бъде AI спрямо хората, за да гарантира, че хората остават в контрол на бъдещето“, добавяйки, че тези граници „могат да се повишават с времето, успоредно с растежа на човешките способности“. Той добави, че агенцията трябва да помогне и за изготвянето на международни стандарти за работа с все по-способни системи.",
+          "Алтман подчерта, че собствените ангажименти на OpenAI към безопасността не зависят от действията на правителствата, като написа: „Ангажиментът на OpenAI към безопасността не зависи от това дали и как правителствата регулират AI.“",
+          "Предложението идва на фона на по-широко, макар и неформално, съгласие сред част от лидерите в сектора, че темпото на развитие на AI трябва да се забави. TechCrunch отбелязва, че Алтман, изпълнителният директор на Anthropic Дарио Амодей и Илон Мъск са заявявали в миналото, че забавянето на напредъка на AI е необходимо — идея, която Амодей защитава в есето си „Темпото на фронтира“ (Pacing the Frontier).",
+          "Към момента на публикуване на статията други лидери в индустрията все още не са коментирали предложението на Алтман, а той не уточни каква точно форма трябва да приеме агенцията, как ще се финансира или как ще се прилага спрямо лаборатории извън САЩ."
+        ]
+      }
+    },
+    {
+      "slug": "cloudflare-ai-attacks-3000-percent-surge",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "published": "2026-12-23",
+      "added": "2026-12-27",
+      "image": "images/cloudflare-ai-attacks-3000-percent-surge.svg",
+      "en": {
+        "title": "Cloudflare says AI-driven hacking fueled a 3,000% jump in attack-response calls",
+        "lead": "Cloudflare reports that calls to its incident-response unit have jumped roughly 3,000% since December 1, as attackers increasingly rely on autonomous AI tools to find and exploit weak points faster than ever.",
+        "keywords": [
+          "Cloudflare",
+          "AI cyberattacks",
+          "REACT",
+          "cybersecurity",
+          "agentic AI",
+          "incident response"
+        ],
+        "body": [
+          "Cloudflare said calls to its cyberattack incident-response team have risen about 3,000% since December 1, 2026, as hackers increasingly turn to autonomous AI tools to carry out their campaigns, according to a company blog post reported by TechCrunch’s Sarah Perez on December 23.",
+          "The company attributes the surge to what it calls “agentic offensive frameworks” — AI systems that let attackers automate and dramatically speed up attacks that once required manual effort, from working through long lists of stolen credentials to testing multiple intrusion techniques until one succeeds.",
+          "Cloudflare said various threat actors, including nation-states, are using these tools, with state-linked hackers increasingly targeting government systems. The company published an anonymized account of one real attack showing an AI tool rapidly iterating through techniques until it broke in.",
+          "According to the report, AI-driven attacks tend to go after an organization’s weakest defenses first — typically staging, development, test, and quality-assurance environments, which often lack the stricter monitoring, patching, and access controls applied to production systems.",
+          "Cloudflare tracks the surge through its REACT incident-response unit, launched in October 2025, which pairs affected organizations with security veterans to guide their response. The company did not disclose how many customers use REACT or provide absolute call volumes, so the percentage increase cannot be converted into raw numbers.",
+          "Cloudflare urged organizations to inventory every domain, subdomain, and API endpoint — including shadow IT, legacy domains, and other properties connected to the public internet — and to apply production-level security, or an identity-gated edge, to non-production systems. The company did not immediately respond to TechCrunch’s request for more detailed attack data."
+        ]
+      },
+      "bg": {
+        "title": "Cloudflare: AI атаките предизвикаха ръст от 3000% в обажданията за реакция при инциденти",
+        "lead": "Cloudflare съобщава, че обажданията към екипа ѝ за реакция при инциденти са нараснали с около 3000% от 1 декември насам, тъй като атакуващите все по-често разчитат на автономни AI инструменти, за да откриват и експлоатират слабости по-бързо от всякога.",
+        "keywords": [
+          "Cloudflare",
+          "AI кибератаки",
+          "REACT",
+          "киберсигурност",
+          "агентен AI",
+          "реакция при инциденти"
+        ],
+        "body": [
+          "Cloudflare съобщи, че обажданията към екипа ѝ за реакция при кибератаки са нараснали с около 3000% от 1 декември 2026 г. насам, тъй като хакерите все по-често прибягват до автономни AI инструменти за своите кампании — според публикация в блога на компанията, цитирана от Сара Перес от TechCrunch на 23 декември.",
+          "Компанията обяснява ръста с това, което нарича „агентни офанзивни фреймуърци“ — AI системи, които позволяват на атакуващите да автоматизират и драстично да ускорят атаки, изисквали преди ръчен труд: от преглеждане на дълги списъци с откраднати идентификационни данни до изпробване на множество техники за проникване, докато някоя не проработи.",
+          "Според Cloudflare различни заплахи, включително държавно спонсорирани групи, използват тези инструменти, като свързани с държави хакери все по-често насочват атаките си към правителствени системи. Компанията публикува анонимизиран разказ за реална атака, при която AI инструмент бързо преминава през различни техники, докато успее да проникне.",
+          "Според доклада AI атаките обикновено се насочват първо към най-слабо защитените системи на дадена организация — обикновено средите за тестване, разработка, подготовка и контрол на качеството, които често нямат строгия мониторинг, кръпки и контрол на достъпа, прилагани в основните производствени системи.",
+          "Cloudflare следи ръста чрез екипа си за реакция при инциденти REACT, стартиран през октомври 2025 г., който свързва засегнатите организации с опитни специалисти по сигурност, насочващи реакцията им. Компанията не разкрива колко клиенти ползват REACT, нито абсолютния брой обаждания, затова процентният ръст не може да се преведе в конкретни числа.",
+          "Cloudflare призова организациите да направят опис на всеки домейн, поддомейн и крайна точка на API — включително „сенчесто“ ИТ, стари домейни и други активи, свързани с публичния интернет — и да прилагат към непродукционните системи защита на производствено ниво или достъп с проверка на самоличността. Компанията не е отговорила веднага на запитването на TechCrunch за по-подробни данни за атаките."
+        ]
+      }
+    },
+    {
       "slug": "openai-eim1-daughter-agent-incident",
       "source": "Reuters",
       "sourceUrl": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",

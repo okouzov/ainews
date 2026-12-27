@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="A rising AI capability curve breaking through a human ceiling line, watched over by a federal agency building">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0c1226"/><stop offset="1" stop-color="#241a33"/>
+    </linearGradient>
+    <linearGradient id="curve" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5c6bcc"/><stop offset="1" stop-color="#f2b880"/>
+    </linearGradient>
+    <linearGradient id="col" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c7cdf0"/><stop offset="1" stop-color="#6f7bc0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <g stroke="#2c3763" stroke-width="1" opacity="0.7">
+    <line x1="80" y1="90" x2="80" y2="360"/><line x1="80" y1="360" x2="650" y2="360"/>
+  </g>
+  <line x1="80" y1="200" x2="650" y2="200" stroke="#8fa0d6" stroke-width="1.5" stroke-dasharray="6 6" opacity="0.8"/>
+  <text x="90" y="192" font-family="Georgia, serif" font-size="13" fill="#8fa0d6">human baseline</text>
+  <path d="M80 330 C 200 320, 280 260, 360 220 C 440 180, 500 150, 650 110" fill="none" stroke="url(#curve)" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="650" cy="110" r="7" fill="#ffd166"/>
+  <g transform="translate(600 60)">
+    <rect x="-10" y="130" width="130" height="150" fill="#171c35" opacity="0.001"/>
+    <rect x="18" y="200" width="10" height="90" fill="url(#col)"/>
+    <rect x="40" y="190" width="10" height="100" fill="url(#col)"/>
+    <rect x="62" y="195" width="10" height="95" fill="url(#col)"/>
+    <rect x="84" y="185" width="10" height="105" fill="url(#col)"/>
+    <polygon points="12,200 100,200 56,165" fill="#c7cdf0"/>
+    <rect x="8" y="290" width="100" height="10" fill="#9aa6d8"/>
+  </g>
+  <g transform="translate(700 95)">
+    <circle r="22" fill="#241a33" stroke="#ffd166" stroke-width="2"/>
+    <rect x="-3" y="-14" width="6" height="18" fill="#ffd166"/>
+    <rect x="-14" y="2" width="28" height="4" fill="#ffd166"/>
+  </g>
+  <text x="400" y="448" text-anchor="middle" font-family="Georgia, serif" font-size="25" letter-spacing="5" fill="#f0e2d6">A NEW AGENCY FOR AI</text>
+  <text x="400" y="477" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="4" fill="#8f86b8">ALTMAN SEEKS LIMITS ON CAPABILITY &#183; DEC 2026</text>
+</svg>

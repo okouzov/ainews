@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="A spiking attack graph breaking through a shield, representing a surge in AI driven cyberattacks">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1a0e14"/><stop offset="1" stop-color="#2e1420"/>
+    </linearGradient>
+    <linearGradient id="spike" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff7a59"/><stop offset="1" stop-color="#c23b3b"/>
+    </linearGradient>
+    <radialGradient id="shield" cx="0.5" cy="0.35" r="0.7">
+      <stop offset="0" stop-color="#3a2230"/><stop offset="1" stop-color="#1a0e14"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg2)"/>
+  <g transform="translate(400 250)">
+    <path d="M0 -150 L130 -110 L130 10 C130 110 70 165 0 190 C -70 165 -130 110 -130 10 L-130 -110 Z" fill="url(#shield)" stroke="#5a2f3f" stroke-width="2"/>
+  </g>
+  <g stroke="#5a3242" stroke-width="1" opacity="0.6">
+    <line x1="90" y1="400" x2="90" y2="130"/><line x1="90" y1="400" x2="700" y2="400"/>
+  </g>
+  <path d="M90 385 L160 382 L210 378 L260 370 L300 355 L330 250 L355 120 L380 330 L430 370 L500 375 L570 372 L650 368 L700 365" fill="none" stroke="url(#spike)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="355" cy="120" r="8" fill="#ffd166"/>
+  <g transform="translate(395 95)">
+    <text font-family="Georgia, serif" font-size="30" fill="#ffd166" font-weight="bold">+3,000%</text>
+  </g>
+  <g transform="translate(355 150)" opacity="0.9">
+    <circle r="5" fill="#ffb199"/>
+  </g>
+  <g transform="translate(140 150)" stroke="#ff9d80" stroke-width="2" fill="none" opacity="0.85">
+    <circle cx="0" cy="0" r="16"/>
+    <path d="M-16 0 a16 16 0 0 1 32 0"/>
+    <line x1="0" y1="-16" x2="0" y2="-26"/>
+    <line x1="0" y1="16" x2="0" y2="26"/>
+    <line x1="-16" y1="0" x2="-26" y2="0"/>
+    <line x1="16" y1="0" x2="26" y2="0"/>
+  </g>
+  <text x="400" y="448" text-anchor="middle" font-family="Georgia, serif" font-size="25" letter-spacing="5" fill="#f3dede">AI HACKING TAKES OFF</text>
+  <text x="400" y="477" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="4" fill="#c99aa6">CLOUDFLARE INCIDENT CALLS SURGE &#183; DEC 2026</text>
+</svg>
