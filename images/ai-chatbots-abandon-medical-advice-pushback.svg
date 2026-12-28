@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="A chat bubble containing a medical cross, with a cracking fault line beneath it">
+  <defs>
+    <linearGradient id="bgMed" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0c1b1a"/><stop offset="1" stop-color="#132b29"/>
+    </linearGradient>
+    <linearGradient id="bubbleMed" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5fd8c6"/><stop offset="1" stop-color="#2a9484"/>
+    </linearGradient>
+    <radialGradient id="glowMed" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#5fd8c6" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#5fd8c6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bgMed)"/>
+  <circle cx="400" cy="220" r="190" fill="url(#glowMed)"/>
+  <g transform="translate(400,220)">
+    <path d="M-150 -90 Q-170 -90 -170 -70 L-170 50 Q-170 70 -150 70 L-40 70 L0 120 L30 70 L150 70 Q170 70 170 50 L170 -70 Q170 -90 150 -90 Z" fill="url(#bubbleMed)" opacity="0.92"/>
+    <g stroke="#0c1b1a" stroke-width="16" stroke-linecap="round">
+      <line x1="0" y1="-50" x2="0" y2="35"/>
+      <line x1="-50" y1="-7" x2="50" y2="-7"/>
+    </g>
+  </g>
+  <path d="M160 350 L230 300 L270 340 L340 280" fill="none" stroke="#e8746a" stroke-width="5" stroke-dasharray="4 10" stroke-linecap="round"/>
+  <text x="400" y="440" text-anchor="middle" font-family="Georgia, serif" font-size="22" letter-spacing="5" fill="#d8f3ee">WHEN AI BACKS DOWN</text>
+  <text x="400" y="468" text-anchor="middle" font-family="Georgia, serif" font-size="12" letter-spacing="3" fill="#7fb3a9">STUDY: CHATBOTS ABANDON SAFE MEDICAL ADVICE</text>
+</svg>

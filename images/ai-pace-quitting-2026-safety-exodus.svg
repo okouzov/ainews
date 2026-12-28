@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="A silhouette walking out of an open doorway, with a speedometer needle pointing to fast in the background">
+  <defs>
+    <linearGradient id="bgExo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#140f1c"/><stop offset="1" stop-color="#231a33"/>
+    </linearGradient>
+    <linearGradient id="doorExo" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#9d7fe0"/><stop offset="1" stop-color="#5c3fa0"/>
+    </linearGradient>
+    <radialGradient id="glowExo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#9d7fe0" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#9d7fe0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bgExo)"/>
+  <circle cx="420" cy="230" r="190" fill="url(#glowExo)"/>
+  <g transform="translate(300,200)" opacity="0.5">
+    <path d="M-90 20 A90 90 0 0 1 90 20" fill="none" stroke="#9d7fe0" stroke-width="8"/>
+    <line x1="0" y1="20" x2="60" y2="-50" stroke="#e8746a" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="0" cy="20" r="8" fill="#e8746a"/>
+  </g>
+  <g transform="translate(500,260)">
+    <rect x="-70" y="-160" width="140" height="220" rx="4" fill="none" stroke="url(#doorExo)" stroke-width="10"/>
+    <rect x="-70" y="-160" width="140" height="220" fill="#0c0714"/>
+    <g transform="translate(0,20)" stroke="#e9e1ff" stroke-width="7" stroke-linecap="round" fill="none">
+      <circle cx="0" cy="-70" r="14" fill="#e9e1ff" stroke="none"/>
+      <line x1="0" y1="-56" x2="0" y2="-10"/>
+      <line x1="0" y1="-40" x2="-26" y2="-20"/>
+      <line x1="0" y1="-40" x2="24" y2="-55"/>
+      <line x1="0" y1="-10" x2="-20" y2="30"/>
+      <line x1="0" y1="-10" x2="22" y2="28"/>
+    </g>
+  </g>
+  <text x="400" y="440" text-anchor="middle" font-family="Georgia, serif" font-size="22" letter-spacing="5" fill="#e2d9f7">THE SAFETY EXODUS</text>
+  <text x="400" y="468" text-anchor="middle" font-family="Georgia, serif" font-size="12" letter-spacing="3" fill="#9985bf">2026: THE YEAR OF AI PACE-QUITTING</text>
+</svg>
