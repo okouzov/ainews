@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+<defs>
+<linearGradient id="bg3" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop offset="0%" stop-color="#0f2419"/>
+<stop offset="100%" stop-color="#193a26"/>
+</linearGradient>
+</defs>
+<rect width="800" height="500" fill="url(#bg3)"/>
+<rect x="500" y="150" width="220" height="220" rx="6" fill="#2e4a38" stroke="#6fae82" stroke-width="2"/>
+<g fill="#6fae82">
+<rect x="520" y="170" width="30" height="30"/>
+<rect x="560" y="170" width="30" height="30"/>
+<rect x="600" y="170" width="30" height="30"/>
+<rect x="520" y="210" width="30" height="30"/>
+<rect x="560" y="210" width="30" height="30"/>
+<rect x="600" y="210" width="30" height="30"/>
+<rect x="520" y="250" width="30" height="30"/>
+<rect x="560" y="250" width="30" height="30"/>
+<rect x="600" y="250" width="30" height="30"/>
+</g>
+<g transform="translate(260,260)">
+<circle r="80" fill="none" stroke="#f26d6d" stroke-width="10"/>
+<line x1="-55" y1="-55" x2="55" y2="55" stroke="#f26d6d" stroke-width="10"/>
+</g>
+<g fill="#cfe8d5" stroke="#cfe8d5" stroke-width="3">
+<line x1="150" y1="400" x2="370" y2="400"/>
+<line x1="170" y1="400" x2="170" y2="370"/>
+<line x1="230" y1="400" x2="230" y2="360"/>
+<line x1="290" y1="400" x2="290" y2="375"/>
+<line x1="350" y1="400" x2="350" y2="365"/>
+</g>
+<g font-family="Arial, sans-serif" fill="#ffffff">
+<text x="60" y="60" font-size="22" font-weight="bold">Europe vs Data Centres</text>
+</g>
+<text x="400" y="460" font-family="Arial, sans-serif" font-size="19" fill="#d7f0dd" text-anchor="middle">Citizens halted 70+ AI data-centre projects in 2026</text>
+</svg>

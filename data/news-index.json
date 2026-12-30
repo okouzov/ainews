@@ -1,6 +1,198 @@
 {
   "items": [
     {
+      "slug": "nvidia-2026-year-review-outlook-2027",
+      "source": "euronews.com",
+      "sourceUrl": "https://www.euronews.com/2026/12/27/nvidia-in-2026-ai-chip-breakthroughs-growing-competition-and-what-lies-ahead-in-2027",
+      "published": "2026-12-27",
+      "added": "2026-12-29",
+      "image": "images/nvidia-2026-year-review-outlook-2027.svg",
+      "en": {
+        "title": "Nvidia's 2026: Record Revenue, a Boardroom Scandal and a Harder 2027 Ahead",
+        "lead": "Nvidia closed out 2026 with record quarterly revenue and a new Rubin computing platform, but a chip-smuggling scandal involving CEO Jensen Huang and rising competition from its own customers have set up a tougher 2027.",
+        "keywords": [
+          "Nvidia",
+          "Jensen Huang",
+          "Rubin platform",
+          "AI chips",
+          "chip export controls",
+          "agentic AI"
+        ],
+        "body": [
+          "Nvidia is ending 2026 under growing regulatory scrutiny despite posting record quarterly revenue and unveiling its next-generation AI computing platform, according to a Euronews year-in-review published on 27 December. The company weathered a leadership crisis in November, when Jensen Huang resigned as chief executive and was then reinstated amid a suspected espionage scandal over the diversion of advanced AI chips to China. The affair has renewed Washington's push to tighten export controls, even as Nvidia faces growing competition from some of its biggest customers, which are building their own processors.",
+          "At CES in January, Huang unveiled Rubin, the successor to Nvidia's Blackwell architecture, combining processors, networking and storage to make training and running AI models more efficient. By November the company had begun shipping its Vera Rubin systems, with Google Cloud, Microsoft Azure and Oracle expected among the major cloud providers to adopt the technology. Nvidia reported quarterly revenue of $115.8 billion, up 103% year on year, with its data-centre business alone generating $107.6 billion.",
+          "Huang resigned on 12 November after revelations of extramarital affairs, including with a woman US officials suspected of working for Chinese intelligence; Beijing has denied any espionage. He was reinstated on 23 November with the backing of President Donald Trump, after Nvidia's board received assurances from senior US officials that his return posed no national security risk. At a Senate hearing on 3 December, Huang acknowledged that computers containing Nvidia's advanced chips had been smuggled overseas and pledged tighter security; shareholders are now pressing for more board accountability. Nvidia shares have fallen about 25% since the start of the year, according to Reuters.",
+          "On 20 December the Senate approved three bills giving Congress more oversight of chip exports, introducing tracking technology to prevent smuggling and deepening cooperation with allies on export restrictions; the House followed on 21 December. The legislation could also touch European suppliers such as Dutch chip-equipment maker ASML. Beijing responded the same day, vowing “resolute measures” to protect its sovereignty and its companies' interests.",
+          "Nvidia also pushed deeper into “physical AI” during 2026. In January it launched Alpamayo, a family of open models and simulation tools that let self-driving cars assess unfamiliar road situations rather than relying only on predefined rules. It is also developing Cosmos, a platform that recreates real-world environments digitally so developers can train and test robots and autonomous vehicles before deployment.",
+          "Looking to 2027, one of Nvidia's biggest challenges may come from its own customers: Microsoft, Meta and OpenAI are all developing in-house chips to cut their reliance on Nvidia hardware, and OpenAI unveiled its first custom chip with Broadcom in June. Oracle said in October it would offer Google's chips alongside Nvidia's from 2027. Nvidia is betting its Vera Rubin platform will anchor the next wave of agentic AI systems, with a Vera Rubin Ultra upgrade due in 2027 and a further architecture, Feynman, planned for 2028."
+        ]
+      },
+      "bg": {
+        "title": "Nvidia през 2026 г.: рекордни приходи, скандал в борда на директорите и по-трудна 2027 г. напред",
+        "lead": "Nvidia приключи 2026 г. с рекордни тримесечни приходи и нова изчислителна платформа Rubin, но скандал с контрабанда на чипове около изпълнителния директор Дженсън Хуанг и засилваща се конкуренция от собствените и клиенти очертават по-трудна 2027 г.",
+        "keywords": [
+          "Nvidia",
+          "Дженсън Хуанг",
+          "платформа Rubin",
+          "AI чипове",
+          "контрол на износа на чипове",
+          "агентен AI"
+        ],
+        "body": [
+          "Nvidia завършва 2026 г. под засилващ се регулаторен натиск, въпреки рекордните тримесечни приходи и представянето на новото и поколение изчислителна платформа за AI, според годишен преглед на Euronews, публикуван на 27 декември. Компанията премина през управленческа криза през ноември, когато Дженсън Хуанг подаде оставка като изпълнителен директор, а по-късно беше възстановен на поста сред заподозрян шпионски скандал, свързан с пренасочването на модерни AI чипове към Китай. Аферата поднови натиска на Вашингтон за по-строг контрол на износа, докато Nvidia едновременно се сблъсква с растяща конкуренция от някои от най-големите си клиенти, които разработват собствени процесори.",
+          "На CES през януари Хуанг представи Rubin — наследника на архитектурата Blackwell на Nvidia, който обединява процесори, мрежови и съхраняващи технологии, за да направи обучението и работата с AI модели по-ефективни. До ноември компанията вече беше започнала доставките на системите си Vera Rubin, като сред основните доставчици на облачни услуги, които се очаква да приемат технологията, са Google Cloud, Microsoft Azure и Oracle. Nvidia отчете тримесечни приходи от 115,8 милиарда долара — ръст от 103% на годишна база, като само бизнесът с центрове за данни е генерирал 107,6 милиарда долара.",
+          "Хуанг подаде оставка на 12 ноември след разкрития за извънбрачни връзки, включително с жена, за която американски служители подозират, че е работела за китайското разузнаване; Пекин отрече каквито и да било шпионски дейности. Той беше възстановен на поста на 23 ноември с подкрепата на президента Доналд Тръмп, след като бордът на Nvidia получи уверения от висши американски служители, че завръщането му не представлява риск за националната сигурност. На изслушване в Сената на 3 декември Хуанг призна, че компютри с модерните чипове на Nvidia са били контрабандно изнасяни в чужбина, и обеща по-строги мерки за сигурност; акционерите вече настояват за по-голяма отчетност на борда. Акциите на Nvidia са паднали с около 25% от началото на годината, съобщава Ройтерс.",
+          "На 20 декември Сенатът прие три законопроекта, които дават на Конгреса повече контрол върху износа на чипове, въвеждат технология за проследяване с цел предотвратяване на контрабандата и задълбочават сътрудничеството със съюзниците по ограниченията на износа; Камарата на представителите ги одобри на 21 декември. Законодателството може да засегне и европейски доставчици като холандския производител на оборудване за чипове ASML. Пекин реагира същия ден, обещавайки „решителни мерки“ за защита на суверенитета си и интересите на китайските компании.",
+          "През 2026 г. Nvidia задълбочи и усилията си в областта на „физическия AI“. През януари компанията пусна Alpamayo — семейство отворени модели и симулационни инструменти, които позволяват на самоуправляващите се автомобили сами да преценяват непознати пътни ситуации, вместо да разчитат единствено на предварително зададени правила. Тя разработва и Cosmos — платформа, която пресъздава реални среди в цифров вид, за да могат разработчиците да обучават и тестват роботи и автономни превозни средства, преди да ги внедрят.",
+          "В перспектива за 2027 г. едно от най-големите предизвикателства пред Nvidia може да дойде от самите й клиенти: Microsoft, Meta и OpenAI разработват собствени чипове, за да намалят зависимостта си от хардуера на Nvidia, а през юни OpenAI представи първия си специализиран чип, създаден съвместно с Broadcom. Oracle обяви през октомври, че от 2027 г. ще предлага и чиповете на Google наред с тези на Nvidia. Nvidia залага, че платформата й Vera Rubin ще бъде основа за следващата вълна от агентни AI системи, като надстройката Vera Rubin Ultra се очаква през 2027 г., а следващата архитектура, Feynman, е планирана за 2028 г."
+        ]
+      }
+    },
+    {
+      "slug": "europe-quantum-second-chance-ai-race",
+      "source": "euronews.com",
+      "sourceUrl": "https://www.euronews.com/2026/12/26/europe-lost-the-ai-race-can-quantum-be-its-second-chance",
+      "published": "2026-12-26",
+      "added": "2026-12-29",
+      "image": "images/europe-quantum-second-chance-ai-race.svg",
+      "en": {
+        "title": "Europe Lost the AI Race. Can Quantum Computing Be Its Second Chance?",
+        "lead": "With Europe trailing the US and China in artificial intelligence, EU officials are betting billions that quantum computing can give the bloc the technological lead it missed with AI.",
+        "keywords": [
+          "quantum computing",
+          "European Union",
+          "AI race",
+          "Quantum Act",
+          "tech sovereignty",
+          "AI investment gap"
+        ],
+        "body": [
+          "As tech leaders including Google's Sundar Pichai and Nvidia's Jensen Huang call quantum computing the next “big thing,” European officials see a chance to catch up with the US and China after falling behind in artificial intelligence, according to a Euronews report published on 26 December. Europe starts from a real base in quantum: one in three quantum companies worldwide is based there, and the bloc holds 44% of global quantum-computing patents, according to the EU Joint Research Centre.",
+          "The comparison with AI is a cautionary one. In 2016, Europe produced between 23% and 28% of the world's AI research papers and was home to pioneers such as DeepMind. A decade later, the European Commission says the bloc hosts under 8% of global AI computing capacity, attracts only 7-8% of global AI investment, and has produced just two frontier AI models, against 59 in the US and 35 in China. Italian MEP Brando Benifei, who led the European Parliament's work on the AI Act, argues the bloc's rules are necessary “to stop the interests and profits of a few from prevailing over the public interest.”",
+          "The scale gap is stark in money terms too. Research firm Dealroom's AI Hub estimates 2026 AI investment at $65 billion in Europe, against $1.1 trillion in the US and $80-120 billion in China. The Commission's special envoy for industrial AI, Jim Hagemann Snabe, submitted an industrial AI “blueprint” in November, warning: “We have to be honest about the starting point: so far, Europe is far behind in the development of AI.”",
+          "On quantum, Europe's public investment reached €8.6 billion cumulatively by 2025, ahead of the US's €5.3 billion but well behind China's €13.6 billion, European Commission figures show. Private investment tells a different story: Europe attracted just €1.1 billion in 2025, against €7 billion in the US, leaving it with only about 5% of global private quantum funding.",
+          "The EU wants quantum leadership by 2030 and expects the sector to be worth more than €155 billion globally by 2040; McKinsey puts quantum computing's potential economic value as high as $2.7 trillion worldwide by 2035. To close the private-funding gap, Brussels tabled a Quantum Act in November alongside a proposed Sovereign Tech Equity Fund, which aims to attract €6 of private money for every €1 of public funding, and a €234.3 billion European Competitiveness Fund due to start in January 2028.",
+          "Lawyers tracking the sector are cautiously optimistic but wary of repeating AI's mistakes. “Commercial dynamism is not the product of organisational structures alone; the challenge will be translating coordination into tangible outcomes,” said Clifford Chance's James Wong, pointing to the need for bigger capital pools and lower compliance costs. Colleague Alexander Kennedy added that “also critical to success is how quickly capital can be made available” — a reminder that Europe's quantum funds are still largely on paper."
+        ]
+      },
+      "bg": {
+        "title": "Европа изостана в надпреварата за AI. Може ли квантовите технологии да й дадат втори шанс?",
+        "lead": "Докато Европа изостава зад САЩ и Китай в областта на изкуствения интелект, служители на ЕС залагат милиарди на идеята, че квантовите изчисления могат да дадат на блока технологичното лидерство, което пропусна с AI.",
+        "keywords": [
+          "квантови изчисления",
+          "Европейски съюз",
+          "надпревара в AI",
+          "Законът за квантовите технологии",
+          "технологичен суверенитет",
+          "инвестиционна разлика в AI"
+        ],
+        "body": [
+          "Докато технологични лидери като изпълнителния директор на Google Сундар Пичаи и този на Nvidia Дженсън Хуанг наричат квантовите изчисления следващото „голямо нещо“, европейски служители виждат шанс да наваксат изоставането си от САЩ и Китай, след като изостанаха в областта на изкуствения интелект, според доклад на Euronews, публикуван на 26 декември. Европа тръгва от реална база в квантовата сфера: всяка трета квантова компания в света е базирана там, а блокът притежава 44% от патентите за квантови изчисления в света, сочат данни на Съвместния изследователски център на ЕС.",
+          "Сравнението с AI звучи като предупреждение. През 2016 г. Европа е произвеждала между 23% и 28% от научните публикации за AI в света и е била дом на пионери като DeepMind. Десетилетие по-късно, по данни на Европейската комисия, блокът разполага с под 8% от глобалния изчислителен капацитет за AI, привлича едва 7-8% от глобалните инвестиции в сектора и е създал само два водещи AI модела — срещу 59 в САЩ и 35 в Китай. Италианският евродепутат Брандо Бенифеи, който ръководи работата на Европейския парламент по Акта за изкуствения интелект, твърди, че правилата на блока са необходими, за да „попречат интересите и печалбите на малцина да надделеят над обществения интерес“.",
+          "Разликата в мащаба е осезаема и по отношение на парите. Изследователската компания Dealroom изчислява инвестициите в AI за 2026 г. на 65 милиарда долара за Европа, срещу 1,1 трилиона долара в САЩ и 80-120 милиарда долара в Китай. Специалният пратеник на Комисията за индустриален AI Джим Хагеман Снабе внесе през ноември „план“ за индустриален AI, като предупреди: „Трябва да сме честни относно изходната позиция: засега Европа изостава сериозно в развитието на AI.“",
+          "В квантовата сфера публичните инвестиции на Европа достигат кумулативно 8,6 милиарда евро до 2025 г. — пред 5,3-те милиарда евро на САЩ, но далеч зад 13,6-те милиарда евро на Китай, показват данни на Европейската комисия. Частните инвестиции обаче разказват друга история: Европа е привлякла едва 1,1 милиарда евро през 2025 г. срещу 7 милиарда долара в САЩ, с което разполага само с около 5% от глобалното частно финансиране за квантови технологии.",
+          "ЕС иска лидерство в квантовата сфера до 2030 г. и очаква секторът да струва над 155 милиарда евро в световен мащаб до 2040 г.; McKinsey оценява потенциалната икономическа стойност на квантовите изчисления до 2,7 трилиона долара в световен мащаб до 2035 г. За да попълни пропастта в частното финансиране, Брюксел внесе през ноември Закон за квантовите технологии, заедно с предложение за Фонд за суверен технологичен капитал, който цели да привлича по 6 евро частни средства за всяко евро публично финансиране, както и Европейски фонд за конкурентноспособност на стойност 234,3 милиарда евро, който трябва да заработи през януари 2028 г.",
+          "Юристи, следящи сектора, са предпазливо оптимистични, но внимават да не се повторят грешките от AI. „Търговският динамизъм не е продукт единствено на организационни структури — предизвикателството ще бъде превръщането на координацията в осезаеми резултати“, казва Джеймс Уонг от Clifford Chance, посочвайки нуждата от по-големи капиталови пулове и по-ниски разходи за съответствие с регулациите. Колегата му Александър Кенеди добавя, че „също толкова важно за успеха е колко бързо може да бъде осигурен капиталът“ — напомняне, че квантовите фондове на Европа все още съществуват главно на хартия."
+        ]
+      }
+    },
+    {
+      "slug": "europe-citizens-halt-data-centres-2026",
+      "source": "euronews.com",
+      "sourceUrl": "https://www.euronews.com/2026/12/26/meet-the-europeans-who-brought-data-centre-plans-to-a-halt-in-2026",
+      "published": "2026-12-26",
+      "added": "2026-12-29",
+      "image": "images/europe-citizens-halt-data-centres-2026.svg",
+      "en": {
+        "title": "How Ordinary Europeans Took On AI Data Centres — and Won — in 2026",
+        "lead": "From a French court ruling to a German petition with 432 signatures, grassroots campaigns across Europe halted or delayed more than 70 AI data-centre projects in 2026 alone.",
+        "keywords": [
+          "data centres",
+          "AI infrastructure",
+          "grassroots activism",
+          "environmental impact",
+          "Europe",
+          "energy use"
+        ],
+        "body": [
+          "2026 will be remembered as the year ordinary Europeans said no to AI data centres, according to a Euronews report published on 26 December. Concerns over the industry's energy, water and land use fuelled protests from Finland to Italy, and in several cases forced developers to pause or scrap their plans entirely. The European Data Centre Monitor recorded more than 70 projects rejected or restricted between January and April 2026 alone — more than in all of 2025 combined.",
+          "In Alixan, near Valence in France, the collective Assez DC Rovaltain challenged an AI supercomputer proposed by developer Sesterce. With only two months to find a lawyer and gather evidence, members worked with national groups including Friends of the Earth; a court in Grenoble suspended the construction permit on 10 July, ruling the project had skipped a required environmental impact assessment. A final judgment is not expected until late 2027 or early 2028.",
+          "In Finland, Google announced a €13 billion investment in September — its largest in Europe to date — only for regulators to order work stopped at two planned sites, in Muhos and Kajaani, within a month. The Finnish Association for Nature Conservation alleged Google had cleared more than 300 hectares of forest in Muhos without the environmental assessment required under Finnish law for clearances above 200 hectares, calling the apparent disregard for the rules “extremely rare.” Police are investigating, with findings expected in 2027.",
+          "In Travagliato, near Brescia in Italy, about 300 residents protested in July against a planned 120-megawatt facility that, according to Corriere della Sera, could have used as much electricity as 300,000 homes a year. Local groups cited water use and rising temperatures; the mayor opposed the project in August after developer East Gate failed to provide adequate environmental information, and the company withdrew its application by September.",
+          "In County Mayo, Ireland, a €1.5 billion, 29,000-square-metre facility approved in 2025 drew objections including from novelist Sally Rooney, who called it a “wasteful consumption of electricity.” Resident Colin Doyle's appeal succeeded in September when Ireland's planning authority ruled that developer Avaio Digital had not shown the local grid could support the 50-megawatt facility or that it matched national climate goals; Avaio closed its Irish subsidiary in December.",
+          "In Thuringia, Germany, a citizens' initiative led by Steffi Wiegand gathered 432 valid signatures in May against a data centre near Stockhausen that threatened 80 hectares of farmland and a cooling-air corridor into the city. The city council voted 19-16 in July to preserve the land, and the mayor withdrew his planning proposal — though officials say they have not ruled out hosting data centres elsewhere."
+        ]
+      },
+      "bg": {
+        "title": "Как обикновени европейци спряха AI центровете за данни — и победиха — през 2026 г.",
+        "lead": "От съдебно решение във Франция до петиция с 432 подписа в Германия, граждански инициативи в цяла Европа спряха или отложиха над 70 проекта за AI центрове за данни само през 2026 г.",
+        "keywords": [
+          "центрове за данни",
+          "AI инфраструктура",
+          "гражданска активност",
+          "въздействие върху околната среда",
+          "Европа",
+          "енергийна консумация"
+        ],
+        "body": [
+          "2026 г. ще се запомни като годината, в която обикновени европейци казаха „не“ на центровете за данни за AI, според доклад на Euronews, публикуван на 26 декември. Притесненията около консумацията на енергия, вода и земя от сектора подхраниха протести от Финландия до Италия, а в няколко случая принудиха разработчиците да спрат или изцяло да изоставят плановете си. Само между януари и април 2026 г. European Data Centre Monitor регистрира над 70 проекта, отхвърлени или ограничени — повече, отколкото през цялата 2025 г.",
+          "В Аликсан, близо до Валанс във Франция, сдружението Assez DC Rovaltain оспори планиран AI суперкомпютър на разработчика Sesterce. С едва два месеца на разположение, за да намерят адвокат и съберат доказателства, членовете на групата си сътрудничиха с национални организации като „Приятели на Земята“; съд в Гренобъл спря строителното разрешение на 10 юли, постановявайки, че проектът е пропуснал задължителната оценка за въздействие върху околната среда. Окончателно решение не се очаква преди края на 2027 г. или началото на 2028 г.",
+          "Във Финландия Google обяви през септември инвестиция от 13 милиарда евро — най-голямата му в Европа до момента — но само месец по-късно регулаторите наредиха спирането на строежа на два планирани обекта — в Мухос и Каяни. Финландската асоциация за опазване на природата твърди, че Google е разчистил над 300 хектара гора в Мухос без изискваната от финландското законодателство оценка за въздействие върху околната среда при разчистване над 200 хектара, като определи подобното пренебрегване на правилата като „изключително рядко“. Полицията разследва случая, като резултатите се очакват през 2027 г.",
+          "В Травалиато, близо до Бреша в Италия, около 300 жители протестираха през юли срещу планиран 120-мегаватов обект, който, по данни на „Кориере дела Сера“, би могъл да консумира толкова електроенергия, колкото 300 000 домакинства годишно. Местни групи посочиха потреблението на вода и покачването на температурите; кметът се противопостави на проекта през август, след като разработчикът East Gate не предостави достатъчно информация за въздействието върху околната среда, а компанията оттегли заявлението си до септември.",
+          "В графство Мейо, Ирландия, обект на стойност 1,5 милиарда евро с площ 29 000 квадратни метра, одобрен през 2025 г., предизвика възражения, включително от писателката Сали Руни, която го нарече „разточително потребление на електроенергия“. Жалбата на жителя Колин Дойл беше уважена през септември, когато ирландският орган по устройство на територията постанови, че разработчикът Avaio Digital не е доказал, че местната електроическа мрежа може да поддържи 50-мегаватовия обект, нито че той съответства на националните климатични цели; Avaio затвори ирландския си клон през декември.",
+          "В Тюрингия, Германия, гражданска инициатива, водена от Щефи Виганд, събра 432 валидни подписа през май срещу център за данни край Щокхаузен, който застрашваше 80 хектара земеделска земя и коридор, пренасящ хладен въздух към града. Общинският съвет гласува 19 на 16 през юли за запазване на земята, а кметът оттегли предложението си за строителство — въпреки това, властите заявяват, че не изключват центрове за данни на друго място."
+        ]
+      }
+    },
+    {
+      "slug": "ai-dollar-euro-parity-2027",
+      "source": "euronews.com",
+      "sourceUrl": "https://www.euronews.com/2026/12/26/the-ai-dollar-is-crushing-the-euro-could-parity-be-next-in-2027",
+      "published": "2026-12-26",
+      "added": "2026-12-29",
+      "image": "images/ai-dollar-euro-parity-2027.svg",
+      "en": {
+        "title": "The ‘AI Dollar’ Is Crushing the Euro. Could Parity Be Next in 2027?",
+        "lead": "The euro is set for its worst year since 2015, as America's AI investment boom and a widening rate gap drive a dollar rally that economists are calling the ‘AI dollar’.",
+        "keywords": [
+          "euro dollar exchange rate",
+          "AI dollar",
+          "Federal Reserve",
+          "European Central Bank",
+          "currency forecast",
+          "AI investment"
+        ],
+        "body": [
+          "The euro has survived a debt crisis, a pandemic and an energy shock — in 2026 its challenge is a revived US dollar, powered partly by America's AI investment boom, according to a Euronews report published on 26 December. The single currency fell below $1.07 on 16 December, touching $1.0662, its weakest level since March 2025, before recovering slightly to around $1.0704 by 22 December. Having traded above $1.20 in January, the euro is on track for its steepest annual fall since 2015. Deutsche Bank has dubbed the rally the ‘AI dollar’, tying it to the AI boom and foreign inflows into US assets.",
+          "Interest rates are only part of the story. The European Central Bank raised rates three times in 2026, lifting its deposit rate from 2% to 2.75%, while the Federal Reserve moved twice, to a range of 4% to 4.25% — and signalled two further hikes for 2027 even as most economists think the ECB is done. On 22 December, Germany's two-year yield stood near 3.09% against roughly 4.86% in the US, a gap of almost 1.8 percentage points pulling capital toward dollar assets.",
+          "Growth is diverging even faster. US GDP grew at an annualised 4.3% in the third quarter, with AI-related investment in computers, equipment and software contributing roughly a third of that figure. The eurozone grew just 0.4% on the quarter — about 1.6% annualised — meaning the US economy is expanding nearly three times faster, and has outgrown the eurozone for 15 consecutive quarters since early 2023.",
+          "Capital flows reflect the gap. In 2025, foreign investors bought a net $740 billion of US shares and $428 billion of Treasuries, US Treasury data show; in the first ten months of 2026 they added a further $314 billion in shares and $341 billion in Treasuries. Foreigners now hold about $24.8 trillion in US equities. Deutsche Bank's George Saravelos compared the dynamic to the dotcom era, when the dollar kept climbing for more than a year after US shares peaked, warning this time the turn “could come faster” because equity money moves out more quickly.",
+          "None of the major banks surveyed by Euronews puts euro-dollar parity — last seen in 2022 — as its central 2027 forecast, but they diverge sharply on direction. J.P. Morgan is the most bearish, seeing $1.05 by the end of 2027, with risk centred on France's spring presidential election. Deutsche Bank expects around $1.08 through mid-2027 before a recovery to $1.15, while UBS forecasts $1.16 — rising to $1.20 if the AI boom turns to bust. Ebury strategist Roman Ziruk struck a more optimistic note, saying the bank remains “cautiously bullish on the euro” after what it views as an overdone sell-off.",
+          "The scenario that would put parity back on the table, analysts say, is simple: continued US growth outpacing Europe's, combined with sustained foreign appetite for US assets. Bank of America's Paul Ciana said a decisive dollar breakout could open the way toward levels last seen in September 2022, when the euro traded near 96 cents — adding that “in this scenario, euro is very vulnerable.”"
+        ]
+      },
+      "bg": {
+        "title": "„АИ доларът“ смазва еврото. Възможен ли е паритетът през 2027 г.?",
+        "lead": "Еврото е на път да отбележи най-лошата си година от 2015 г. насам, тъй като бумът на инвестициите в AI в САЩ и разширяващата се лихвена разлика движат доларово покачване, което икономистите наричат „АИ доларът“.",
+        "keywords": [
+          "обменен курс евро-долар",
+          "AI доларът",
+          "Федерален резерв",
+          "Европейска централна банка",
+          "валутна прогноза",
+          "инвестиции в AI"
+        ],
+        "body": [
+          "Еврото преживя длъжна криза, пандемия и енергиен шок — през 2026 г. неговото изпитание е възраденият се долар, захранван отчасти от бума в инвестициите в AI в САЩ, според доклад на Euronews, публикуван на 26 декември. Единната валута падна под 1,07 долара на 16 декември, достигайки 1,0662 долара — най-ниското си ниво от март 2025 г., преди леко да се възстанови до около 1,0704 долара до 22 декември. След като през януари се търгуваше над 1,20 долара, еврото е на път да отбележи най-рязкия си годишен спад от 2015 г. насам. Deutsche Bank нарече това покачване „АИ доларът“, свързвайки го с бума на AI и притока на чужди капитали към американски активи.",
+          "Лихвените проценти обясняват само част от картината. Европейската централна банка повиши лихвите три пъти през 2026 г., като вдигна депозитния си лихвен процент от 2% на 2,75%, докато Федералният резерв направи две повишения до диапазон от 4% до 4,25% — и сигнализира още две за 2027 г., докато повечетото икономисти смятат, че ЕЦБ вече е приключила със повишаванията. На 22 декември доходността по двугодишните германски облигации беше около 3,09% срещу приблизително 4,86% в САЩ — разлика от почти 1,8 процентни пункта, която тегли капиталите към доларовите активи.",
+          "Разликата в растежа е още по-рязка. БВП на САЩ е нараснал с анюализирани 4,3% през третото тримесечие, като свързаните с AI инвестиции в компютри, оборудване и софтуер допринасят за около една трета от този резултат. Еврозоната е израснала едва 0,4% на тримесечна база — около 1,6% анюализирано — тоест американската икономика расте почти три пъти по-бързо и изпреварва еврозоната вече 15 поредни тримесечия от началото на 2023 г.",
+          "Капиталовите потоци отразяват тази разлика. През 2025 г. чуждестранни инвеститори са купили нетно американски акции за 740 милиарда долара и държавни облигации за 428 милиарда долара, показват данни на американското Министерство на финансите; през първите десет месеца на 2026 г. те са добавили още 314 милиарда долара в акции и 341 милиарда долара в облигации. Чужденците вече държат американски акции на стойност около 24,8 трилиона долара. Джордж Саравелос от Deutsche Bank сравни динамиката с епохата на дотком балона, когато доларът продължи да расте повече от година след върха на американските акции, предупреждавайки, че този път обратът „може да дойде по-бързо“, защото капиталът в акции се изтегля по-бързо.",
+          "Нито една от големите банки, анкетирани от Euronews, не посочва паритет между еврото и долара — невиждан от 2022 г. — като основен сценарий за 2027 г., но мненията за посоката се разминават силно. J.P. Morgan е най-песимистична — очаква 1,05 долара до края на 2027 г., като основният риск се съсредоточава върху президентските избори във Франция през пролетта. Deutsche Bank очаква около 1,08 долара до средата на 2027 г., следвано от възстановяване до 1,15 долара, докато UBS прогнозира 1,16 долара — с възможност за покачване до 1,20 долара, ако бумът на AI прерасне в срив. Стратегът на Ebury Роман Зирук беше по-оптимистично настроен, като заяви, че банката остава „предпазливо позитивна за еврото“ след разпродажба, която според нея е била прекалена.",
+          "Сценарията, който би върнал паритета отново на дневен ред, според анализаторите, е прост: продължаващ растеж на САЩ, изпреварващ този на Европа, съчетан с траен чуждестранен апетит към американски активи. Пол Чиана от Bank of America каза, че решителен пробив на долара нагоре би могъл да отвори пътя към нива, невиждани от септември 2022 г., когато еврото се търгуваше около 96 цента — добавяйки, че „при този сценарий еврото е много уязвимо“."
+        ]
+      }
+    },
+    {
       "slug": "north-korea-ai-crypto-hacks-facestealer",
       "source": "techcrunch.com",
       "sourceUrl": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",

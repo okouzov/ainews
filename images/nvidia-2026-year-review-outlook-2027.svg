@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+<defs>
+<linearGradient id="bg1" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop offset="0%" stop-color="#0b1d0f"/>
+<stop offset="100%" stop-color="#132b17"/>
+</linearGradient>
+<linearGradient id="chip1" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop offset="0%" stop-color="#76b900"/>
+<stop offset="100%" stop-color="#3f6b00"/>
+</linearGradient>
+</defs>
+<rect width="800" height="500" fill="url(#bg1)"/>
+<g stroke="#2a4a2f" stroke-width="2" opacity="0.6">
+<line x1="0" y1="90" x2="800" y2="90"/>
+<line x1="0" y1="410" x2="800" y2="410"/>
+<line x1="120" y1="0" x2="120" y2="500"/>
+<line x1="680" y1="0" x2="680" y2="500"/>
+</g>
+<rect x="300" y="170" width="200" height="160" rx="14" fill="url(#chip1)" stroke="#9fe000" stroke-width="3"/>
+<g stroke="#9fe000" stroke-width="4">
+<line x1="260" y1="200" x2="300" y2="200"/>
+<line x1="260" y1="230" x2="300" y2="230"/>
+<line x1="260" y1="260" x2="300" y2="260"/>
+<line x1="260" y1="290" x2="300" y2="290"/>
+<line x1="500" y1="200" x2="540" y2="200"/>
+<line x1="500" y1="230" x2="540" y2="230"/>
+<line x1="500" y1="260" x2="540" y2="260"/>
+<line x1="500" y1="290" x2="540" y2="290"/>
+<line x1="340" y1="130" x2="340" y2="170"/>
+<line x1="380" y1="130" x2="380" y2="170"/>
+<line x1="420" y1="130" x2="420" y2="170"/>
+<line x1="460" y1="130" x2="460" y2="170"/>
+<line x1="340" y1="330" x2="340" y2="370"/>
+<line x1="380" y1="330" x2="380" y2="370"/>
+<line x1="420" y1="330" x2="420" y2="370"/>
+<line x1="460" y1="330" x2="460" y2="370"/>
+</g>
+<text x="400" y="258" font-family="Arial, sans-serif" font-size="30" font-weight="bold" fill="#eafccc" text-anchor="middle">RUBIN</text>
+<g font-family="Arial, sans-serif" fill="#cfe8a8">
+<text x="60" y="60" font-size="22" font-weight="bold" fill="#ffffff">Nvidia 2026</text>
+<text x="60" y="60" font-size="22" font-weight="bold" fill="#ffffff" opacity="0"> </text>
+</g>
+<text x="400" y="460" font-family="Arial, sans-serif" font-size="20" fill="#dff2bd" text-anchor="middle">Record revenue, a boardroom scandal, a harder 2027</text>
+</svg>
