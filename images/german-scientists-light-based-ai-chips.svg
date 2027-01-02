@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="A beam of light entering a photonic chip and splitting into data channels">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0c1226"/><stop offset="1" stop-color="#241a33"/>
+    </linearGradient>
+    <linearGradient id="g6a" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#6fdcc0"/>
+    </linearGradient>
+
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect x="250" y="210" width="300" height="90" rx="10" fill="#151d38" stroke="#3a4a7a" stroke-width="2"/>
+  <line x1="120" y1="255" x2="260" y2="255" stroke="url(#g6a)" stroke-width="6"/>
+  <line x1="540" y1="235" x2="680" y2="235" stroke="url(#g6a)" stroke-width="6"/>
+  <line x1="540" y1="275" x2="680" y2="275" stroke="url(#g6a)" stroke-width="6"/>
+  <circle cx="120" cy="255" r="10" fill="#ffffff"/>
+  <circle cx="680" cy="235" r="8" fill="#6fdcc0"/>
+  <circle cx="680" cy="275" r="8" fill="#6fdcc0"/>
+  <text x="400" y="262" text-anchor="middle" font-family="monospace" font-size="14" fill="#c7cdf0">PHOTONIC CHIP</text>
+
+  <text x="400" y="448" text-anchor="middle" font-family="Georgia, serif" font-size="25" letter-spacing="5" fill="#f0e2d6">COMPUTING WITH LIGHT</text>
+  <text x="400" y="477" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="3" fill="#8f86b8">MAX PLANCK INSTITUTE & HEIDELBERG</text>
+</svg>

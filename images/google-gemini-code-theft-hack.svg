@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="A code window beside a warning shield representing a stolen-code security breach">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0c1226"/><stop offset="1" stop-color="#241a33"/>
+    </linearGradient>
+    <linearGradient id="g3a" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6fdcc0"/><stop offset="1" stop-color="#2c8a72"/>
+    </linearGradient>
+
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <g opacity="0.5" stroke="#3a4a7a" stroke-width="1">
+    <line x1="120" y1="120" x2="680" y2="120"/><line x1="120" y1="170" x2="680" y2="170"/>
+    <line x1="120" y1="220" x2="680" y2="220"/><line x1="120" y1="270" x2="560" y2="270"/>
+  </g>
+  <rect x="120" y="100" width="560" height="200" rx="10" fill="#151d38" stroke="url(#g3a)" stroke-width="2"/>
+  <path d="M560 260 L640 220 L700 260 L700 340 L640 380 L560 340 Z" fill="#1a2140" stroke="#ff6b6b" stroke-width="3"/>
+  <path d="M610 290 L635 315 L675 265" stroke="#ff6b6b" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="400" y="145" font-family="monospace" font-size="14" fill="#6fdcc0">def gemini_4_carbon():</text>
+  <text x="400" y="195" font-family="monospace" font-size="14" fill="#8fa0d6">  weights = load()</text>
+  <text x="400" y="245" font-family="monospace" font-size="14" fill="#c7cdf0">  return model</text>
+
+  <text x="400" y="448" text-anchor="middle" font-family="Georgia, serif" font-size="25" letter-spacing="5" fill="#f0e2d6">CODE BREACH</text>
+  <text x="400" y="477" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="3" fill="#8f86b8">GOOGLE GEMINI TESTING ENVIRONMENT</text>
+</svg>

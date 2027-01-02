@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="A strange curve plotted on axes representing an unfamiliar AI-generated mathematical proof">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0c1226"/><stop offset="1" stop-color="#241a33"/>
+    </linearGradient>
+    <linearGradient id="g5a" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffd166"/><stop offset="1" stop-color="#cc785c"/>
+    </linearGradient>
+
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <g stroke="#3a4a7a" stroke-width="1" opacity="0.5">
+    <line x1="100" y1="400" x2="700" y2="400"/><line x1="100" y1="100" x2="100" y2="400"/>
+  </g>
+  <path d="M100 380 C 220 340, 260 150, 340 260 S 460 120, 520 300 S 640 160, 700 220" stroke="url(#g5a)" stroke-width="4" fill="none"/>
+  <text x="250" y="180" font-family="Georgia, serif" font-size="30" fill="#8fa0d6" opacity="0.8">&#950;(s)</text>
+  <text x="520" y="260" font-family="Georgia, serif" font-size="26" fill="#c7cdf0" opacity="0.8">&#8734;</text>
+  <text x="400" y="150" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#f0e2d6" opacity="0.7">RIEMANN</text>
+
+  <text x="400" y="448" text-anchor="middle" font-family="Georgia, serif" font-size="25" letter-spacing="5" fill="#f0e2d6">STRANGE NEW PROOFS</text>
+  <text x="400" y="477" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="3" fill="#8f86b8">AI AGENTS TACKLE THE RIEMANN HYPOTHESIS</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="A cracked shield being patched with code brackets">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c1226"/><stop offset="1" stop-color="#2a1b36"/></linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#f2777a" stop-opacity="0.4"/><stop offset="1" stop-color="#f2777a" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <circle cx="400" cy="230" r="180" fill="url(#glow)"/>
+  <path d="M400 90 L520 130 L520 250 Q520 340 400 390 Q280 340 280 250 L280 130 Z" fill="none" stroke="#a9b6e8" stroke-width="6"/>
+  <path d="M400 90 L400 390" stroke="#2c3763" stroke-width="2" opacity="0.6"/>
+  <path d="M350 150 L410 230 L370 230 L430 320" fill="none" stroke="#f2777a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="Georgia, serif" font-size="34" fill="#76e3a4" opacity="0.85">
+    <text x="190" y="200">&lt;/&gt;</text>
+    <text x="560" y="300">&lt;/&gt;</text>
+  </g>
+  <text x="400" y="452" text-anchor="middle" font-family="Georgia, serif" font-size="24" letter-spacing="6" fill="#f0e2d6">PATCH OR PANIC</text>
+  <text x="400" y="478" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="5" fill="#8f86b8">AI CODE, NEW VULNERABILITIES</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Diverging lines: falling use cost, rising build cost">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c1226"/><stop offset="1" stop-color="#2a1b36"/></linearGradient>
+    <linearGradient id="down" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#76e3a4"/><stop offset="1" stop-color="#bdf5d6"/></linearGradient>
+    <linearGradient id="up" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f2777a"/><stop offset="1" stop-color="#ffb0a8"/></linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <g stroke="#2c3763" stroke-width="1" opacity="0.7">
+    <line x1="110" y1="80" x2="110" y2="380"/><line x1="110" y1="380" x2="700" y2="380"/>
+    <line x1="110" y1="160" x2="700" y2="160" opacity="0.4"/><line x1="110" y1="240" x2="700" y2="240" opacity="0.4"/><line x1="110" y1="320" x2="700" y2="320" opacity="0.4"/>
+  </g>
+  <polyline points="130,180 260,220 390,260 520,300 650,330" fill="none" stroke="url(#down)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="130,320 260,280 390,235 520,180 650,120" fill="none" stroke="url(#up)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="655" y="345" font-family="Georgia, serif" font-size="14" fill="#76e3a4">USE</text>
+  <text x="655" y="105" font-family="Georgia, serif" font-size="14" fill="#f2777a">BUILD</text>
+  <text x="400" y="450" text-anchor="middle" font-family="Georgia, serif" font-size="24" letter-spacing="6" fill="#f0e2d6">AI ECONOMICS, 2027</text>
+  <text x="400" y="477" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="5" fill="#8f86b8">CHEAPER TO USE &#183; PRICIER TO BUILD</text>
+</svg>

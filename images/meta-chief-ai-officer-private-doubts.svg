@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="A bright public mask and a shadowed private face">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c1226"/><stop offset="1" stop-color="#2a1b36"/></linearGradient>
+    <radialGradient id="glowA" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#ffd166" stop-opacity="0.5"/><stop offset="1" stop-color="#ffd166" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glowB" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#7d8cf0" stop-opacity="0.45"/><stop offset="1" stop-color="#7d8cf0" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <circle cx="230" cy="190" r="150" fill="url(#glowA)"/>
+  <circle cx="560" cy="210" r="150" fill="url(#glowB)"/>
+  <g stroke="#2c3763" stroke-width="1" opacity="0.6"><line x1="400" y1="60" x2="400" y2="400"/></g>
+  <circle cx="230" cy="190" r="86" fill="none" stroke="#ffd166" stroke-width="5"/>
+  <path d="M190 170 q40 -26 80 0" fill="none" stroke="#ffd166" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="200" cy="165" r="6" fill="#ffd166"/><circle cx="262" cy="165" r="6" fill="#ffd166"/>
+  <circle cx="560" cy="210" r="86" fill="none" stroke="#a9b6e8" stroke-width="5" stroke-dasharray="4 8"/>
+  <path d="M520 235 q40 22 80 0" fill="none" stroke="#a9b6e8" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="530" cy="190" r="6" fill="#a9b6e8"/><circle cx="592" cy="190" r="6" fill="#a9b6e8"/>
+  <text x="230" y="312" text-anchor="middle" font-family="Georgia, serif" font-size="15" letter-spacing="4" fill="#ffd166">PUBLIC</text>
+  <text x="560" y="332" text-anchor="middle" font-family="Georgia, serif" font-size="15" letter-spacing="4" fill="#a9b6e8">PRIVATE</text>
+  <text x="400" y="448" text-anchor="middle" font-family="Georgia, serif" font-size="24" letter-spacing="6" fill="#f0e2d6">META&#8217;S AI CHIEF</text>
+  <text x="400" y="477" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="5" fill="#8f86b8">TWO STORIES, ONE EXECUTIVE</text>
+</svg>

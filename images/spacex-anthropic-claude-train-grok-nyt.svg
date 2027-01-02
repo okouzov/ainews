@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="A rocket beside a robot face, symbolizing SpaceX and the Grok chatbot">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0c1226"/><stop offset="1" stop-color="#241a33"/>
+    </linearGradient>
+    <linearGradient id="g2a" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8fa0d6"/><stop offset="1" stop-color="#3a2f66"/>
+    </linearGradient>
+    <linearGradient id="g2b" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff6b6b"/><stop offset="1" stop-color="#cc785c"/>
+    </linearGradient>
+
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <path d="M150 420 L260 200 L310 420 Z" fill="url(#g2a)" opacity="0.9"/>
+  <rect x="245" y="150" width="30" height="50" fill="#e8e2f5"/>
+  <circle cx="260" cy="130" r="22" fill="#e8e2f5"/>
+  <path d="M150 420 Q260 460 370 420" stroke="#ffd166" stroke-width="3" fill="none" opacity="0.7"/>
+  <g transform="translate(470 150)">
+    <circle cx="90" cy="90" r="90" fill="#1a2140" stroke="url(#g2b)" stroke-width="5"/>
+    <path d="M45 120 L75 70 L100 95 L135 50" stroke="#ffd166" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="560" y="100" text-anchor="middle" font-family="Georgia, serif" font-size="16" fill="#c7cdf0">GROK</text>
+  <text x="260" y="115" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#c7cdf0">CLAUDE</text>
+
+  <text x="400" y="448" text-anchor="middle" font-family="Georgia, serif" font-size="25" letter-spacing="5" fill="#f0e2d6">ROCKET, ROBOT, RIVALRY</text>
+  <text x="400" y="477" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="3" fill="#8f86b8">SPACEX, ANTHROPIC AND GROK</text>
+</svg>

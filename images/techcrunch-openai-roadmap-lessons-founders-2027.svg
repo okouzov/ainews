@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Five numbered circles over a rising line chart representing startup lessons">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0c1226"/><stop offset="1" stop-color="#241a33"/>
+    </linearGradient>
+    <linearGradient id="g1a" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f2b880"/><stop offset="1" stop-color="#cc785c"/>
+    </linearGradient>
+    <linearGradient id="g1b" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a9b6e8"/><stop offset="1" stop-color="#5c6bcc"/>
+    </linearGradient>
+
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <g stroke="#2c3763" stroke-width="1" opacity="0.6">
+    <line x1="90" y1="90" x2="90" y2="380"/><line x1="90" y1="380" x2="720" y2="380"/>
+  </g>
+  <circle cx="220" cy="220" r="70" fill="url(#g1b)" opacity="0.9"/>
+  <circle cx="400" cy="170" r="55" fill="url(#g1a)" opacity="0.9"/>
+  <circle cx="580" cy="240" r="85" fill="url(#g1b)" opacity="0.85"/>
+  <path d="M90 380 L210 300 L330 330 L450 250 L570 290 L690 210" stroke="#ffd166" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <text x="220" y="225" text-anchor="middle" font-family="Georgia, serif" font-size="30" fill="#0c1226">1</text>
+  <text x="400" y="178" text-anchor="middle" font-family="Georgia, serif" font-size="26" fill="#0c1226">2</text>
+  <text x="580" y="248" text-anchor="middle" font-family="Georgia, serif" font-size="34" fill="#0c1226">5</text>
+
+  <text x="400" y="448" text-anchor="middle" font-family="Georgia, serif" font-size="25" letter-spacing="5" fill="#f0e2d6">FIVE LESSONS FOR 2027</text>
+  <text x="400" y="477" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="3" fill="#8f86b8">AI FOUNDERS & THE FRONTIER LABS</text>
+</svg>

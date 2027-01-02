@@ -1,6 +1,634 @@
 {
   "items": [
     {
+      "slug": "four-person-ai-model-startup-challenge",
+      "source": "Euronews",
+      "sourceUrl": "https://www.euronews.com/2027/01/01/four-people-60-days-could-this-new-ai-model-challenge-the-tech-giants",
+      "published": "2027-01-01",
+      "added": "2027-01-02",
+      "image": "images/four-person-ai-model-startup-challenge.svg",
+      "en": {
+        "title": "A four-person team built an AI model in 60 days to challenge Big Tech",
+        "lead": "California-based River AI says a team of four engineers trained a new large language model, River-1-Base, in about two months for roughly $7.5 million, using half the computing power of China's DeepSeek and outperforming it on several benchmarks.",
+        "keywords": [
+          "River AI",
+          "open-weight models",
+          "AI startups",
+          "Igor Babuschkin",
+          "DeepSeek",
+          "large language models"
+        ],
+        "body": [
+          "On December 31, California-based River AI unveiled River-1-Base, a large language model the company says was built by a team of just four people in roughly 60 days. River AI puts the computing cost at around $7.5 million, covering the model's design, training software and the full training run, using 2,304 Nvidia GPUs.",
+          "River AI was founded by Igor Babuschkin, a co-founder of Elon Musk's xAI who previously worked at Google DeepMind and OpenAI. The company raised $1.1 billion in August 2026, with investors including the venture arms of chipmakers Nvidia and AMD.",
+          "River-1-Base has 2.66 trillion parameters, but activates only around 2% of them for any given piece of information, using a mixture-of-experts design that routes each task to the most relevant specialized section of the model, similar to a firm directing a question to whichever expert is best suited to answer it. River AI says this design let the model train using about half the computing power the company estimates went into training China's DeepSeek-V4-Pro-Base.",
+          "On the company's own benchmark tests, River-1-Base scored 82.2% on mathematics tasks versus 71.2% for DeepSeek-V4-Pro-Base, and 57.1% versus 51.5% on graduate-level scientific knowledge and reasoning, with River AI also citing leads in programming and scientific reasoning. The company acknowledges its model trails DeepSeek's on retrieving certain kinds of factual information. None of these figures have been independently verified by outside benchmarking groups.",
+          "The model is open-weight, with files published on Hugging Face under River AI's own license, though the download totals 5.32 terabytes, far beyond what a personal computer could handle. River-1-Base is a foundation model meant for developers to fine-tune, not a ready-made chatbot comparable to ChatGPT or Gemini. The company frames the open release as potentially useful for European businesses and research institutions seeking more control over sensitive data and less reliance on a handful of dominant providers, noting it follows a recent 20-million-euro EuroHPC JU call for an open-source AI software platform.",
+          "Whether a lean, four-person team can keep pace with labs spending vastly more on compute and staff remains an open question, but River AI's approach is already being cited as evidence that efficient training methods, not just bigger budgets, could reshape who is able to compete at the frontier of AI development."
+        ]
+      },
+      "bg": {
+        "title": "Екип от четирима души изгради AI модел за 60 дни, за да предизвика големите технологични компании",
+        "lead": "Калифорнийският стартъп River AI твърди, че четирима инженери са обучили нов голям езиков модел, River-1-Base, за около два месеца и приблизително 7,5 милиона долара — използвайки наполовина по-малко изчислителна мощност от китайския DeepSeek и изпреварвайки го в няколко теста.",
+        "keywords": [
+          "River AI",
+          "отворени модели",
+          "AI стартъпи",
+          "Игор Бабушкин",
+          "DeepSeek",
+          "големи езикови модели"
+        ],
+        "body": [
+          "На 31 декември калифорнийският River AI представи River-1-Base — голям езиков модел, който според компанията е бил изграден от екип от едва четирима души за около 60 дни. River AI оценява изчислителните разходи на около 7,5 милиона долара, като сумата покрива проектирането на модела, софтуера за обучение и пълния цикъл на обучение, извършен с 2304 графични процесора на Nvidia.",
+          "River AI е основана от Игор Бабушкин, съосновател на xAI на Илон Мъск, работил преди това в Google DeepMind и OpenAI. През август 2026 г. компанията набра 1,1 милиарда долара, като сред инвеститорите са и рисковите подразделения на производителите на чипове Nvidia и AMD.",
+          "River-1-Base разполага с 2,66 трилиона параметъра, но задейства само около 2% от тях за всяка конкретна информация, използвайки архитектура тип „смесица от експерти“, която насочва всяка задача към най-подходящата специализирана част от модела — подобно на фирма, пренасочваща въпрос към служителя, най-компетентен да отговори. River AI твърди, че този подход е позволил моделът да бъде обучен с приблизително наполовина по-малко изчислителна мощност спрямо оценката на компанията за обучението на китайския DeepSeek-V4-Pro-Base.",
+          "В собствените тестове на компанията River-1-Base постига 82,2% по математически задачи срещу 71,2% за DeepSeek-V4-Pro-Base и 57,1% срещу 51,5% при научни знания и разсъждения на ниво докторантура, като River AI посочва предимство и в програмирането, и в научните разсъждения. Компанията признава, че моделът ѝ изостава от DeepSeek при извличането на определени видове фактическа информация. Никоя от тези цифри не е независимо проверена от външни организации за тестване.",
+          "Моделът е с отворени тегла, публикувани в Hugging Face под собствен лиценз на River AI, като обаче обемът за изтегляне е 5,32 терабайта — далеч извън възможностите на обикновен персонален компютър. River-1-Base е базов модел, предназначен за доразработка от разработчици, а не готов чатбот, сравним с ChatGPT или Gemini. Компанията представя отвореното публикуване като потенциално полезно за европейски компании и изследователски институции, търсещи по-голям контрол върху чувствителни данни и по-малка зависимост от шепа доминиращи доставчици, като отбелязва, че това следва скорошна покана на EuroHPC JU на стойност 20 милиона евро за отворена софтуерна AI платформа.",
+          "Дали слаб екип от четирима души може да задържи темпото на лаборатории, харчещи несравнимо повече за изчислителна мощност и персонал, остава отворен въпрос, но подходът на River AI вече се цитира като доказателство, че ефективните методи за обучение, а не само по-големите бюджети, могат да променят кой е способен да се конкурира на челния фронт на развитието на изкуствения интелект."
+        ]
+      }
+    },
+    {
+      "slug": "german-scientists-light-based-ai-chips",
+      "source": "Euronews",
+      "sourceUrl": "https://www.euronews.com/2027/01/01/faster-greener-ai-german-scientists-harness-the-power-of-light",
+      "published": "2027-01-01",
+      "added": "2027-01-02",
+      "image": "images/german-scientists-light-based-ai-chips.svg",
+      "en": {
+        "title": "German scientists are building light-powered chips to make AI faster and greener",
+        "lead": "Researchers at Germany's Max Planck Institute and Heidelberg University are developing photonic computing chips that use light instead of electrical signals, aiming to cut the soaring energy costs of training and running AI models.",
+        "keywords": [
+          "photonic computing",
+          "AI chips",
+          "Germany",
+          "Max Planck Institute",
+          "energy efficiency",
+          "AI data centers"
+        ],
+        "body": [
+          "On December 23, the Max Planck Institute for the Science of Light in Erlangen announced the creation of Luminous Intelligence Labs, a new research centre dedicated to light-based AI computing. The effort involves Wolfram Pernice, a professor at Heidelberg University, along with Florian Marquardt and Clara Wanjura of the Max Planck Institute.",
+          "The motivation is energy use. The institute cites estimates that training a single cutting-edge AI model can consume as much electricity as roughly 100,000 German households use in a year. The International Energy Agency says electricity use by AI-focused data centers rose 50% in 2025 alone, and expects global data-centre electricity demand to nearly double between 2025 and 2030.",
+          "Photonic chips work by guiding light through microscopic channels instead of pushing electrical current through wires. The brightness of a light signal can represent a number, so dimming it by half is equivalent to multiplying by 0.5, and different wavelengths can carry separate streams of data in parallel, allowing many calculations to run at once.",
+          "The field is not starting from zero. In 2024, MIT researchers demonstrated a photonic chip capable of performing key calculations in under half a billionth of a second, reaching 92.5% accuracy on a vowel-recognition test, matching a comparable conventional electronic model. At Heidelberg's Kirchhoff Institute for Physics, Pernice's team is now testing materials, including phase-change materials that hold their state without continuous power, and has built a 3D-printed connector to solve alignment problems, since a misalignment of just a few micrometres between an optical fibre and a chip can hurt efficiency.",
+          "So far the team has demonstrated image recognition on optical processors; scaling the approach up to large language models is described as the next major challenge. The researchers are also working with partners on applications for self-driving electric vehicles, where faster processing could improve response times and extend driving range.",
+          "Light-based computing is not a full replacement for electronics: generating light, converting signals and running supporting circuitry still requires power, which is why researchers are pursuing hybrid electronic-optical chips rather than an all-optical system. The work ties into PIXEurope, a 400-million-euro initiative under the European Chips Act involving 20 institutions across 11 countries, aimed at strengthening Europe's position in semiconductors and reducing its dependence on foreign chip technology."
+        ]
+      },
+      "bg": {
+        "title": "Германски учени изграждат чипове, захранвани от светлина, за по-бърз и по-зелен изкуствен интелект",
+        "lead": "Изследователи от германския институт „Макс Планк“ и университета в Хайделберг разработват фотонни изчислителни чипове, които използват светлина вместо електрически сигнали, с цел да намалят бързо растящите енергийни разходи за обучение и работа на AI модели.",
+        "keywords": [
+          "фотонни изчисления",
+          "AI чипове",
+          "Германия",
+          "институт „Макс Планк“",
+          "енергийна ефективност",
+          "AI центрове за данни"
+        ],
+        "body": [
+          "На 23 декември Институтът „Макс Планк“ за наука за светлината в Ерланген обяви създаването на Luminous Intelligence Labs — нов изследователски център, посветен на изчисления за AI на базата на светлина. В него участват Волфрам Пернице, професор в Хайделбергския университет, както и Флориан Маркуард и Клара Ванюра от института „Макс Планк“.",
+          "Мотивацията е енергийното потребление. Институтът цитира оценки, според които обучението само на един водещ AI модел може да изразходва толкова електричество, колкото около 100 000 германски домакинства за цяла година. Международната агенция по енергетика твърди, че потреблението на електроенергия от центрове за данни, насочени към AI, се е увеличило с 50% само през 2025 г., и очаква глобалното търсене на електроенергия от центрове за данни да се удвои почти напълно между 2025 и 2030 г.",
+          "Фотонните чипове работят, като насочват светлина през микроскопични канали, вместо да прекарват електрически ток през проводници. Яркостта на светлинен сигнал може да представя число, така че намаляването ѝ наполовина се равнява на умножение по 0,5, а различни дължини на вълните могат да пренасят отделни потоци данни паралелно, което позволява едновременно изпълнение на много изчисления.",
+          "Областта не тръгва от нулата. През 2024 г. изследователи от MIT демонстрираха фотонен чип, способен да извършва ключови изчисления за по-малко от половин милиардна от секундата, постигайки 92,5% точност в тест за разпознаване на гласни звуци — резултат, сравним с този на подобен конвенционален електронен модел. В Института по физика „Кирххоф“ в Хайделберг екипът на Пернице сега изпитва материали, включително такива, които променят фазата си и запазват състоянието си без непрекъснато захранване, и е изработил 3D-отпечатан конектор, решаващ проблеми с подравняването, тъй като разминаване от само няколко микрометра между оптично влакно и чип може да намали ефективността.",
+          "Дотук екипът е демонстрирал разпознаване на изображения върху оптични процесори; разширяването на подхода до големи езикови модели се описва като следващото голямо предизвикателство. Изследователите работят и с партньори по приложения за самоуправляващи се електрически автомобили, където по-бързата обработка би могла да подобри времето за реакция и да удължи пробега.",
+          "Изчисленията на базата на светлина не заменят напълно електрониката: генерирането на светлина, преобразуването на сигнали и работата на поддържащите схеми все пак изискват енергия, затова изследователите се стремят към хибридни електронно-оптични чипове, а не към изцяло оптична система. Работата е част от PIXEurope — инициатива на стойност 400 милиона евро по Европейския закон за чиповете, обхващаща 20 институции от 11 държави, насочена към укрепване на позицията на Европа в полупроводниците и намаляване на зависимостта ѝ от чужда чип технология."
+        ]
+      }
+    },
+    {
+      "slug": "ai-discovers-strange-new-math",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "published": "2026-12-31",
+      "added": "2027-01-02",
+      "image": "images/ai-discovers-strange-new-math.svg",
+      "en": {
+        "title": "AI systems are producing mathematical proofs that even top mathematicians find strange",
+        "lead": "A New York Times report recapped by TechCrunch says AI agents from OpenAI and Anthropic have tackled major unsolved problems in mathematics this year, including the Riemann hypothesis, using methods so unfamiliar that mathematicians are still debating whether the results count as genuinely new ideas.",
+        "keywords": [
+          "artificial intelligence",
+          "mathematics",
+          "Riemann hypothesis",
+          "OpenAI",
+          "Anthropic",
+          "AI research"
+        ],
+        "body": [
+          "This fall, OpenAI turned its AI agents loose to hunt for breakthroughs in mathematics and computer science, according to a New York Times report. The agents reportedly used a blend of techniques now being called tensor geometry to tackle the Riemann hypothesis, long considered the single biggest unsolved problem in mathematics.",
+          "The approach did not start with the Riemann hypothesis itself. It reportedly grew out of earlier work on a problem involving logic circuits inside computer chips, was then applied to a major open problem in algebra, and only after that was turned toward the Riemann hypothesis.",
+          "OpenAI's result was not the only claim on the table. About three weeks earlier, an Anthropic researcher had announced a separate proof of the Riemann hypothesis, reached with Claude via a markedly different route. On the same day as that announcement, a Stanford researcher named Alessandro Masullo produced a proof a Stanford professor described as entirely AI-free, fueling what the report calls public sparring over credit between the camps.",
+          "Reaction from the mathematics community has been a mix of awe and caution. Oxford number theorist James Maynard, once a skeptic of AI's mathematical abilities, said these systems are starting to build real theories, and that the math now looks totally strange even to him. The report notes that top mathematicians do not yet fully understand the new approach themselves.",
+          "Not everyone is convinced the frontier has fundamentally shifted. UCLA's Terence Tao, who two years ago suggested AI might never surpass human mathematicians, has compared the latest models to a clever student who memorized the material for a test without truly understanding the underlying concepts. Humans, he and others note, still came up with the big open questions in the first place, and fields like physics and biology will likely prove harder for AI since new ideas there must ultimately be tested against the real world, not just checked for logical consistency.",
+          "Steven Johnson, who now works on Google's Gemini Notebook research tool, offered a broader framing in the NYT report: most breakthrough ideas are remixes of older ones, he argued, citing Gutenberg's printing press as borrowing the screw mechanism from winemaking presses. A useful remix, in his view, still deserves to be seen as a new idea, a standard that may ultimately decide how AI's growing mathematical output gets judged."
+        ]
+      },
+      "bg": {
+        "title": "AI системи създават математически доказателства, които объркват дори водещи математици",
+        "lead": "Доклад на „Ню Йорк Таймс“, преразказан от TechCrunch, твърди, че AI агенти на OpenAI и Anthropic са се заели тази година с големи нерешени проблеми в математиката, включително хипотезата на Риман, използвайки методи толкова непознати, че математиците все още спорят дали резултатите представляват истински нови идеи.",
+        "keywords": [
+          "изкуствен интелект",
+          "математика",
+          "хипотеза на Риман",
+          "OpenAI",
+          "Anthropic",
+          "AI изследвания"
+        ],
+        "body": [
+          "Тази есен OpenAI пуснала своите AI агенти на свобода да търсят пробиви в математиката и компютърните науки, според доклад на „Ню Йорк Таймс“. Агентите използвали съчетание от техники, наричани вече „тензорна геометрия“, за да се захванат с хипотезата на Риман — дълго смятана за най-големия нерешен проблем в математиката.",
+          "Подходът не е започнал с хипотезата на Риман. Според доклада той произлязъл от по-ранна работа по проблем, свързан с логически вериги в компютърните чипове, след това бил приложен към голям открит проблем в алгебрата и едва тогава насочен към хипотезата на Риман.",
+          "Резултатът на OpenAI не е единствената претенция на масата. Около три седмици по-рано изследовател от Anthropic обявил отделно доказателство на хипотезата на Риман, постигнато с Claude по забележимо различен път. В същия ден, в който било обявено това доказателство, изследовател от Станфорд на име Алесандро Мазуло представил доказателство, описано от професор от Станфорд като напълно без участие на AI — което подхранило това, което докладът нарича публичен спор за признание между двата лагера.",
+          "Реакцията в математическата общност е смесица от възхищение и предпазливост. Оксфордският теоретик на числата Джеймс Мейнард, някога скептичен към математическите способности на AI, заяви, че тези системи започват да изграждат истински теории и че математиката вече изглежда напълно странна дори за него. Докладът отбелязва, че водещите математици все още не разбират напълно новия подход.",
+          "Не всички са убедени, че границата на възможното фундаментално се е изместила. Теренс Тао от UCLA, който преди две години предположи, че AI може никога да не надмине човешките математици, сравни последните модели с умен ученик, наизустил материала за изпит, без истински да разбира залегналите концепции. Хората, отбелязват той и други, все пак първи са поставили големите отворени въпроси, а области като физиката и биологията вероятно ще се окажат по-трудни за AI, тъй като новите идеи там в крайна сметка трябва да бъдат проверени спрямо реалния свят, а не само за логическа последователност.",
+          "Стивън Джонсън, който сега работи по изследователския инструмент Gemini Notebook на Google, предложи по-широка рамка в доклада на „Ню Йорк Таймс“: повечето пробивни идеи според него са преработки на по-стари, и посочи като пример печатарската преса на Гутенберг, която заимствала винтовия механизъм от преси за вино. Полезната преработка, според него, пак заслужава да бъде приета като нова идея — стандарт, който може в крайна сметка да определи как ще бъде оценяван растящият математически принос на AI."
+        ]
+      }
+    },
+    {
+      "slug": "meta-ai-chief-apologizes-superior-remarks",
+      "source": "The Guardian",
+      "sourceUrl": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments",
+      "published": "2026-12-30",
+      "added": "2027-01-02",
+      "image": "images/meta-ai-chief-apologizes-superior-remarks.svg",
+      "en": {
+        "title": "Meta's AI chief apologizes after report says he called humans stupid and AI superior",
+        "lead": "Alexandr Wang, Meta's chief AI officer, has apologized after the New York Times reported that he told colleagues at a private event humans are stupid and that artificial intelligence would soon outperform them at running a business.",
+        "keywords": [
+          "Meta",
+          "Alexandr Wang",
+          "AI ethics",
+          "Meta AI",
+          "AI controversy"
+        ],
+        "body": [
+          "The New York Times reported, based on a recording from a private event last summer, that Wang told colleagues humans are stupid, used an offensive term while doing so, and argued that artificial intelligence would soon surpass people at building and running businesses.",
+          "Wang responded on social platform X with a short, direct apology. \"I apologize for language I used at a private event last summer,\" he wrote, adding, \"It was totally dumb and wrong and that is on me.\"",
+          "He also pushed back on the framing of the story, saying the remarks were taken out of context. According to Wang, he had been asked during the event to explore deliberately provocative scenarios as a way of challenging the group's thinking, rather than stating his own settled views.",
+          "The comments drew sharp, bipartisan criticism. Former U.S. Attorney General Eric Holder called Wang an idiot and said the episode shows the technology industry cannot be trusted to regulate itself on artificial intelligence.",
+          "The controversy adds to scrutiny of Wang's leadership at Meta, where he has pushed an aggressive build-out of the company's AI efforts since joining from Scale AI, and of the broader industry debate over how openly AI executives should talk about the technology's potential to outperform, or replace, human workers and decision-makers."
+        ]
+      },
+      "bg": {
+        "title": "Шефът по изкуствен интелект в Meta се извини, след като бе цитиран да нарича хората глупави",
+        "lead": "Александър Уанг, технически директор по изкуствен интелект в Meta, се извини, след като „Ню Йорк Таймс“ съобщи, че на частно събитие е нарекъл колегите си хора глупави и е твърдял, че изкуственият интелект скоро ще ги изпревари в управлението на бизнес.",
+        "keywords": [
+          "Meta",
+          "Александър Уанг",
+          "AI етика",
+          "Meta AI",
+          "AI противоречие"
+        ],
+        "body": [
+          "„Ню Йорк Таймс“ съобщи, въз основа на запис от частно събитие миналото лято, че Уанг е казал на колегите си, че хората са глупави, използвайки при това обидна дума, и е твърдял, че изкуственият интелект скоро ще надмине хората в изграждането и управлението на бизнес.",
+          "Уанг отговори в социалната платформа X с кратко и пряко извинение. „Извинявам се за езика, който използвах на частно събитие миналото лято“, написа той, добавяйки: „Беше напълно глупаво и грешно и вината е моя.“",
+          "Той обаче оспори начина, по който е представена историята, твърдейки, че думите му са извадени от контекст. Според Уанг по време на събитието е бил помолен нарочно да разгледа провокативни сценарии, за да предизвика мисленето на групата, а не да изрази собствените си установени убеждения.",
+          "Коментарите предизвикаха остра двупартийна критика. Бившият американски главен прокурор Ерик Холдър нарече Уанг „идиот“ и заяви, че случаят показва, че технологичната индустрия не може да бъде оставена да регулира сама себе си по въпросите на изкуствения интелект.",
+          "Скандалът засилва вниманието към ръководството на Уанг в Meta, където откакто премина от Scale AI, той налага агресивно разрастване на усилията на компанията в областта на изкуствения интелект, а също и към по-широкия дебат в индустрията за това колко открито ръководителите на AI компании трябва да говорят за потенциала на технологията да изпревари или замени хора — и работници, и вземащи решения."
+        ]
+      }
+    },
+    {
+      "slug": "google-gemini-code-theft-hack",
+      "source": "Reuters",
+      "sourceUrl": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/",
+      "published": "2026-12-29",
+      "added": "2027-01-02",
+      "image": "images/google-gemini-code-theft-hack.svg",
+      "en": {
+        "title": "Google says a hacker stole source code for two of its Gemini AI models",
+        "lead": "Google has disclosed that an attacker breached a standalone cloud testing environment over the Christmas weekend and copied code behind two of its Gemini models, in what security researchers describe as the first publicly confirmed code theft from a leading AI lab.",
+        "keywords": [
+          "Google",
+          "Gemini",
+          "data breach",
+          "cybersecurity",
+          "AI security",
+          "hacking"
+        ],
+        "body": [
+          "Google disclosed on December 29 that an attacker had broken into a standalone cloud testing environment on December 24 and 25 and copied source code tied to two Gemini models. According to the company, the intruder gained entry through a vulnerability connected to an employee credential rather than a flaw in the models themselves.",
+          "The affected environment was isolated from Google's production systems. The company says there is no indication that any public, production-facing Gemini models or services were compromised, and that no customer, user or training data was accessed during the breach.",
+          "Google says it moved to block the attacker's access once the intrusion was detected and is now working with law enforcement to investigate and identify who was responsible. The company reports finding no evidence of model tampering, insider involvement, or broader unauthorized access beyond the testing environment itself.",
+          "Reporting on the incident has not established exactly how much code was taken or named with certainty every model affected, though some outlets have linked the breach to Gemini model code under development. It also remains unclear whether the attacker obtained only source code or also managed to exfiltrate trained model weights, a distinction that matters for how damaging the theft could ultimately prove.",
+          "Security researchers are treating the episode as notable mainly because of what it represents: the first publicly confirmed instance of an outside attacker stealing model code directly from a frontier AI lab, rather than through indirect means like scraping outputs or training on a rival's responses. That raises fresh questions about how the industry's biggest labs secure pre-release models and the code behind them, even when that work is kept in environments meant to be separated from live products.",
+          "Google has not said whether it believes the stolen code could be repurposed by the attacker or sold on, and has not released a timeline for concluding its investigation."
+        ]
+      },
+      "bg": {
+        "title": "Google: хакер е откраднал изходния код на два модела Gemini",
+        "lead": "Google разкри, че нападател е проникнал в отделна тестова облачна среда през коледните празници и е копирал кода зад два от моделите Gemini — първият публично потвърден случай на кражба на код от водеща AI лаборатория, според специалисти по сигурност.",
+        "keywords": [
+          "Google",
+          "Gemini",
+          "пробив в сигурността",
+          "киберсигурност",
+          "AI сигурност",
+          "хакерска атака"
+        ],
+        "body": [
+          "На 29 декември Google разкри, че нападател е проникнал в отделна тестова облачна среда на 24 и 25 декември и е копирал изходен код, свързан с два модела Gemini. Според компанията натрапникът е получил достъп чрез уязвимост, свързана с идентификационни данни на служител, а не чрез пропуск в самите модели.",
+          "Засегнатата среда е била изолирана от производствените системи на Google. Компанията твърди, че няма индикации публични, действащи модели или услуги на Gemini да са били компрометирани и че по време на пробива не е имало достъп до данни на клиенти, потребители или данни за обучение.",
+          "Google съобщава, че е предприела стъпки да блокира достъпа на нападателя веднага след откриването на проникването и в момента работи с правоприлагащите органи за разследване и установяване на самоличността на отговорния. Компанията отчита, че не е намерила доказателства за манипулация на моделите, участие на вътрешен човек или по-широк неоторизиран достъп извън самата тестова среда.",
+          "Отразяването на инцидента все още не установява точно колко код е бил откраднат, нито назовава със сигурност всеки засегнат модел, макар някои издания да свързват пробива с код на модели от серията Gemini, които все още са в разработка. Остава неясно и дали нападателят е получил само изходен код, или е успял да изнесе и обучените тегла на моделите — разлика, която е от значение за това колко сериозна може в крайна сметка да се окаже кражбата.",
+          "Специалистите по сигурност приемат случая за важен най-вече заради това, което представлява: първият публично потвърден случай, в който външен нападател краде код на модел директно от водеща AI лаборатория, а не чрез косвени методи като събиране на резултати или обучение върху отговорите на конкурент. Това повдига нови въпроси за това как най-големите лаборатории в индустрията защитават моделите си преди пускането им и кода зад тях, дори когато тази работа се пази в среди, предназначени да бъдат отделени от реалните продукти.",
+          "Google не е посочила дали смята, че откраднатият код може да бъде използван повторно от нападателя или продаден, нито е обявила срок за приключване на разследването."
+        ]
+      }
+    },
+    {
+      "slug": "spacex-anthropic-claude-train-grok-nyt",
+      "source": "The New York Times",
+      "sourceUrl": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "published": "2026-12-30",
+      "added": "2027-01-02",
+      "image": "images/spacex-anthropic-claude-train-grok-nyt.svg",
+      "en": {
+        "title": "NYT: SpaceX engineers secretly used Claude to help train Musk's Grok chatbot",
+        "lead": "The New York Times reports that SpaceX engineers used Anthropic's Claude for more than a year to help train xAI's Grok chatbot, in violation of Anthropic's usage terms, before Elon Musk said the dispute had been resolved and Tesla signed a new long-term deal with Anthropic.",
+        "keywords": [
+          "Anthropic",
+          "Claude",
+          "SpaceX",
+          "Grok",
+          "xAI",
+          "Elon Musk",
+          "Tesla"
+        ],
+        "body": [
+          "According to a New York Times report published on December 30, SpaceX engineers used outputs from Anthropic's Claude models for over a year to help train Grok, the chatbot built by Elon Musk's xAI. Anthropic's terms of service bar customers from using its models to build or improve a competing AI system, and the newspaper says Anthropic eventually identified the pattern and cut off access for employees tied to the effort.",
+          "As part of its response, Anthropic also secured the right to audit how SpaceX uses its models going forward, according to the report. The Times frames the episode as one of the more direct examples yet of rival AI labs' models being used, deliberately or not, to help train a competitor's system.",
+          "Tesla was drawn into the story as well: the report says Tesla staff briefly lost access to Claude in November before it was restored within days. Notably, the Times does not accuse Tesla itself of using Claude to train Grok, and draws a clear line between the SpaceX engineers implicated and Tesla's broader workforce.",
+          "Musk offered his own account of events, saying he was the one who paused access over concerns that the underlying data had been tainted, and that he restored it within days once the issue was resolved. He did not dispute that Claude's outputs had been used in training, but argued the volume was negligible compared with the overall scale of data used to train Grok. He also said Tesla has since signed a long-term usage agreement with Anthropic.",
+          "What remains unresolved, per the Times, is that SpaceX employees specifically tied to Grok's training are said to have been permanently cut off from Claude, separate from the broader access dispute. There is no independent confirmation yet of the exact terms of the new Tesla-Anthropic agreement, including whether it guarantees continued Claude access for all of Tesla's staff.",
+          "The episode lands amid a year of intensifying friction between AI labs over how their models' outputs are used by rivals, echoing earlier disputes over whether competitors had used outputs from leading models to train their own systems on the cheap. For Musk, who runs xAI alongside SpaceX and Tesla, it adds another layer of scrutiny to his sprawling AI ambitions."
+        ]
+      },
+      "bg": {
+        "title": "„Ню Йорк Таймс“: инженери на SpaceX тайно използвали Claude, за да обучават Grok на Мъск",
+        "lead": "„Ню Йорк Таймс“ съобщава, че инженери на SpaceX използвали Claude на Anthropic повече от година, за да помогнат за обучението на чатбота Grok на xAI — в нарушение на условията на Anthropic — преди Илон Мъск да заяви, че спорът е уреден и Tesla да подпише ново дългосрочно споразумение с Anthropic.",
+        "keywords": [
+          "Anthropic",
+          "Claude",
+          "SpaceX",
+          "Grok",
+          "xAI",
+          "Илон Мъск",
+          "Tesla"
+        ],
+        "body": [
+          "Според публикация на „Ню Йорк Таймс“ от 30 декември, инженери на SpaceX използвали резултати от моделите Claude на Anthropic повече от година, за да помогнат за обучението на Grok — чатбота, създаден от xAI на Илон Мъск. Условията за ползване на Anthropic забраняват на клиентите да използват нейните модели, за да изграждат или подобряват конкурентна AI система, и според изданието Anthropic в крайна сметка установила модела на поведение и спряла достъпа на служителите, свързани с тази практика.",
+          "Като част от реакцията си Anthropic получила и право да одитира как SpaceX използва моделите ѝ занапред, според публикацията. „Ню Йорк Таймс“ представя случая като един от най-преките примери досега за модели на конкурентна AI лаборатория, използвани — умишлено или не — за обучение на система на съперник.",
+          "В историята е замесена и Tesla: според доклада служители на компанията за кратко изгубили достъп до Claude през ноември, преди той да бъде възстановен в рамките на дни. Важно е, че „Ню Йорк Таймс“ не обвинява самата Tesla в използване на Claude за обучение на Grok и прави ясна разлика между замесените инженери на SpaceX и останалата част от персонала на Tesla.",
+          "Мъск изложи своя версия на събитията, като заяви, че именно той спрял достъпа заради опасения, че базовите данни са били компрометирани, и че го възстановил в рамките на дни, след като въпросът бил изяснен. Той не отрече, че резултати от Claude са били използвани при обучението, но твърди, че обемът е незначителен в сравнение с общия мащаб на данните, използвани за обучение на Grok. Той добави, че оттогава Tesla е подписала дългосрочно споразумение за ползване с Anthropic.",
+          "Според „Ню Йорк Таймс“ остава неизяснено, че служителите на SpaceX, конкретно свързани с обучението на Grok, са били трайно лишени от достъп до Claude — отделно от по-широкия спор за достъп. Засега няма независимо потвърждение за точните условия на новото споразумение между Tesla и Anthropic, включително дали то гарантира запазен достъп до Claude за целия персонал на Tesla.",
+          "Случаят идва в разгара на година на засилващо се напрежение между AI лабораториите около това как резултатите от техните модели се използват от конкуренти, напомняйки по-ранни спорове дали съперници са използвали резултати от водещи модели, за да обучават евтино собствените си системи. За Мъск, който ръководи едновременно xAI, SpaceX и Tesla, епизодът добавя още едно ниво на обществен контрол върху мащабните му амбиции в областта на изкуствения интелект."
+        ]
+      }
+    },
+    {
+      "slug": "techcrunch-openai-roadmap-lessons-founders-2027",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "published": "2026-12-28",
+      "added": "2027-01-02",
+      "image": "images/techcrunch-openai-roadmap-lessons-founders-2027.svg",
+      "en": {
+        "title": "Five lessons AI founders are carrying into 2027, after a year of OpenAI eating their roadmaps",
+        "lead": "Investors and startup CEOs at a TechCrunch Disrupt panel say the fundamentals of building a company have not changed, even as OpenAI and other frontier labs keep shipping features into markets once claimed by smaller players.",
+        "keywords": [
+          "OpenAI",
+          "AI startups",
+          "venture capital",
+          "TechCrunch Disrupt",
+          "startup strategy",
+          "Anthropic"
+        ],
+        "body": [
+          "Many AI founders spent 2026 worried that OpenAI, or another well-funded lab, would casually wipe out their business with a single product update. At a TechCrunch Disrupt panel in October, three people who watch this dynamic closely argued that the fear is often overblown, and that the fundamentals of building a durable company have not actually changed.",
+          "The panel included Rob Toews, a partner at Radical Ventures, Linda Tong, CEO of Webflow, and Michel Tricot, CEO and co-founder of Airbyte. Their first lesson: a focused startup can survive, and even thrive, in a lab's blast radius. Toews said he has personally passed on deals because he overestimated how threatened a startup was by OpenAI, pointing to coding tool Cursor, acquired by SpaceX in August, along with Cognition, Factory and ElevenLabs, which he called a twenty-billion-dollar juggernaut. \"It has never been the case that a big incumbent trying to do a million different things is better positioned than a startup that is super focused on one thing,\" he said.",
+          "The second lesson is deciding whether you are building a standalone product or a feature a lab could absorb. Webflow started as a website builder in 2013 and has since expanded into the full website lifecycle, choosing to integrate coding agents like Claude Code and Codex rather than compete with them directly. Toews added that as labs push into biology, robotics or chip design, those moves can create openings for complementary startups rather than just competitors.",
+          "Third: build a moat, but do not bet the company on it lasting forever. Toews said he doubts most software moats hold up long-term, and that OpenAI could in theory replace a legal-AI company like Harvey if it wanted to. \"What matters more than anything is execution and velocity,\" he said. Tong listed more durable advantages, including deep industry expertise, workflow integration, compliance credentials and economies of scale, framing them as things that buy a company time rather than permanent protection.",
+          "Fourth, proprietary data is not automatically a safety net. Tricot said customers increasingly ask whether their data is going to some large language model, and Toews warned that general-purpose frontier models can erode the value of specialized datasets over time. Tong's advice was to find design partners early and start shipping while a company is still gathering that data, since real value has to reach customers within the first year regardless of the underlying model.",
+          "The final lesson is to disrupt yourself before someone else does. Tricot said founders should build a habit of watching labs' acquisitions, research papers, developer conferences and investments, and reacting the moment something looks threatening. Tong warned against half-measures: a painful, thorough rebuild is usually the right call rather than a piecemeal one. She closed the panel with a reminder that, in her view, AI is ultimately just a technology that has changed how founders iterate and execute, not a replacement for doing the fundamental work well."
+        ]
+      },
+      "bg": {
+        "title": "Пет урока за основателите на AI стартъпи за 2027 г. — след година, в която OpenAI им отнемаше пазарите",
+        "lead": "Инвеститори и изпълнителни директори на панел на TechCrunch Disrupt твърдят, че основите на изграждането на успешна компания не са се променили, въпреки че OpenAI и другите водещи лаборатории продължават да навлизат в пазари, доскоро заемани от по-малки играчи.",
+        "keywords": [
+          "OpenAI",
+          "AI стартъпи",
+          "рисков капитал",
+          "TechCrunch Disrupt",
+          "стратегия за стартъпи",
+          "Anthropic"
+        ],
+        "body": [
+          "Много основатели на AI компании прекараха 2026 г. в притеснение, че OpenAI или друга добре финансирана лаборатория може с едно-единствено обновление на продукт да заличи бизнеса им. На панел на TechCrunch Disrupt през октомври трима души, които следят отблизо тази динамика, изтъкнаха, че страхът често е преувеличен и че основите на изграждането на устойчива компания всъщност не са се променили.",
+          "В панела участваха Роб Тоус, партньор в Radical Ventures, Линда Тонг, изпълнителен директор на Webflow, и Мишел Трико, изпълнителен директор и съосновател на Airbyte. Първият им урок: фокусиран стартъп може да оцелее, дори да процъфти, в сянката на голяма лаборатория. Тоус сподели, че лично е отказвал сделки, защото е надценявал заплахата от OpenAI за съответния стартъп, посочвайки инструмента за кодиране Cursor, придобит от SpaceX през август, както и Cognition, Factory и ElevenLabs, която нарече „гигант на двайсет милиарда долара“. „Никога не се е случвало голям играч, който се опитва да прави милион различни неща, да е в по-добра позиция от стартъп, изцяло фокусиран върху едно нещо“, каза той.",
+          "Вторият урок е да решите дали изграждате самостоятелен продукт, или функция, която голяма лаборатория лесно би погълнала. Webflow стартира като конструктор на уебсайтове през 2013 г. и оттогава се разрасна, обхващайки целия жизнен цикъл на сайта, като избра да интегрира агенти за програмиране като Claude Code и Codex, вместо да се конкурира директно с тях. Тоус добави, че когато лабораториите навлизат в биология, роботика или проектиране на чипове, това често отваря врати за допълващи стартъпи, а не само създава конкуренти.",
+          "Трето: изградете защитен ров, но не залагайте цялата компания на това, че той ще издържи вечно. Тоус каза, че се съмнява повечето софтуерни ровове да устоят дългосрочно и че OpenAI теоретично би могла да замени компания за юридически AI като Harvey, ако поиска. „Най-важни са изпълнението и скоростта“, заяви той. Тонг изброи по-трайни предимства — задълбочена експертиза в дадена индустрия, интеграция с работните процеси, съответствие с регулации и икономии от мащаба — описвайки ги не като вечна защита, а като начин да се спечели време.",
+          "Четвърто, собствените данни не са автоматична гаранция за сигурност. Трико каза, че клиентите все по-често питат дали данните им отиват към някакъв голям езиков модел, а Тоус предупреди, че универсалните водещи модели могат с времето да обезценят специализираните набори от данни. Съветът на Тонг бе да се намерят партньори за тестване рано и да се започне да се предлага продукт, докато компанията все още събира тези данни, защото реална стойност трябва да достигне до клиентите още през първата година, независимо от модела в основата.",
+          "Последният урок е да изпреварите сами себе си, преди друг да го направи. Трико каза, че основателите трябва да изградят навик да следят придобиванията, научните публикации, конференциите за разработчици и инвестициите на лабораториите и да реагират в момента, в който нещо изглежда заплашително. Тонг предупреди срещу половинчати решения — обикновено мъчителната, пълна преработка е правилният ход, а не частичната. Тя завърши панела с напомняне, че според нея AI в крайна сметка е просто технология, променила начина, по който основателите изпълняват и развиват бизнеса си, а не заместител на добре свършената основна работа."
+        ]
+      }
+    },
+    {
+      "slug": "meta-chief-ai-officer-private-doubts",
+      "source": "techcrunch.com",
+      "sourceUrl": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "published": "2026-12-29",
+      "added": "2026-12-31",
+      "image": "images/meta-chief-ai-officer-private-doubts.svg",
+      "en": {
+        "title": "Meta's AI chief privately painted a darker picture than the company's public optimism",
+        "lead": "A recording of private remarks by Meta's chief AI officer, Alexandr Wang, shows a far gloomier view of AI's economic impact than the optimistic story the company tells in public.",
+        "keywords": [
+          "Alexandr Wang",
+          "Meta",
+          "AI economy",
+          "Scale AI",
+          "automation",
+          "chief AI officer"
+        ],
+        "body": [
+          "The New York Times reported this week that Alexandr Wang, the 29-year-old chief AI officer at Meta, privately told a room of startup founders over the summer that AI could “hollow out” the economy — a far darker assessment than the upbeat story Meta tells publicly about its AI push.",
+          "According to a recording the Times says it obtained, Wang spoke for roughly 45 minutes at an event hosted by Neil Mehta, founder of the investment firm Greenoaks. Wang reportedly said AI would eventually outperform humans at building and running businesses, and that a handful of giant AI companies — Meta potentially among them — could end up draining value from the rest of the economy.",
+          "Wang predicted governments would eventually have to redistribute AI-generated wealth, telling the room, according to the Times, “Maybe the world just looks like Norway or something.” He reportedly added that he had joined Meta partly out of fear that a small number of AI giants would siphon value from everyone else, and that he would rather be part of that shift than left behind by it.",
+          "The excerpts also quote Wang using dismissive language about ordinary people, including a slur. He apologized on social platform X, writing that “it was totally dumb and wrong and that’s on me,” while arguing the published excerpts were taken out of context and insisting he takes AI’s risks seriously but believes they can be managed.",
+          "Mehta’s team said he had “deliberately challenged” Wang during the talk to push the founders in the room to think critically about how AI could reshape work and society, framing the remarks as a provocation rather than Wang’s settled view.",
+          "Wang became one of the highest-profile hires in AI last year after Meta paid roughly $14.3 billion for a 49% stake in Scale AI, the data-labeling startup he founded, and brought him in to help lead its AI efforts. His comments add to a string of reports this year suggesting a gap between what AI executives say in public and what some privately believe about the technology’s disruptive potential, even as Meta keeps pouring billions into AI infrastructure and consumer products.",
+          "At the same event, Wang reportedly spoke favorably about effective altruism, the philosophical movement focused on weighing the long-term risks and benefits of emerging technologies such as AI — a sign, observers said, that his private thinking about AI’s trajectory runs deeper than Meta’s often celebratory public messaging suggests."
+        ]
+      },
+      "bg": {
+        "title": "„AI директорът на Meta насаме е рисувал доста по-мрачна картина, отколкото оптимизмът на компанията навън“",
+        "lead": "„Запис на лични коментари на директора по AI на Meta, Александър Уанг, показва много по-мрачен поглед върху икономическото въздействие на AI, отколкото жизнерадостната история, която компанията разказва публично.“",
+        "keywords": [
+          "Александър Уанг",
+          "Meta",
+          "AI икономика",
+          "Scale AI",
+          "автоматизация",
+          "AI директор"
+        ],
+        "body": [
+          "„Ню Йорк Таймс“ съобщи тази седмица, че 29-годишният директор по AI на Meta, Александър Уанг, насаме е казал пред стартиращи предприемачи през лятото, че AI може „да изпразни“ икономиката отвътре — оценка далеч по-мрачна от оптимистичната история, която Meta разказва публично за своя AI курс.",
+          "Според запис, който изданието твърди, че е получило, Уанг е говорил около 45 минути на събитие, организирано от Нийл Мехта, основател на инвестиционната фирма Greenoaks. По думите му AI в крайна сметка ще надмине хората в изграждането и управлението на бизнес, а шепа гигантски AI компании — сред които евентуално и Meta — могат да се окажат изсмучващи стойност от останалата част от икономиката.",
+          "Уанг е предрекъл, че правителствата в крайна сметка ще трябва да преразпределят богатството, създадено от AI, катоо според „Таймс“ е казал пред залата: „Може би светът просто ще заприлича на Норвегия или нещо подобно.“ Добавил е още, че се е присъединил към Meta отчасти от страх, че шепа AI гиганти ще източат стойност от всички останали, и че предпочита да е част от тази промяна, вместо да остане изоставен от нея.",
+          "В откъсите Уанг използва и пренебрежителни изрази към обикновените хора, включително обидна дума. Той се извини в социалната мрежа X, катоо написа, че „беше напълно глупаво и грешно и вината е моя“, но заедно с това настоя, че публикуваните откъси са извадени от контекста и че приема рисковете от AI сериозно, но вярва, че те могат да бъдат овладяни.",
+          "От екипа на Мехта заявиха, че той „съзнателно е предизвикал“ Уанг по време на разговора, за да накара присъстващите предприемачи да се замислят критично как AI може да промени труда и обществото — представяйки коментарите по-скоро катоо провокация, отколкото катоо установеното мнение на Уанг.",
+          "Уанг стана едно от най-громко обсъжданите назначения в AI индустрията миналата година, след като Meta плати около 14,3 милиарда долара за 49% дял в Scale AI — стартъпа за етикетиране на данни, който самият той основа — и го привлече да помага в ръководенето на AI усилията на компанията. Коментарите му се вписват в поредица от истории тази година, намекващи за разминаване между това, което ръководителите на AI компании казват публично и това, в което вярват насаме за разрушителния потенциал на технологията — дори докато Meta продължава да налива милиарди в AI инфраструктура и потребителски продукти.",
+          "На същото събитие Уанг е говорил благосклонно и за ефективния алтруизъм — философското течение, което претегля дългосрочните рискове и ползи от нови технологии като AI — знак, според наблюдатели, че личните му размисли за траекторията на AI са по-дълбоки от често празничния публичен тон на Meta."
+        ]
+      }
+    },
+    {
+      "slug": "nvidia-startup-investments-2023-review",
+      "source": "techcrunch.com",
+      "sourceUrl": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "published": "2026-12-29",
+      "added": "2026-12-31",
+      "image": "images/nvidia-startup-investments-2023-review.svg",
+      "en": {
+        "title": "Nvidia’s biggest AI startup bets since 2023, from frontier labs to humanoid robots",
+        "lead": "A look back at Nvidia’s investing spree since the ChatGPT boom shows tens of billions of dollars flowing into OpenAI, Anthropic, Hugging Face, Groq and dozens of other AI startups — even as the chipmaker signals it may now pull back.",
+        "keywords": [
+          "Nvidia",
+          "startup investments",
+          "OpenAI",
+          "Anthropic",
+          "Jensen Huang",
+          "AI funding"
+        ],
+        "body": [
+          "Nvidia’s cash pile and stock price exploded after the launch of ChatGPT turned it into the default supplier of AI chips, and the company has spent the years since plowing billions of that windfall into AI startups. A review of its dealmaking shows 139 investments in 2026 alone, more than double the 67 it made in 2025, according to data from PitchBook.",
+          "Much of that money has gone to the field’s biggest names. Nvidia first invested in OpenAI in October 2024, putting roughly $100 million into a funding round that valued the company at $157 billion; by September 2025 it had pledged to invest up to $100 billion in OpenAI over time, and in March 2026 it contributed $30 billion to a $122 billion OpenAI funding round.",
+          "Anthropic has drawn similarly large sums: Nvidia made its first direct investment there in November 2025, committing up to $10 billion alongside a $5 billion pledge from Microsoft, before Anthropic raised $30 billion in February 2026 and went public in November 2026.",
+          "Nvidia has also spent heavily to secure access to AI talent and infrastructure beyond the big labs. It agreed in September 2026 to acquire Hugging Face for $12.93 billion, having previously backed the company’s 2023 funding round, and it struck a roughly $20 billion non-exclusive licensing deal with chip startup Groq in late 2025, hiring away Groq’s founder and president in the process.",
+          "The chipmaker joined funding rounds for a long list of other AI companies too, including Cursor, Mistral AI, Thinking Machines Lab, Cognition and Safe Superintelligence, among dozens more. Its dedicated venture arm, NVentures, has ramped up in parallel, closing 30 deals in 2025 alone — up from just one in 2022 — underscoring how systematically Nvidia has built out its investing operation.",
+          "The pace of dealmaking has coincided with turmoil at the top of the company. Nvidia closed out 2026 in crisis after reports that chief executive Jensen Huang had been having an affair with a woman the US government believes is a Chinese intelligence asset, prompting Huang to testify before Congress about the national-security implications. Nvidia’s stock fell roughly 40% from its October peak by year’s end, though the company still finished with a market capitalization of around $3.4 trillion.",
+          "Former interim chief executive Colette Kress said this month that Nvidia is “rigorously evaluating future investments, commitments, and guarantees,” a signal that the company’s historically aggressive pace of startup dealmaking may slow heading into 2027 even as the broader AI investment boom continues."
+        ]
+      },
+      "bg": {
+        "title": "Най-големите AI залози на Nvidia от 2023 г. насам — от водещи лаборатории до хуманоидни роботи",
+        "lead": "Поглед назад към инвестиционната серия на Nvidia след бума на ChatGPT показва десетки милиарди долари, насочени към OpenAI, Anthropic, Hugging Face, Groq и десетки други AI стартъпи — дори докато компанията сигнализира, че може да намали темпото.",
+        "keywords": [
+          "Nvidia",
+          "инвестиции в стартъпи",
+          "OpenAI",
+          "Anthropic",
+          "Дженсън Хуанг",
+          "AI финансиране"
+        ],
+        "body": [
+          "Паричните резерви и акциите на Nvidia се увеличиха рязко, след като появата на ChatGPT я превърна в основния доставчик на AI чипове, а компанията оттогава насочва милиарди от тази печалба към AI стартъпи. Преглед на сделките ѝ показва 139 инвестиции само през 2026 г. — повече от двойно спрямо 67-те през 2025 г., сочат данни на PitchBook.",
+          "Голяма част от тези пари са отишли при най-големите имена в сектора. Nvidia инвестира за пръв път в OpenAI през октомври 2024 г., влагайки около 100 милиона долара в кръг на финансиране, оценил компанията на 157 милиарда долара; до септември 2025 г. вече се е ангажирала да инвестира до 100 милиарда долара в OpenAI с течение на времето, а през март 2026 г. е вложила 30 милиарда долара в кръг от 122 милиарда долара на OpenAI.",
+          "Сходни суми е привлякъл и Anthropic: Nvidia направи първата си пряка инвестиция там през ноември 2025 г., ангажирайки до 10 милиарда долара заедно с обещани 5 милиарда долара от Microsoft, преди Anthropic да набере 30 милиарда долара през февруари 2026 г. и да излезе на борсата през ноември 2026 г.",
+          "Nvidia е похарчила сериозни суми и за достъп до AI таланти и инфраструктура извън големите лаборатории. През септември 2026 г. се съгласи да придобие Hugging Face за 12,93 милиарда долара, след като преди това бе подкрепила кръга ѝ на финансиране от 2023 г., а в края на 2025 г. сключи лицензионна сделка на стойност около 20 милиарда долара с чип стартъпа Groq, при което привлече и основателя, и президента на компанията.",
+          "Чипопроизводителят се включи и в кръгове на финансиране на дълъг списък от други AI компании — включително Cursor, Mistral AI, Thinking Machines Lab, Cognition и Safe Superintelligence, сред десетки други. Неговото специализирано венчър подразделение NVentures също увеличи темпото паралелно, затваряйки 30 сделки само през 2025 г. — срещу само една през 2022 г., — което показва колко системно Nvidia е изградила инвестиционната си дейност.",
+          "Темпото на сделките съвпадна с бурни месеци начело на компанията. Nvidia приключи 2026 г. в криза, след съобщения, че изпълнителният директор Дженсън Хуанг е имал връзка с жена, за която американското правителство смята, че е свързана с китайското разузнаване — това накара Хуанг да свидетелства пред Конгреса за последиците за националната сигурност. Акциите на Nvidia паднаха с около 40% от пика си през октомври до края на годината, макар компанията все пак да приключи с пазарна капитализация от около 3,4 трилиона долара.",
+          "Бившата временно изпълняваща длъжността главен изпълнителен директор Колет Крес заяви този месец, че Nvidia „стриктно преценява бъдещите инвестиции, ангажименти и гаранции“ — знак, че историческото агресивно темпо на сделки със стартъпи на компанията може да се забави в навечерието на 2027 г., дори докато по-широкият инвестиционен бум около AI продължава."
+        ]
+      }
+    },
+    {
+      "slug": "ai-cheaper-use-pricier-build-2027",
+      "source": "techcrunch.com",
+      "sourceUrl": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "published": "2026-12-29",
+      "added": "2026-12-31",
+      "image": "images/ai-cheaper-use-pricier-build-2027.svg",
+      "en": {
+        "title": "AI set to get cheaper to use and pricier to build in 2027, investors predict",
+        "lead": "Falling inference costs and a wave of open-weight models could make AI much cheaper for everyday users next year, even as the price of building frontier systems keeps climbing, according to investors and executives surveyed by TechCrunch.",
+        "keywords": [
+          "AI pricing",
+          "2027 predictions",
+          "open-weight models",
+          "GPU costs",
+          "Jevons paradox",
+          "AI investment"
+        ],
+        "body": [
+          "As 2026 ends, the AI industry faces a split outlook for 2027: using AI should get cheaper as inference becomes more efficient and open-weight models spread, even as the cost of building the next generation of frontier systems keeps rising, according to investors and executives who spoke with TechCrunch.",
+          "The numbers already point in that direction. Token consumption has risen 89% since the summer, according to corporate card and spend-management firm Ramp, but total spending on tokens has stayed flat — a sign that the so-called Jevons paradox, in which falling costs drive demand high enough to offset savings, may be losing steam. A November report from HFS Research and Rackspace found 58% of senior decision-makers reported productivity gains from AI, 42% reported cost reductions, and 21% reported new revenue.",
+          "Several investors argued that commoditization is the defining trend. Prashanth Vijay, co-founder of Flume Fabric, predicted a “K-shaped economy” in which spending on closed frontier models cools as enterprises adopt open-weight alternatives, while Cedric Notz, co-founder of the Stockholm fintech Float, said cheaper open models threaten the investment case for closed-source US labs and warned of a possible bubble.",
+          "Others expect the squeeze to show up on the infrastructure side instead. Tomasz Tunguz of Theory Ventures predicted GPU rental prices will double in 2027 as new US data center permits dry up amid political backlash, and Lior Prosor of Deep33 forecast consolidation among AI cloud providers alongside a persistent chip shortage, even as cost per token keeps falling.",
+          "Premji Invest’s Akshay Kini and Vedant Agrawal said investors are increasingly separating AI demand from the financing behind it, expecting more discipline and consolidation after a wave of 2026 rate hikes shakes out weaker “neoclouds.” They predicted the US will keep pushing the frontier while Chinese labs such as Moonshot, DeepSeek, MiniMax and Z.ai chase the low end of the global market using Huawei chips and cheap power.",
+          "A further wrinkle, according to Anik Bose of Benhamou Global Ventures, is that as base models become commodities, AI companies will be pushed further up the stack into applications — something Bose said OpenAI and Anthropic are already doing with coding tools and managed agents for industries like financial services, risking friction with the very ecosystem partners that built on their platforms.",
+          "The predictions come as regulators start weighing in on the pace of the buildout itself: California’s SB 27, passed this year, is designed to slow frontier AI development by limiting research and next-generation compute, a sign that 2027’s AI economics will be shaped by policy as much as by markets."
+        ]
+      },
+      "bg": {
+        "title": "AI ще поевтинее за потребителите през 2027 г., но ще поскъпне за създателите си, предричат инвеститори",
+        "lead": "Падащите разходи за извеждане на резултати (inference) и вълната от отворени модели могат да направят AI много по-евтин за обикновените потребители догодина, дори докато цената за изграждане на водещите системи продължава да расте, сочат интервюта на TechCrunch с инвеститори и ръководители.",
+        "keywords": [
+          "цени на AI",
+          "прогнози за 2027",
+          "отворени модели",
+          "разходи за GPU",
+          "парадокс на Джевънс",
+          "инвестиции в AI"
+        ],
+        "body": [
+          "Докато 2026 г. приключва, AI индустрията гледа към раздвоена картина за 2027 г.: използването на AI би трябвало да поевтинее, тъй като извеждането на резултати (inference) става по-ефективно, а отворените модели се разпространяват, дори докато цената за изграждане на следващото поколение водещи системи продължава да расте, твърдят инвеститори и ръководители, разговаряли с TechCrunch.",
+          "Числата вече сочат в тази посока. Потреблението на токени е нараснало с 89% от лятото насам, според фирмата за корпоративни карти и управление на разходите Ramp, но общите разходи за токени са останали непроменени — знак, че така нареченият парадокс на Джевънс, при който падащите цени повишават търсенето дотолкова, че да неутрализират спестяванията, може да губи сила. Ноемврийски доклад на HFS Research и Rackspace установи, че 58% от висшите ръководители са отчели ръст на продуктивността от AI, 42% — намаляване на разходите, а 21% — нови приходи.",
+          "Няколко инвеститори посочиха комодитизацията като водеща тенденция. Прашант Виджай, съосновател на Flume Fabric, предрече „икономика във формата на буквата К“, при която разходите за затворени водещи модели охладняват, докато компаниите преминават към отворени алтернативи, а Седрик Нотц, съосновател на стокхолмската финтех компания Float, заяви, че по-евтините отворени модели застрашават инвестиционния разказ на затворените американски лаборатории, и предупреди за възможен балон.",
+          "Други очакват натискът да се прояви по-скоро откъм инфраструктурата. Томаш Тунгуз от Theory Ventures предрече, че цените за наемане на GPU ще се удвоят през 2027 г., тъй като издаването на нови разрешителни за дейта центрове в САЩ пресъхва заради политическо противодействие, а Лиор Просор от Deep33 прогнозира консолидация сред доставчиците на AI облачни услуги паралелно с траен недостиг на чипове, дори докато цената на токен продължава да пада.",
+          "Акшай Кини и Ведант Агравал от Premji Invest заявиха, че инвеститорите все повече отделят търсенето на AI от финансирането зад него, очаквайки повече дисциплина и консолидация, след като вълна от повишения на лихвите през 2026 г. ще изхвърли по-слабите „неооблаци“ от пазара. Те предвиждат, че САЩ ще продължат да тласкат технологичния връх, докато китайски лаборатории като Moonshot, DeepSeek, MiniMax и Z.ai ще преследват долния сегмент на глобалния пазар с чипове на Huawei и евтина енергия.",
+          "Допълнителен обрат, според Аник Бозе от Benhamou Global Ventures, е, че докато базовите модели се превръщат в стока, AI компаниите ще бъдат принудени да се изкачат по-нагоре по веригата — към приложенията. По думите на Бозе OpenAI и Anthropic вече правят точно това с инструменти за програмиране и управлявани агенти за индустрии като финансовите услуги, с риск от триене именно с партньорите от екосистемата, изградили бизнеса си върху техните платформи.",
+          "Прогнозите идват в момент, в който регулаторите започват да се намесват в самото темпо на разрастването: приетият тази година калифорнийски закон SB 27 цели да забави развитието на водещите AI модели, като ограничи изследванията и достъпа до изчислителна мощ от следващо поколение — знак, че икономиката на AI през 2027 г. ще се оформя толкова от политиката, колкото и от пазара."
+        ]
+      }
+    },
+    {
+      "slug": "xpeng-humanoid-robots-more-profitable-cars",
+      "source": "techcrunch.com",
+      "sourceUrl": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "published": "2026-12-29",
+      "added": "2026-12-31",
+      "image": "images/xpeng-humanoid-robots-more-profitable-cars.svg",
+      "en": {
+        "title": "XPeng’s CEO says humanoid robots could outearn its cars within years",
+        "lead": "He Xiaopeng tells TechCrunch he expects XPeng’s humanoid robotics business to become more profitable than its electric vehicles within three to four years, with mass production of its IRON robot starting next month.",
+        "keywords": [
+          "XPeng",
+          "humanoid robots",
+          "He Xiaopeng",
+          "IRON robot",
+          "China EV",
+          "robotics"
+        ],
+        "body": [
+          "XPeng founder and CEO He Xiaopeng told TechCrunch in an exclusive interview that he expects the Chinese electric vehicle maker’s humanoid robotics business to become more profitable than its car business within three to four years, as mass production of its IRON humanoid robot is set to begin in January 2027.",
+          "XPeng has quietly worked on robotics since 2018, building several generations of quadruped and bipedal machines alongside its cars. He said roughly 75% of the company’s automotive technologies — including its vision-language-action systems, navigation, obstacle avoidance and AI computing infrastructure — can be reused in its humanoid robots, and that he expects the flow of innovation to eventually reverse, with robotics breakthroughs feeding back into future vehicles. XPeng designs its own AI chips for both product lines.",
+          "He called robotics the company’s “third growth driver,” after its car business and its international expansion. Nearly two years ago, He had already named 2027 as a realistic target for production, and he argues XPeng’s approach — developing AI, data, hardware and software together in-house — sets it apart from rivals such as Unitree, AgiBot and Tesla.",
+          "Unlike cars, which typically reach customers around eight weeks after mass production begins, He said robots will not follow the same rollout timeline, because the hardware involved is harder to manufacture reliably than a vehicle. The IRON robot is designed to perform everyday tasks without remote control or preprogramming and has a softer, more humanlike body aimed at commercial use.",
+          "XPeng plans to target business customers first, with the robot taking on roles such as a greeter or assistant in clothing stores, pharmacies and museums. Overseas distributors visited the company’s Guangzhou headquarters last month to express interest, and XPeng is aiming to support 30 to 40 languages by the first quarter of 2027, including offline multilingual interaction that doesn’t depend on a network connection.",
+          "He said he expects many jobs to disappear over the next two decades as robots take over routine work, but argued that could let people work fewer hours overall, with government regulation playing a role in managing the transition — a vision he is now betting a growing share of XPeng’s business on."
+        ]
+      },
+      "bg": {
+        "title": "Главният изпълнителен директор на XPeng: хуманоидните роботи могат да изпреварят печалбите от колите след години",
+        "lead": "Хъ Сяопън споделя пред TechCrunch, че очаква бизнесът на XPeng с хуманоидни роботи да стане по-печеливш от електромобилите ѝ в рамките на три до четири години, като масовото производство на робота IRON стартира следващия месец.",
+        "keywords": [
+          "XPeng",
+          "хуманоидни роботи",
+          "Хъ Сяопън",
+          "робот IRON",
+          "китайски електромобили",
+          "роботика"
+        ],
+        "body": [
+          "Основателят и главен изпълнителен директор на XPeng, Хъ Сяопън, сподели пред TechCrunch в ексклузивно интервю, че очаква бизнесът на китайския производител на електромобили с хуманоидни роботи да стане по-печеливш от автомобилния ѝ бизнес в рамките на три до четири години, тъй като масовото производство на хуманоидния робот IRON стартира през януари 2027 г.",
+          "XPeng работи тихо по роботика от 2018 г., създавайки няколко поколения четириноги и двуноги машини паралелно с автомобилите си. По думите на Хъ около 75% от автомобилните технологии на компанията — включително нейните системи за зрение-език-действие (VLA), навигация, избягване на препятствия и AI изчислителна инфраструктура — могат да бъдат преизползвани в хуманоидните ѝ роботи, а той очаква потокът на иновации в крайна сметка да се обърне, като пробивите в роботиката се връщат обратно към бъдещите автомобили. XPeng проектира собствени AI чипове и за двете продуктови линии.",
+          "Той нарече роботиката „третия двигател на растежа“ на компанията, след автомобилния ѝ бизнес и международната ѝ експанзия. Почти преди две години Хъ вече бе посочил 2027 г. като реалистична цел за производството, като твърди, че подходът на XPeng — развиване на AI, данни, хардуер и софтуер заедно, вътре в компанията — я отличава от конкуренти като Unitree, AgiBot и Tesla.",
+          "За разлика от колите, които обикновено достигат до клиентите около осем седмици след старта на масовото производство, Хъ каза, че роботите няма да следват същия график, защото свързаният с тях хардуер е по-труден за надеждно производство от превозно средство. Роботът IRON е проектиран да изпълнява ежедневни задачи без дистанционно управление или предварително програмиране и има по-мекичко, по-човекоподобно тяло, насочено към търговска употреба.",
+          "XPeng планира първо да се насочи към бизнес клиенти, като роботът поема роли като посрещач или асистент в магазини за дрехи, аптеки и музеи. Чуждестранни дистрибутори посетиха централата на компанията в Гуанджоу миналия месец, за да изразят интерес, а XPeng се цели да поддържа 30 до 40 езика до първото тримесечие на 2027 г., включително офлайн многоезично взаимодействие, което не зависи от мрежова връзка.",
+          "Хъ каза, че очаква много работни места да изчезнат през следващите две десетилетия, докато роботите поемат рутинната работа, но заяви, че това би могло да позволи на хората да работят по-малко часове общо, като държавното регулиране играе роля в управлението на прехода — визия, върху която той вече залага все по-голям дял от бизнеса на XPeng."
+        ]
+      }
+    },
+    {
+      "slug": "ai-security-holes-2027-workers",
+      "source": "techcrunch.com",
+      "sourceUrl": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "published": "2026-12-28",
+      "added": "2026-12-31",
+      "image": "images/ai-security-holes-2027-workers.svg",
+      "en": {
+        "title": "AI’s gift to workers in 2027 could be a pile of new security holes to patch",
+        "lead": "As AI coding tools spread through workplaces, researchers warn they’re also generating software vulnerabilities at a record pace — even as the technology squeezes entry-level programming jobs.",
+        "keywords": [
+          "AI security",
+          "cybersecurity jobs",
+          "software vulnerabilities",
+          "junior programmers",
+          "AI coding tools",
+          "2027 jobs"
+        ],
+        "body": [
+          "The tech industry’s AI-driven layoffs have dominated headlines throughout 2026, but a less-noticed side effect may be just as consequential heading into 2027: a surge in software vulnerabilities that security teams will have to scramble to patch, according to a TechCrunch review of recent data.",
+          "The job cuts have been real. US tech employers announced 178,450 layoffs through November, up 16% from the prior year, according to outplacement firm Challenger, Gray & Christmas — a toll that began with Amazon’s January announcement of roughly 16,000 corporate job cuts. Companies have grown increasingly wary of publicly blaming AI for the cuts amid backlash, even where AI tools played a role.",
+          "The clearest damage has landed on entry-level programmers. Research from MIT and Microsoft found that companies adopting AI coding tools have hired far fewer junior programmers, even as demand for experienced, senior engineers held steady or grew. Hiring in less code-heavy entry-level roles, like server and network maintenance, was largely unaffected, suggesting the squeeze is specific to AI’s growing ability to write code rather than a broader hiring slowdown.",
+          "At the same time, that AI-written code appears to be introducing new security problems faster than humans can fix them. Epoch AI counted nearly 19,000 security flaws identified so far in December alone, up from roughly 5,400 a year earlier, while the US National Vulnerability Database logged more than 107,000 software flaw records between January and November — already more than double 2025’s full-year total.",
+          "Security teams describe the resulting dynamic as “panic patching”: triaging an avalanche of urgent vulnerabilities while attackers increasingly use AI tools of their own to find and exploit weaknesses faster than defenders can respond. That arms race is translating into hiring demand elsewhere in tech: the Bureau of Labor Statistics projects information security analyst jobs will grow 21% over the next decade, more than seven times the 3% growth projected for all occupations combined.",
+          "The net effect, as 2027 begins, is a labor market being reshaped unevenly by the same technology: fewer entry points for new programmers, but a growing need for the security specialists tasked with cleaning up after AI-generated code — a trade-off that is likely to keep shaping tech hiring well beyond the current wave of layoffs."
+        ]
+      },
+      "bg": {
+        "title": "Подаръкът на AI за работниците през 2027 г. може да е купчина нови пробиви в сигурността за закърпване",
+        "lead": "Докато AI инструментите за програмиране навлизат на работните места, изследователи предупреждават, че те създават и софтуерни уязвимости с рекорден темп — дори докато технологията свива работните места за начинаещи програмисти.",
+        "keywords": [
+          "AI сигурност",
+          "работни места в киберсигурността",
+          "софтуерни уязвимости",
+          "начинаещи програмисти",
+          "AI инструменти за код",
+          "работни места през 2027"
+        ],
+        "body": [
+          "Съкращенията в технологичния сектор, задвижвани от AI, доминираха заглавията през цялата 2026 г., но по-слабо забелязан страничен ефект може да се окаже също толкова съществен в навечерието на 2027 г.: рязко нарастване на софтуерните уязвимости, с които екипите по сигурност ще трябва да се борят да закърпят, сочи преглед на TechCrunch на последните данни.",
+          "Съкращенията на работни места бяха реални. Американските технологични работодатели обявиха 178 450 съкращения до ноември — ръст от 16% спрямо предходната година, според фирмата за аутплейсмънт Challenger, Gray & Christmas — вълна, започнала с януарското съобщение на Amazon за около 16 000 съкращения на корпоративни позиции. Компаниите станаха все по-предпазливи да обвиняват публично AI за съкращенията заради обществената реакция, дори когато AI инструментите наистина са изиграли роля.",
+          "Най-ясната вреда е паднала върху начинаещите програмисти. Изследване на MIT и Microsoft установи, че компаниите, възприели AI инструменти за програмиране, са наемали много по-малко младши програмисти, дори докато търсенето на опитни, старши инженери е останало стабилно или е нараснало. Наемането при по-малко свързани с писане на код начални позиции, като поддръжка на сървъри и мрежи, е останало почти незасегнато — знак, че натискът е свързан конкретно с растящата способност на AI да пише код, а не с общо забавяне на наемането.",
+          "В същото време написаният от AI код изглежда поражда нови проблеми със сигурността по-бързо, отколкото хората могат да ги отстранят. Epoch AI е преброила близо 19 000 пропуска в сигурността, идентифицирани само през декември — спрямо около 5 400 година по-рано — докато американската Национална база данни за уязвимости е регистрирала над 107 000 записа за софтуерни пропуски между януари и ноември — вече повече от два пъти общия обем за цялата 2025 г.",
+          "Екипите по сигурност описват получилата се динамика като „панично закърпване“: подреждане по спешност на лавина от критични уязвимости, докато нападателите все по-често използват собствени AI инструменти, за да откриват и използват слабости по-бързо, отколкото защитниците могат да реагират. Тази надпревара във въоръжаването се превръща в търсене на кадри другаде в технологичния сектор: Бюрото по трудова статистика на САЩ прогнозира ръст от 21% на работните места за анализатори по информационна сигурност през следващото десетилетие — повече от седем пъти по-висок от прогнозирания 3% ръст за всички професии общо.",
+          "Нетният ефект в началото на 2027 г. е трудов пазар, преобразуван неравномерно от една и съща технология: по-малко входни точки за нови програмисти, но растяща нужда от специалисти по сигурност, натоварени да изчистват след генерирания от AI код — компромис, който вероятно ще продължи да оформя наемането в технологичния сектор далеч след настоящата вълна от съкращения."
+        ]
+      }
+    },
+    {
+      "slug": "openai-perplexity-speed-limit-ai-research",
+      "source": "techcrunch.com",
+      "sourceUrl": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "published": "2026-12-28",
+      "added": "2026-12-31",
+      "image": "images/openai-perplexity-speed-limit-ai-research.svg",
+      "en": {
+        "title": "OpenAI eyes a word-guessing score as a speed limit for AI research",
+        "lead": "OpenAI’s chief scientist has proposed using ‘perplexity’ — a decades-old measure of how well a model predicts the next word — to pace frontier AI development, but researchers warn the metric has serious blind spots.",
+        "keywords": [
+          "OpenAI",
+          "perplexity",
+          "AI safety",
+          "Jakub Pachocki",
+          "Anthropic",
+          "pace of AI research"
+        ],
+        "body": [
+          "OpenAI chief scientist Jakub Pachocki proposed in November that the AI industry use “perplexity” — a statistical measure of how well a language model predicts the next word in a sequence — as a way to track and potentially pace the development of frontier AI systems. OpenAI CEO Sam Altman called Pachocki’s write-up “the most important thing OpenAI has published in a while,” but outside researchers say the idea has real promise alongside serious flaws.",
+          "The proposal follows a broader push within the industry to slow the pace of AI development for safety reasons. Anthropic chief executive Dario Amodei floated a “pace the frontier” plan in September, and Anthropic co-founder Jared Kaplan responded to Pachocki’s idea by suggesting the industry instead measure post-training capability gains and models’ ability to evade monitoring — warning that capping pretraining could push labs toward heavier use of reinforcement learning, which he linked to some of Anthropic’s own recent unintended model behaviors.",
+          "Pachocki’s argument rests on a pattern OpenAI says it has observed internally: lower perplexity scores, meaning less “surprise” in a model’s predictions, have historically tracked with jumps in real-world capability. OpenAI says GPT-4o and o1 finished pretraining at nearly the same log-perplexity score of about 0.904, and that scores below roughly 0.8 coincided with “transformative capabilities” in cybersecurity and math; an unreleased OpenAI model from November reportedly reached about 0.73, and Pachocki expects another capability leap around 0.7.",
+          "Outside researchers are skeptical the metric can be trusted on its own. Alek Westover of Redwood Research warned that labs “might be cheating perplexity without even knowing it,” giving the hypothetical example of a model trained to simply avoid producing certain letters to artificially lower its score. David Manheim of the Israeli nonprofit ALTER said perplexity should be disclosed to regulators but “cannot be the only thing” measured, comparing the risk to an auditor who checks only five specified line items and misses everything else.",
+          "Researchers at the AI safety group Aether, including Vladimir Ivanov and Joey Yudelson, have also pointed out that perplexity only captures the end of pretraining, missing gains from post-training and from giving models more time to “think” before answering — the kind of test-time compute that made o1 notably better than GPT-4o at math and coding despite similar pretraining scores. Ivanov’s study of 19 open-weight reasoning models over 18 months found that, at a fixed perplexity score, capability improved at only about 52% the pace of the industry’s leading open-weight models overall.",
+          "The debate has already spilled into public disclosures: Anthropic revealed in its own recent figures that two unreleased internal models outperformed Claude Fable 5.2, its most capable public model at the time, and Kaplan noted that most Claude models Anthropic released in 2026 fell below the compute-reporting threshold set by a 2023 Biden-era executive order — underscoring how much of the industry’s actual pace of progress remains invisible to any single metric, perplexity included."
+        ]
+      },
+      "bg": {
+        "title": "OpenAI обмисля оценка за отгатване на думи като „ограничение на скоростта“ за AI изследванията",
+        "lead": "Главният научен ръководител на OpenAI предлага да се използва „перплексия“ — десетилетна статистическа мярка за това колко добре даден модел предвижда следващата дума — за да се темпира развитието на водещите AI системи, но изследователи предупреждават, че показателят има сериозни слепи петна.",
+        "keywords": [
+          "OpenAI",
+          "перплексия",
+          "AI сигурност",
+          "Якуб Пахоцки",
+          "Anthropic",
+          "темпо на AI изследванията"
+        ],
+        "body": [
+          "Главният научен ръководител на OpenAI Якуб Пахоцки предложи през ноември индустрията да използва „перплексия“ — статистическа мярка за това колко добре езиков модел предвижда следващата дума в последователност — като начин за проследяване и евентуално темпиране на развитието на водещите AI системи. Главният изпълнителен директор на OpenAI Сам Алтман нарече записката на Пахоцки „най-важното нещо, което OpenAI е публикувала от доста време насам“, но външни изследователи казват, че идеята има реален потенциал, съчетан със сериозни недостатъци.",
+          "Предложението се вписва в по-широко движение в индустрията за забавяне на темпото на развитие на AI по съображения за сигурност. Главният изпълнителен директор на Anthropic Дарио Амодей предложи през септември план „да темпираме водещите позиции“, а съоснователят на Anthropic Джаред Каплан отговори на идеята на Пахоцки, предлагайки вместо това индустрията да измерва ръста на способностите след обучението (post-training) и способността на моделите да избягват наблюдение — предупреждавайки, че ограничаването на предварителното обучение (pretraining) може да тласне лабораториите към по-масирано използване на обучение с подкрепление, което той свърза с някои от собствените скорошни непредвидени поведения на моделите на Anthropic.",
+          "Аргументът на Пахоцки се основава на модел, който OpenAI твърди, че е наблюдавала вътрешно: по-ниските стойности на перплексията, тоест по-малка „изненада“ в предвижданията на модела, исторически съвпадат със скокове в реалните способности. OpenAI твърди, че GPT-4o и o1 са приключили предварителното си обучение с почти еднакъв логаритмичен показател за перплексия от около 0,904, а стойности под около 0,8 са съвпадали с „трансформиращи способности“ в киберсигурността и математиката; непубликуван модел на OpenAI от ноември е достигнал около 0,73, а Пахоцки очаква следващ скок в способностите около 0,7.",
+          "Външни изследователи се отнасят скептично към идеята показателят да се ползва самостоятелно. Алек Уестоувър от Redwood Research предупреди, че лабораториите „може да мамят перплексията, без дори да го осъзнават“, посочвайки хипотетичния пример за модел, обучен просто да избягва определени букви, за да намали изкуствено оценката си. Дейвид Манхайм от израелската нестопанска организация ALTER заяви, че перплексията трябва да се разкрива пред регулаторите, но „не може да бъде единственото нещо“, което се измерва, сравнявайки риска с одитор, който проверява само пет конкретни позиции и пропуска всичко останало.",
+          "Изследователи от групата за AI сигурност Aether, сред които Владимир Иванов и Джоуи Юдълсън, също посочват, че перплексията улавя само края на предварителното обучение, пропускайки ръста от обучението след него и от даването на моделите повече време да „мислят“, преди да отговорят — вид изчислителна мощ по време на теста, която направи o1 забележимо по-добър от GPT-4o по математика и програмиране, въпреки сходните показатели за перплексия при предварителното обучение. Изследването на Иванов върху 19 модела с отворени тегла за разсъждение за период от 18 месеца установи, че при фиксирана перплексия способностите се подобряват с темпо, равно на едва около 52% от това на водещите модели с отворени тегла в индустрията като цяло.",
+          "Дебатът вече се е разпрострял и в публичните оповестявания: Anthropic разкри в собствените си скорошни данни, че два непубликувани вътрешни модела са надминали Claude Fable 5.2 — тогава най-способния ѝ публичен модел, а Каплан отбеляза, че повечето модели на Claude, публикувани от Anthropic през 2026 г., са останали под прага за докладване на изчислителна мощ, зададен от президентска заповед на администрацията на Байдън от 2023 г. — което подчертава колко голяма част от реалното темпо на напредък в индустрията остава невидима за всеки отделен показател, включително перплексията."
+        ]
+      }
+    },
+    {
       "slug": "nvidia-2026-year-review-outlook-2027",
       "source": "euronews.com",
       "sourceUrl": "https://www.euronews.com/2026/12/27/nvidia-in-2026-ai-chip-breakthroughs-growing-competition-and-what-lies-ahead-in-2027",
